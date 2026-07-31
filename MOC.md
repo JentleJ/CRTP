@@ -2,8 +2,11 @@
 [[Offensive PowerShell and .NET Tradecraft]] ติดไว้ก่อน
 
 ![[Pasted image 20260730230516.png]]
-## 2.  [[Domain Enumeration]]
-3. [[]]
+## 3.  [[Domain Enumeration]]
+## 4. [[Local Priv Esc]]
 
+## 5. [[Lateral Movement]]
+## 6. [[Domain Priv Esc]]
+## 7. [[]]
 ### Tools
 [[Tools]]
