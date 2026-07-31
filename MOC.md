@@ -2,7 +2,8 @@
 [[Offensive PowerShell and .NET Tradecraft]] ติดไว้ก่อน
 
 ![[Pasted image 20260730230516.png]]
-## 2. ENUM ให้แม่งตายกันไปข้างไอ้สัส --> [[Domain Enumeration]]
+## 2.  [[Domain Enumeration]]
+
 
 ### Tools
 [[Tools]]
