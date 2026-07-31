@@ -11,17 +11,14 @@
             "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Untitled.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "knowledge/1. Domain, Policy & Controller Enumeration.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Untitled"
+              "icon": "lucide-file",
+              "title": "1. Domain, Policy & Controller Enumeration"
             }
           }
         ]
@@ -44,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -97,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Untitled.canvas",
+                "file": "knowledge/1. Domain, Policy & Controller Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -107,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Untitled"
+              "title": "Backlinks"
             }
           },
           {
@@ -188,10 +187,10 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "knowledge/Domain Enumeration.md",
     "MOC.md",
     "Untitled.canvas",
     "Image",
-    "knowledge/Domain Enumeration.md",
     "knowledge/11. User OR Admin Hunting.md",
     "knowledge/Tools.md",
     "knowledge/3. Computer Enumeration.md",
