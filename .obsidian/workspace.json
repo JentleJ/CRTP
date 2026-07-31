@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "knowledge/Domain Enumeration.md",
+                "file": "knowledge/3. Computer Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Domain Enumeration"
+              "title": "3. Computer Enumeration"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "knowledge/Domain Enumeration.md",
+                "file": "knowledge/3. Computer Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,12 +187,12 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "knowledge/Domain Enumeration.md",
     "MOC.md",
     "knowledge/11. User OR Admin Hunting.md",
     "knowledge/Invisi-Shell.md",
     "knowledge/Tools.md",
     "knowledge/PowerView.md",
-    "knowledge/Domain Enumeration.md",
     "knowledge/10. Trusts & Forest Enumeration.md",
     "knowledge/9. GPO & OU Enumeration.md",
     "knowledge/8. ACLs (Access Control Lists) Enumeration.md",
