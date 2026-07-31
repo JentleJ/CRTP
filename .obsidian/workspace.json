@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MOC.md",
+                "file": "knowledge/3. Computer Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC"
+              "title": "3. Computer Enumeration"
             }
           }
         ]
@@ -46,7 +46,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "File explorer"
             }
           },
           {
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MOC.md",
+                "file": "knowledge/3. Computer Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "แบ็คลิงค์"
             }
           },
           {
@@ -175,27 +175,26 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
+      "switcher:เปิด quick switcher": false,
+      "graph:เปิดมุมมองกราฟ": false,
+      "canvas:สร้างผืนผ้าใบใหม่": false,
+      "daily-notes:เปิดโน้ตของวันนี้": false,
+      "templates:แทรกเทมเพลต": false,
+      "command-palette:เปิดกระดานคำสั่ง": false,
+      "bases:สร้างฐานใหม่": false,
       "obsidian-git:Open Git source control": false
     }
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Untitled.canvas",
+    "Image/Pasted image 20260730230516.png",
+    "Image",
     "knowledge/Domain Enumeration.md",
     "MOC.md",
-    "knowledge/1. Domain, Policy & Controller Enumeration.md",
-    "Untitled.canvas",
-    "Image",
     "knowledge/11. User OR Admin Hunting.md",
-    "knowledge/Tools.md",
-    "knowledge/3. Computer Enumeration.md",
     "knowledge/Invisi-Shell.md",
+    "knowledge/Tools.md",
     "knowledge/PowerView.md",
     "knowledge/10. Trusts & Forest Enumeration.md",
     "knowledge/9. GPO & OU Enumeration.md",
@@ -204,8 +203,10 @@
     "knowledge/6. Shares & Sensitive File Enumeration.md",
     "knowledge/5. Local Group & Active Session Enumeration.md",
     "knowledge/4. Group & Group Member Enumeration.md",
+    "knowledge/3. Computer Enumeration.md",
     "knowledge/2. User Enumeration.md",
-    "Image/Pasted image 20260730230516.png",
+    "knowledge/1. Domain, Policy & Controller Enumeration.md",
+    "Pasted image 20260730230516.png",
     "knowledge/PowerHuntShares.md",
     "knowledge/ADModule.md",
     "knowledge/Offensive PowerShell and .NET Tradecraft.md",
