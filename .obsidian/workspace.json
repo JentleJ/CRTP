@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "knowledge/Invisi-Shell.md",
+                "file": "knowledge/Domain Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Invisi-Shell"
+              "title": "Domain Enumeration"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -94,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "knowledge/Invisi-Shell.md",
+                "file": "knowledge/Domain Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "แบ็คลิงค์ของ Invisi-Shell"
+              "title": "แบ็คลิงค์"
             }
           },
           {
@@ -179,19 +181,21 @@
       "daily-notes:เปิดโน้ตของวันนี้": false,
       "templates:แทรกเทมเพลต": false,
       "command-palette:เปิดกระดานคำสั่ง": false,
-      "bases:สร้างฐานใหม่": false
+      "bases:สร้างฐานใหม่": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "MOC.md",
+    "knowledge/11. User OR Admin Hunting.md",
+    "knowledge/Invisi-Shell.md",
     "knowledge/Tools.md",
     "knowledge/PowerView.md",
-    "knowledge/Invisi-Shell.md",
     "knowledge/Domain Enumeration.md",
-    "11. User OR Admin Hunting.md",
-    "10. Trusts & Forest Enumeration.md",
-    "9. GPO & OU Enumeration.md",
-    "8. ACLs (Access Control Lists) Enumeration.md",
+    "knowledge/10. Trusts & Forest Enumeration.md",
+    "knowledge/9. GPO & OU Enumeration.md",
+    "knowledge/8. ACLs (Access Control Lists) Enumeration.md",
     "knowledge/7. BloodHound & SOAPHound Enumeration.md",
     "knowledge/6. Shares & Sensitive File Enumeration.md",
     "knowledge/5. Local Group & Active Session Enumeration.md",
@@ -199,7 +203,6 @@
     "knowledge/3. Computer Enumeration.md",
     "knowledge/2. User Enumeration.md",
     "knowledge/1. Domain, Policy & Controller Enumeration.md",
-    "MOC.md",
     "Pasted image 20260730230516.png",
     "knowledge/PowerHuntShares.md",
     "knowledge/ADModule.md",
