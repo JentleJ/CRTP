@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MOC.md",
+                "file": "Priv Esc.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC"
+              "title": "Priv Esc"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MOC.md",
+                "file": "Priv Esc.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,8 +187,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "knowledge/Domain Enumeration.md",
     "MOC.md",
+    "Priv Esc.md",
+    "knowledge/Domain Enumeration.md",
     "knowledge/1. Domain, Policy & Controller Enumeration.md",
     "Untitled.canvas",
     "Image",

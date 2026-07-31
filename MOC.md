@@ -3,7 +3,7 @@
 
 ![[Pasted image 20260730230516.png]]
 ## 2.  [[Domain Enumeration]]
-3. [[]]
+## 3. [[Priv Esc]]
 
 ### Tools
 [[Tools]]
