@@ -11,14 +11,17 @@
             "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "knowledge/Domain Enumeration.md",
-                "mode": "source",
-                "source": false
+                "file": "Untitled.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Domain Enumeration"
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled"
             }
           }
         ]
@@ -94,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "knowledge/Domain Enumeration.md",
+                "file": "Untitled.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +107,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Domain Enumeration"
+              "title": "Backlinks for Untitled"
             }
           },
           {
@@ -186,11 +189,13 @@
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
     "MOC.md",
-    "knowledge/3. Computer Enumeration.md",
+    "Untitled.canvas",
+    "Image",
     "knowledge/Domain Enumeration.md",
     "knowledge/11. User OR Admin Hunting.md",
-    "knowledge/Invisi-Shell.md",
     "knowledge/Tools.md",
+    "knowledge/3. Computer Enumeration.md",
+    "knowledge/Invisi-Shell.md",
     "knowledge/PowerView.md",
     "knowledge/10. Trusts & Forest Enumeration.md",
     "knowledge/9. GPO & OU Enumeration.md",
@@ -201,7 +206,7 @@
     "knowledge/4. Group & Group Member Enumeration.md",
     "knowledge/2. User Enumeration.md",
     "knowledge/1. Domain, Policy & Controller Enumeration.md",
-    "Pasted image 20260730230516.png",
+    "Image/Pasted image 20260730230516.png",
     "knowledge/PowerHuntShares.md",
     "knowledge/ADModule.md",
     "knowledge/Offensive PowerShell and .NET Tradecraft.md",
@@ -211,7 +216,6 @@
     "knowledge/SharpView (C.md",
     "knowledge/Bypassing AV Signatures for PowerShell.md",
     "knowledge/Execution Policy.md",
-    "knowledge/Cradle Download.md",
     "knowledge"
   ]
 }
