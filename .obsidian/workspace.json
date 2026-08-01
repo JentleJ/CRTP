@@ -11,14 +11,17 @@
             "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "MOC.md",
-                "mode": "source",
-                "source": false
+                "file": "Untitled.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "MOC"
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled"
             }
           }
         ]
@@ -96,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MOC.md",
+                "file": "Untitled.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,13 +190,13 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "MOC.md",
+    "Untitled.canvas",
     "Image/Pasted image 20260730230516.png",
     "AD Attack Methodology.md",
-    "MOC.md",
     "knowledge/Domain Enumeration.md",
     "knowledge/1. Domain, Policy & Controller Enumeration.md",
     "Local Priv Esc tools.md",
-    "Untitled.canvas",
     "Local Priv Esc.md",
     "knowledge/Tools.md",
     "knowledge/Offensive PowerShell and .NET Tradecraft.md",
