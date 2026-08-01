@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MOC.md",
+                "file": "Core.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC"
+              "title": "Core"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MOC.md",
+                "file": "Core.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,8 +187,10 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/Cross-Trust and Forest Escalation.md",
+    "Knowledge/Enumeration.md",
+    "Core.md",
     "MOC.md",
+    "Knowledge/Cross-Trust and Forest Escalation.md",
     "Knowledge",
     "Knowledge/Defense Evasion (MDE and MDI bypass).md",
     "Persistence.md",
@@ -199,7 +201,6 @@
     "Knowledge/Domain Dominance.md",
     "Knowledge/Lateral Movement.md",
     "Knowledge/Local PrivEsc.md",
-    "Knowledge/Enumeration.md",
     "Untitled.canvas",
     "00 MOC/Offensive PowerShell and .NET Tradecraft.md",
     "00 MOC/Monitoring and Detection.md",
