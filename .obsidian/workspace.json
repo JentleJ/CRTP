@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Basic Enumeration.md",
+                "file": "PowerView.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Basic Enumeration"
+              "title": "PowerView"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Basic Enumeration.md",
+                "file": "PowerView.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,8 +187,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/Domain Enumeration.md",
     "Basic Enumeration.md",
+    "PowerView.md",
+    "Knowledge/Domain Enumeration.md",
     "MOC.md",
     "How To Start.md",
     "Offensive PowerShell and .NET tradecraft.md",
@@ -216,7 +217,6 @@
     "00 MOC/Bypassing Defenses (MDE and MDI).md",
     "00 MOC/Lateral Movement.md",
     "02 Techniques/Lateral-Movement/DCSync.md",
-    "00 MOC/Local Priv Esc.md",
     "Attachments/Pasted image 20260730230516.png",
     "Attachments",
     "MOC.md.tmp.30484.64f8ffb7d22c",
