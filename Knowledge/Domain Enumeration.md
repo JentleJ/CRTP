@@ -1,5 +1,5 @@
 1 - [[Basic Enumeration]]
-2 - [[Users & Computers Enumeration]]
+2 - [[Share & File Enumeration]]
 3 - [[Groups & Members Enumeration]]
 4 - [[Shares, Sessions & File Enumeration]]
 5 - [[ACLs & ACEs Enumeration]]
