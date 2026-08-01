@@ -24,7 +24,7 @@ _อธิบาย:_
 
 #### 🔍 การสแกนหาโฟลเดอร์แชร์และวิเคราะห์สิทธิ์
 
-```
+```powershell
 # รันการสำรวจ SMB Shares ตามรายชื่อเครื่องเป้าหมาย และส่งออกรายงานไปยังไดเรกทอรีที่กำหนด
 Invoke-HuntSMBShares -NoPing -OutputDirectory C:\AD\Tools -HostList C:\AD\Tools\servers.txt
 ```

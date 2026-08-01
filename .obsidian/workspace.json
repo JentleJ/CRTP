@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PowerView.md",
+                "file": "SOAPHound.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PowerView"
+              "title": "SOAPHound"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "PowerView.md",
+                "file": "SOAPHound.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,12 +187,15 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Share & File Enumeration.md",
-    "PowerHuntShares.md",
+    "BloodHound & SOAPHound Enumeration.md",
+    "SOAPHound.md",
+    "BloodHound.md",
     "Knowledge/Domain Enumeration.md",
+    "Share & File Enumeration.md",
+    "PowerView.md",
+    "PowerHuntShares.md",
     "Basic Enumeration.md",
     "AD Module.md",
-    "PowerView.md",
     "MOC.md",
     "How To Start.md",
     "Offensive PowerShell and .NET tradecraft.md",
@@ -214,9 +217,6 @@
     "00 MOC/Introduction to Active Directory and Attack Methodology.md",
     "00 MOC/Domain Priv Esc.md",
     "00 MOC/Domain Persistence.md",
-    "00 MOC/Domain Enumeration.md",
-    "00 MOC/Cross Trust Attacks.md",
-    "00 MOC/Conclusion.md",
     "Attachments/Pasted image 20260730230516.png",
     "Attachments",
     "MOC.md.tmp.30484.64f8ffb7d22c",
