@@ -1,0 +1,16 @@
+# Monitoring and Detection
+
+- [[Attack Paths Overview]]
+- [[Protect and Limit Domain Admins]]
+- [[Isolate Administrative Workstations (PAW)]]
+- [[Secure Local Administrators (LAPS)]]
+- [[Time-Bound Administration - JIT and JEA]]
+- [[ESAE (Red Forest)]]
+- [[Privileged Access Strategy]]
+- [[Enterprise Access Model]]
+- [[Credential Guard]]
+- [[Device Guard (WDAC)]]
+- [[MDI and MDI Bypass]]
+- [[Detecting Ticket Forging and Replay]]
+- [[Detecting Kerberoasting]]
+- [[Deception (Honey Objects and Users)]]

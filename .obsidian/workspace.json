@@ -11,17 +11,14 @@
             "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Untitled.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "00 MOC/Domain Enumeration.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Untitled"
+              "icon": "lucide-file",
+              "title": "Domain Enumeration"
             }
           }
         ]
@@ -99,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Untitled.canvas",
+                "file": "00 MOC/Domain Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,35 +187,46 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "02 Techniques/Enumeration/Domain Enumeration - Users, Computers, Groups.md",
+    "00 MOC/Domain Enumeration.md",
+    "00 MOC/Local Priv Esc.md",
+    "00 MOC/Monitoring and Detection.md",
+    "00 MOC/Offensive PowerShell and .NET Tradecraft.md",
+    "00 MOC/Lateral Movement.md",
+    "00 MOC/Introduction to Active Directory and Attack Methodology.md",
+    "00 MOC/Domain Priv Esc.md",
+    "00 MOC/Domain Persistence.md",
+    "00 MOC/Cross Trust Attacks.md",
+    "00 MOC/Conclusion.md",
+    "00 MOC/Bypassing Defenses (MDE and MDI).md",
+    "01 Concepts/Kerberos Authentication.md",
+    "01 Concepts/Domain Trusts and Transitivity.md",
+    "01 Concepts/Delegation Types (Unconstrained, Constrained, RBCD).md",
+    "01 Concepts/AD CS Basics.md",
     "MOC.md",
     "Untitled.canvas",
+    "Templates/Tool.md",
+    "Templates/Technique.md",
+    "Templates/Learning Objective.md",
+    "05 Learning Objectives/LO06 - GPO abuse.md",
+    "05 Learning Objectives/LO01 - Enumerate BloodHound and shares.md",
+    "Attachments/Pasted image 20260730230516.png",
+    "Attachments",
+    "MOC.md.tmp.30484.64f8ffb7d22c",
+    "05 Learning Objectives/LO Index.md",
+    "05 Learning Objectives/LO Index.md.tmp.30484.96761d33bec4",
+    "05 Learning Objectives/LO23 - Opsec-friendly MDE-MDI bypass.md",
+    "06 Lab Environment/Lab Topology.md",
+    "06 Lab Environment/Lab Topology.canvas",
+    "06 Lab Environment",
+    "05 Learning Objectives/LO23 - Opsec-friendly MDE/MDI bypass.md",
+    "05 Learning Objectives/LO23 - Opsec-friendly MDE",
+    "00 MOC",
+    "05 Learning Objectives",
+    "04 Detection & Defense",
+    "03 Tools",
+    "02 Techniques/Persistence",
     "Image/Pasted image 20260730230516.png",
-    "AD Attack Methodology.md",
-    "knowledge/Domain Enumeration.md",
-    "knowledge/1. Domain, Policy & Controller Enumeration.md",
-    "Local Priv Esc tools.md",
-    "Local Priv Esc.md",
-    "knowledge/Tools.md",
-    "knowledge/Offensive PowerShell and .NET Tradecraft.md",
-    "knowledge/8. ACLs (Access Control Lists) Enumeration.md",
-    "knowledge/3. Computer Enumeration.md",
-    "Image",
-    "knowledge/11. User OR Admin Hunting.md",
-    "knowledge/Invisi-Shell.md",
-    "knowledge/PowerView.md",
-    "knowledge/10. Trusts & Forest Enumeration.md",
-    "knowledge/9. GPO & OU Enumeration.md",
-    "knowledge/7. BloodHound & SOAPHound Enumeration.md",
-    "knowledge/6. Shares & Sensitive File Enumeration.md",
-    "knowledge/5. Local Group & Active Session Enumeration.md",
-    "knowledge/4. Group & Group Member Enumeration.md",
-    "knowledge/2. User Enumeration.md",
-    "Pasted image 20260730230516.png",
-    "knowledge/PowerHuntShares.md",
-    "knowledge/ADModule.md",
-    "knowledge/Powershell Script and Module.md",
-    "knowledge/Introduction to Active Directory and Attack Methodology.md",
-    "knowledge/BloodHound.md",
-    "knowledge"
+    "Pasted image 20260730230516.png"
   ]
 }

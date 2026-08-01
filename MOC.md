@@ -10,9 +10,13 @@
 ## 6. [[Domain Priv Esc]]
 ## 7. [[Domain Persistence]]
 ## 8. [[Cross Trust Attacks]]
-## 9. [[Bypassing Defenses (MDR and MDI)]]
+## 9. [[Bypassing Defenses (MDE and MDI)]]
 ## 10. [[Monitoring and Detection]]
 ## 11. [[Conclusion]]
 
 ### Tools
-[[Tools]]
+[[Tools Index]]
+
+### Reference
+[[LO Index]] - lab checklist (23 objectives)
+[[Lab Topology]] - dollarcorp / moneycorp / eurocorp map
