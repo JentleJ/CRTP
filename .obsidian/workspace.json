@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Basic Enumeration.md",
+                "file": "Knowledge/Domain Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Basic Enumeration"
+              "title": "Domain Enumeration"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ะำห",
+                "query": "t",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Basic Enumeration.md",
+                "file": "Knowledge/Domain Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -189,17 +189,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0c922aa06ae1beb4",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "User Hunting & Local Admin Enumeration.md",
+    "MOC.md",
+    "Knowledge/Local PrivEsc.md",
     "Knowledge/Domain Enumeration.md",
+    "User Hunting & Local Admin Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "ACLs Enumeration.md",
     "Knowledge/Share & File Enumeration.md",
     "Knowledge/PowerView.md",
-    "MOC.md",
-    "Knowledge/Local PrivEsc.md",
     "GPO & OU Enumeration.md",
     "Tools.md",
     "Invoke-SessionHunter.md",
