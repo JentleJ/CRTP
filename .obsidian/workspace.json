@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ACLs Enumeration.md",
+                "file": "Knowledge/Basic Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACLs Enumeration"
+              "title": "Basic Enumeration"
             }
           }
         ]
@@ -42,8 +42,8 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "showSearch": true,
+                "searchQuery": "Domain"
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "ะำห",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -71,12 +71,16 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -96,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ACLs Enumeration.md",
+                "file": "Knowledge/Basic Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -185,23 +189,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0c922aa06ae1beb4",
   "lastOpenFiles": [
+    "User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
-    "Knowledge/Share & File Enumeration.md",
     "Knowledge/Basic Enumeration.md",
+    "Knowledge/BloodHound & SOAPHound Enumeration.md",
+    "ACLs Enumeration.md",
+    "Knowledge/Share & File Enumeration.md",
     "Knowledge/PowerView.md",
     "MOC.md",
     "Knowledge/Local PrivEsc.md",
     "GPO & OU Enumeration.md",
     "Tools.md",
-    "User Hunting & Local Admin Enumeration.md",
     "Invoke-SessionHunter.md",
     "Trusts & Forest Enumeration.md",
-    "ACLs Enumeration.md",
     "Knowledge/Offensive PowerShell and .NET tradecraft.md",
     "Knowledge/AD Module.md",
-    "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/SOAPHound.md",
     "Knowledge/BloodHound.md",
     "Knowledge/PowerHuntShares.md",
