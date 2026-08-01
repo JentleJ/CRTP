@@ -1,4 +1,6 @@
 ![[Pasted image 20260730230516.png]]
+
+[[AD Attack Methodology]]
 ## 1. [[Introduction to Active Directory and Attack Methodology]] ติดไว้ก่อน
 ## 2. [[Offensive PowerShell and .NET Tradecraft]] ติดไว้ก่อน
 ## 3.  [[Domain Enumeration]]
