@@ -5,3 +5,6 @@
 5 - [[GPO & OU Enumeration]]
 6 - [[Trusts & Forest Enumeration]]
 7 - [[User Hunting & Local Admin Enumeration]]
+
+## เจออะไรแล้วน้ำแตก --> [[Potential From Enumeration]]
+
