@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Domain Enumeration.md",
+                "file": "Basic Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Domain Enumeration"
+              "title": "Basic Enumeration"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Domain Enumeration.md",
+                "file": "Basic Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,8 +187,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "MOC.md",
     "Knowledge/Domain Enumeration.md",
+    "Basic Enumeration.md",
+    "MOC.md",
     "How To Start.md",
     "Offensive PowerShell and .NET tradecraft.md",
     "Core.md",
@@ -216,7 +217,6 @@
     "00 MOC/Lateral Movement.md",
     "02 Techniques/Lateral-Movement/DCSync.md",
     "00 MOC/Local Priv Esc.md",
-    "02 Techniques/Enumeration/Assume Breach Methodology.md",
     "Attachments/Pasted image 20260730230516.png",
     "Attachments",
     "MOC.md.tmp.30484.64f8ffb7d22c",
