@@ -1,0 +1,7 @@
+Phase 1 → [[Enumeration]]
+Phase 2 →[[ Local PrivEsc]]
+Phase 3 → [[Lateral Movement]]
+Phase 4 → [[Domain Dominance]]
+Phase 5 → [[Persistence]]
+Phase 6 → [[Cross-Trust and Forest Escalation]]
+Phase 7 → [[Defense Evasion (MDE and MDI bypass)]]
