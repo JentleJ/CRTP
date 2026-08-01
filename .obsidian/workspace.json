@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GPO & OU Enumeration.md",
+                "file": "Invoke-SessionHunter.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GPO & OU Enumeration"
+              "title": "Invoke-SessionHunter"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "GPO & OU Enumeration.md",
+                "file": "Invoke-SessionHunter.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,10 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "User Hunting & Local Admin Enumeration.md",
+    "Invoke-SessionHunter.md",
     "Knowledge/Domain Enumeration.md",
+    "Trusts & Forest Enumeration.md",
     "GPO & OU Enumeration.md",
     "ACLs Enumeration.md",
     "MOC.md",
@@ -214,9 +217,6 @@
     "Knowledge/Domain Dominance.md",
     "Knowledge/Lateral Movement.md",
     "Untitled.canvas",
-    "00 MOC/Offensive PowerShell and .NET Tradecraft.md",
-    "00 MOC/Monitoring and Detection.md",
-    "00 MOC/Introduction to Active Directory and Attack Methodology.md",
     "Attachments/Pasted image 20260730230516.png",
     "Attachments",
     "MOC.md.tmp.30484.64f8ffb7d22c",

@@ -49,13 +49,10 @@ _อธิบาย:_
 
 การดึงข้อมูล OU โดยใช้ Commandlet มาตรฐานของ Microsoft
 
-```
+```powershell
 # ดึงรายชื่อ Organizational Units (OUs) ทั้งหมดพร้อมรายละเอียดพร็อพเพอร์ตี้
 Get-ADOrganizationalUnit -Filter * -Properties *
 ```
-
 _อธิบาย:_ ใช้ค้นหาและแสดงรายละเอียดโครงสร้าง OU ทั้งหมดในระบบผ่าน AD Module
 
 ---
-
-💡 พร้อมไปต่อหัวข้อที่ 6 **การตรวจสอบความสัมพันธ์ระหว่างโดเมนและฟอเรสต์ (Trusts & Forest Enumeration)** เลยไหมครับ?
