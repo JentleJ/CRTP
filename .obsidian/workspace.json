@@ -11,14 +11,17 @@
             "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
-                "mode": "source",
-                "source": false
+                "file": "ยังไม่ได้ตั้งชื่อ.canvas",
+                "viewState": {
+                  "x": 221.400390625,
+                  "y": 0,
+                  "zoom": -0.3333333333333333
+                }
               },
-              "icon": "lucide-file",
-              "title": "User Hunting & Local Admin Enumeration"
+              "icon": "lucide-layout-dashboard",
+              "title": "ยังไม่ได้ตั้งชื่อ"
             }
           }
         ]
@@ -99,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
+                "file": "ยังไม่ได้ตั้งชื่อ.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +193,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/ACLs Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
+    "ยังไม่ได้ตั้งชื่อ.canvas",
+    "Knowledge/ACLs Enumeration.md",
     "MOC.md",
     "Knowledge/Domain Dominance.md",
     "Knowledge/Domain Enumeration.md",
@@ -216,7 +220,6 @@
     "Knowledge",
     "Knowledge/Defense Evasion (MDE and MDI bypass).md",
     "Knowledge/Persistence.md",
-    "Defense Evasion - MDE/MDI bypass.md",
     "Defense Evasion - MDE",
     "Defense Evasion (MDE",
     "Untitled.canvas",

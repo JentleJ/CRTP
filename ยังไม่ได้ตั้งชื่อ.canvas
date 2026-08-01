@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"da9eea55729afea1","type":"text","text":"DC","x":-20,"y":-336,"width":340,"height":320,"color":"4"},
+		{"id":"5cf29a0a46b1383f","type":"text","text":"KDC","x":75,"y":-254,"width":150,"height":156,"color":"1"},
+		{"id":"d42656d1b8968c45","x":-300,"y":-213,"width":80,"height":73,"color":"1","type":"text","text":"User"},
+		{"id":"b547a8ba3309d7aa","type":"text","text":"Service","x":560,"y":-213,"width":100,"height":73,"color":"1"}
+	],
+	"edges":[]
+}
