@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ACLs Enumeration.md",
+                "file": "Knowledge/ACLs Enumeration.md",
                 "mode": "source",
                 "source": false
               },
@@ -43,7 +43,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": "Domain"
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Set-DomainUserPassword",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -100,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ACLs Enumeration.md",
+                "file": "Knowledge/ACLs Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -189,22 +188,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0c922aa06ae1beb4",
+  "active": "31a3ac51706a9356",
   "lastOpenFiles": [
-    "Knowledge/Domain Enumeration.md",
-    "Potential From Enumeration.md",
+    "Knowledge/User Hunting & Local Admin Enumeration.md",
     "MOC.md",
+    "Knowledge/Domain Dominance.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/Potential From Enumeration.md",
+    "Knowledge/ACLs Enumeration.md",
     "Knowledge/Local PrivEsc.md",
-    "User Hunting & Local Admin Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
-    "ACLs Enumeration.md",
     "Knowledge/Share & File Enumeration.md",
     "Knowledge/PowerView.md",
-    "GPO & OU Enumeration.md",
-    "Tools.md",
-    "Invoke-SessionHunter.md",
-    "Trusts & Forest Enumeration.md",
+    "Knowledge/GPO & OU Enumeration.md",
+    "Knowledge/Tools.md",
+    "Knowledge/Invoke-SessionHunter.md",
+    "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/Offensive PowerShell and .NET tradecraft.md",
     "Knowledge/AD Module.md",
     "Knowledge/SOAPHound.md",
@@ -218,7 +218,6 @@
     "Knowledge/Persistence.md",
     "Defense Evasion - MDE/MDI bypass.md",
     "Defense Evasion - MDE",
-    "Defense Evasion (MDE/MDI bypass).md",
     "Defense Evasion (MDE",
     "Untitled.canvas",
     "Attachments/Pasted image 20260730230516.png",
