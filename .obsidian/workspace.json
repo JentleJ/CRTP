@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Basic Enumeration.md",
+                "file": "Knowledge/PowerView.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Basic Enumeration"
+              "title": "PowerView"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Basic Enumeration.md",
+                "file": "Knowledge/PowerView.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,6 +187,7 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/Basic Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "MOC.md",
     "Knowledge/Local PrivEsc.md",
@@ -204,7 +205,6 @@
     "Knowledge/Share & File Enumeration.md",
     "Knowledge/PowerView.md",
     "Knowledge/PowerHuntShares.md",
-    "Knowledge/Basic Enumeration.md",
     "Knowledge/How To Start.md",
     "Core.md",
     "Knowledge/Cross-Trust and Forest Escalation.md",
