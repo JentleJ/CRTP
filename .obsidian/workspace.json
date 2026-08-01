@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Local Priv Esc tools.md",
+                "file": "MOC.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Local Priv Esc tools"
+              "title": "MOC"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Local Priv Esc tools.md",
+                "file": "MOC.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,8 +187,8 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "knowledge/Tools.md",
     "Local Priv Esc tools.md",
+    "knowledge/Tools.md",
     "MOC.md",
     "Local Priv Esc.md",
     "knowledge/Offensive PowerShell and .NET Tradecraft.md",
