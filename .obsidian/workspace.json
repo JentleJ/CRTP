@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/ACLs Enumeration.md",
+                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACLs Enumeration"
+              "title": "User Hunting & Local Admin Enumeration"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 448.70001220703125
+    "width": 200
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/ACLs Enumeration.md",
+                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -188,14 +188,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "31a3ac51706a9356",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/ACLs Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "MOC.md",
     "Knowledge/Domain Dominance.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Potential From Enumeration.md",
-    "Knowledge/ACLs Enumeration.md",
     "Knowledge/Local PrivEsc.md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
