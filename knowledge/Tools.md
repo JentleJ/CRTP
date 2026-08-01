@@ -7,3 +7,4 @@
 [[PowerHuntShares]]
 
 ## Priv Esc
+[[Local Priv Esc tools]]
