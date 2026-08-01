@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/Domain Enumeration.md",
+                "file": "00 MOC/Introduction to Active Directory and Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Domain Enumeration"
+              "title": "Introduction to Active Directory and Attack Methodology"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 MOC/Domain Enumeration.md",
+                "file": "00 MOC/Introduction to Active Directory and Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,18 +187,19 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "02 Techniques/Enumeration/Domain Enumeration - Users, Computers, Groups.md",
-    "00 MOC/Domain Enumeration.md",
+    "02 Techniques/Enumeration/Assume Breach Methodology.md",
+    "00 MOC/Introduction to Active Directory and Attack Methodology.md",
+    "00 MOC/Lateral Movement.md",
     "00 MOC/Local Priv Esc.md",
     "00 MOC/Monitoring and Detection.md",
     "00 MOC/Offensive PowerShell and .NET Tradecraft.md",
-    "00 MOC/Lateral Movement.md",
-    "00 MOC/Introduction to Active Directory and Attack Methodology.md",
     "00 MOC/Domain Priv Esc.md",
     "00 MOC/Domain Persistence.md",
+    "00 MOC/Domain Enumeration.md",
     "00 MOC/Cross Trust Attacks.md",
     "00 MOC/Conclusion.md",
     "00 MOC/Bypassing Defenses (MDE and MDI).md",
+    "02 Techniques/Enumeration/Domain Enumeration - Users, Computers, Groups.md",
     "01 Concepts/Kerberos Authentication.md",
     "01 Concepts/Domain Trusts and Transitivity.md",
     "01 Concepts/Delegation Types (Unconstrained, Constrained, RBCD).md",
@@ -219,7 +220,6 @@
     "06 Lab Environment/Lab Topology.md",
     "06 Lab Environment/Lab Topology.canvas",
     "06 Lab Environment",
-    "05 Learning Objectives/LO23 - Opsec-friendly MDE/MDI bypass.md",
     "05 Learning Objectives/LO23 - Opsec-friendly MDE",
     "00 MOC",
     "05 Learning Objectives",
