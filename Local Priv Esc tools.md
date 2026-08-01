@@ -1,3 +1,0 @@
-PowerUp
-WinPEAS
-PrivescCheck
