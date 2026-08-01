@@ -1,7 +1,0 @@
-- **[[Core]]** — Domain info, Users, Computers, Groups (รวม local groups และ sessions)
-- **[[Shares]]** — Find-DomainShare, ไฟล์ sensitive, fileservers, PowerHuntShares
-- **[[ACLs]]** — DACL/SACL, interesting ACEs, BloodHound ACL analysis
-- **[[GPO & OU]]** — GPO listing, Restricted Groups, OU structure, GPO-to-OU mapping
-- **[[Trusts & Forest]]** — Trust types, directions, transitivity, domain/forest mapping
-- **[[User Hunting]]** — Find local admin access, DA session hunting, stealth options (Invoke-SessionHunter)
-- **[[BloodHound]]** — SharpHound (Legacy + CE), SOAPHound, Cypher queries, attack path visualization
