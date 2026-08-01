@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Invoke-SessionHunter.md",
+                "file": "Knowledge/Local PrivEsc.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Invoke-SessionHunter"
+              "title": "Local PrivEsc"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Invoke-SessionHunter.md",
+                "file": "Knowledge/Local PrivEsc.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,13 +187,13 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "MOC.md",
+    "Knowledge/Domain Enumeration.md",
     "User Hunting & Local Admin Enumeration.md",
     "Invoke-SessionHunter.md",
-    "Knowledge/Domain Enumeration.md",
     "Trusts & Forest Enumeration.md",
     "GPO & OU Enumeration.md",
     "ACLs Enumeration.md",
-    "MOC.md",
     "Knowledge/Offensive PowerShell and .NET tradecraft.md",
     "Knowledge/AD Module.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
