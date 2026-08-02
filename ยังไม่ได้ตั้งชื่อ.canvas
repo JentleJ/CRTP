@@ -1,13 +1,4 @@
 {
-	"nodes":[
-		{"id":"da9eea55729afea1","type":"text","text":"DC","x":-20,"y":-336,"width":340,"height":320,"color":"4"},
-		{"id":"d42656d1b8968c45","type":"text","text":"User","x":-300,"y":-213,"width":80,"height":73,"color":"1"},
-		{"id":"b547a8ba3309d7aa","type":"text","text":"Service","x":560,"y":-213,"width":100,"height":73,"color":"1"},
-		{"id":"5cf29a0a46b1383f","type":"text","text":"KDC","x":20,"y":-283,"width":265,"height":243,"color":"1"},
-		{"id":"849cc05c8c5bf5ad","x":40,"y":-196,"width":84,"height":70,"color":"3","type":"text","text":"AS"},
-		{"id":"3ffd90e75f163d6b","type":"text","text":"TGS","x":180,"y":-196,"width":84,"height":70,"color":"3"}
-	],
-	"edges":[
-		{"id":"f743a9101445ba4f","fromNode":"849cc05c8c5bf5ad","fromSide":"left","toNode":"d42656d1b8968c45","toSide":"right"}
-	]
+	"nodes":[],
+	"edges":[]
 }

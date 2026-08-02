@@ -1,4 +1,5 @@
 ### Methodology
+Phase zero → [[Basic AD]]
 Phase 0 → [[How To Start]]
 Phase 1 → [[Domain Enumeration]]
 Phase 2 →[[ Local PrivEsc]]

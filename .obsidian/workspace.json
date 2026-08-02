@@ -11,17 +11,14 @@
             "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "ยังไม่ได้ตั้งชื่อ.canvas",
-                "viewState": {
-                  "x": 221.400390625,
-                  "y": 0,
-                  "zoom": -0.3333333333333333
-                }
+                "file": "SID.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "ยังไม่ได้ตั้งชื่อ"
+              "icon": "lucide-file",
+              "title": "SID"
             }
           }
         ]
@@ -102,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ยังไม่ได้ตั้งชื่อ.canvas",
+                "file": "SID.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,10 +190,13 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/User Hunting & Local Admin Enumeration.md",
-    "ยังไม่ได้ตั้งชื่อ.canvas",
-    "Knowledge/ACLs Enumeration.md",
+    "Basic AD.md",
+    "SID.md",
     "MOC.md",
+    "Knowledge/How To Start.md",
+    "ยังไม่ได้ตั้งชื่อ.canvas",
+    "Knowledge/User Hunting & Local Admin Enumeration.md",
+    "Knowledge/ACLs Enumeration.md",
     "Knowledge/Domain Dominance.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Potential From Enumeration.md",
@@ -214,12 +214,10 @@
     "Knowledge/SOAPHound.md",
     "Knowledge/BloodHound.md",
     "Knowledge/PowerHuntShares.md",
-    "Knowledge/How To Start.md",
     "Core.md",
     "Knowledge/Cross-Trust and Forest Escalation.md",
     "Knowledge",
     "Knowledge/Defense Evasion (MDE and MDI bypass).md",
-    "Knowledge/Persistence.md",
     "Defense Evasion - MDE",
     "Defense Evasion (MDE",
     "Untitled.canvas",
