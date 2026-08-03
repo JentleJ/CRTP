@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Template/Golden Ticket.md",
+                "file": "Golden Ticket.md",
                 "mode": "source",
                 "source": false
               },
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Template/Golden Ticket.md",
+                "file": "Golden Ticket.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,18 +190,19 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Template",
-    "Basic AD.md",
-    "Template/Golden Ticket.md",
-    "Priv Esc.md",
-    "ACL.md",
-    "MOC.md",
+    "Template/ชื่อท่า.md",
+    "Golden Ticket.md",
+    "ยังไม่ได้ตั้งชื่อ.canvas",
     "BloodHound อ่านได้แค่ไหน.md",
+    "Priv Esc.md",
+    "SID.md",
+    "Basic AD.md",
+    "MOC.md",
+    "Template",
+    "ACL.md",
     "Knowledge/BloodHound.md",
     "Knowledge/Tools.md",
-    "SID.md",
     "Knowledge/How To Start.md",
-    "ยังไม่ได้ตั้งชื่อ.canvas",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "Knowledge/Domain Dominance.md",
@@ -229,7 +230,6 @@
     "06 Lab Environment",
     "05 Learning Objectives/LO23 - Opsec-friendly MDE",
     "00 MOC",
-    "05 Learning Objectives",
     "Image/Pasted image 20260730230516.png",
     "Pasted image 20260730230516.png"
   ]
