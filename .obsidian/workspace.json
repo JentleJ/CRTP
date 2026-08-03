@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ชื่อท่าโจมตี.md",
+                "file": "Template/Golden Ticket.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ชื่อท่าโจมตี"
+              "title": "Golden Ticket"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ชื่อท่าโจมตี.md",
+                "file": "Template/Golden Ticket.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Template",
     "Basic AD.md",
-    "ชื่อท่าโจมตี.md",
+    "Template/Golden Ticket.md",
     "Priv Esc.md",
     "ACL.md",
     "MOC.md",
@@ -216,7 +217,6 @@
     "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/Offensive PowerShell and .NET tradecraft.md",
     "Knowledge/AD Module.md",
-    "Knowledge/SOAPHound.md",
     "Knowledge",
     "Defense Evasion - MDE",
     "Defense Evasion (MDE",
