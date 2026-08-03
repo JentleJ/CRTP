@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MOC.md",
+                "file": "knowledge/BloodHound & SOAPHound Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC"
+              "title": "BloodHound & SOAPHound Enumeration"
             }
           }
         ],
@@ -111,7 +111,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MOC.md",
+                "file": "knowledge/BloodHound & SOAPHound Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -203,8 +203,10 @@
   },
   "active": "82026b8fe5f09ccd",
   "lastOpenFiles": [
-    "conflict-files-obsidian-git.md",
+    "knowledge/Domain Enumeration.md",
+    "knowledge/Potential From Enumeration.md",
     "MOC.md",
+    "conflict-files-obsidian-git.md",
     "SID.md",
     "Priv Esc.md",
     "ACL.md",
@@ -215,7 +217,6 @@
     "knowledge/Trusts & Forest Enumeration.md",
     "knowledge/Share & File Enumeration.md",
     "knowledge/SOAPHound.md",
-    "knowledge/Potential From Enumeration.md",
     "knowledge/Persistence.md",
     "knowledge/Offensive PowerShell and .NET tradecraft.md",
     "knowledge/Local PrivEsc.md",
@@ -229,7 +230,6 @@
     "knowledge/BloodHound & SOAPHound Enumeration.md",
     "knowledge/Basic Enumeration.md",
     "knowledge/AD Module.md",
-    "knowledge/ACLs Enumeration.md",
     "Untitled.canvas",
     "Image",
     "Image/Pasted image 20260730230516.png",
