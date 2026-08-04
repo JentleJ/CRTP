@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "knowledge/BloodHound & SOAPHound Enumeration.md",
+                "file": "ACL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BloodHound & SOAPHound Enumeration"
+              "title": "ACL"
             }
           }
         ],
@@ -111,7 +111,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "knowledge/BloodHound & SOAPHound Enumeration.md",
+                "file": "ACL.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -204,6 +204,7 @@
   "active": "82026b8fe5f09ccd",
   "lastOpenFiles": [
     "knowledge/Domain Enumeration.md",
+    "knowledge/BloodHound & SOAPHound Enumeration.md",
     "knowledge/Potential From Enumeration.md",
     "MOC.md",
     "conflict-files-obsidian-git.md",
@@ -227,7 +228,6 @@
     "knowledge/Domain Dominance.md",
     "knowledge/Defense Evasion (MDE and MDI bypass).md",
     "knowledge/Cross-Trust and Forest Escalation.md",
-    "knowledge/BloodHound & SOAPHound Enumeration.md",
     "knowledge/Basic Enumeration.md",
     "knowledge/AD Module.md",
     "Untitled.canvas",
