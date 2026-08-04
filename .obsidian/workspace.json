@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Unconstrained Delegation Abuse.md",
+                "file": "Attack/DCSync.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unconstrained Delegation Abuse"
+              "title": "DCSync"
             }
           }
         ],
@@ -203,10 +203,10 @@
   },
   "active": "82026b8fe5f09ccd",
   "lastOpenFiles": [
+    "Attack/Unconstrained Delegation Abuse.md",
     "Attack/Constrained Delegation Abuse.md",
     "Attack/Golden Ticket.md",
     "Attack/DCSync.md",
-    "Attack/Unconstrained Delegation Abuse.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Basic AD.md",
     "ACL.md",
