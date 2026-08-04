@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Basic AD.md",
+                "file": "Attack/Unconstrained Delegation Abuse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Basic AD"
+              "title": "Unconstrained Delegation Abuse"
             }
           }
         ],
@@ -203,15 +203,16 @@
   },
   "active": "82026b8fe5f09ccd",
   "lastOpenFiles": [
+    "Attack/DCSync.md",
+    "Attack/Unconstrained Delegation Abuse.md",
+    "Attack/Golden Ticket.md",
+    "Basic AD.md",
     "ACL.md",
     "Template/ชื่อท่า.md",
-    "Attack/DCSync.md",
-    "Attack/Golden Ticket.md",
     "!MOC/Attack MOC.md",
     "!MOC/MOC.md",
     "!MOC",
     "Attack",
-    "Basic AD.md",
     "BloodHound อ่านได้แค่ไหน.md",
     "Priv Esc.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
@@ -232,7 +233,6 @@
     "knowledge/Invoke-SessionHunter.md",
     "knowledge/How To Start.md",
     "knowledge/GPO & OU Enumeration.md",
-    "knowledge/Domain Dominance.md",
     "Untitled.canvas",
     "Image",
     "Image/Pasted image 20260730230516.png",
