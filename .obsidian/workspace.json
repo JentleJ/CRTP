@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "knowledge/How To Start.md",
+                "file": "Evasion/sdfsf.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "How To Start"
+              "title": "sdfsf"
             }
           }
         ],
@@ -203,12 +203,14 @@
   },
   "active": "82026b8fe5f09ccd",
   "lastOpenFiles": [
+    "knowledge/How To Start.md",
+    "Evasion/sdfsf.md",
+    "Evasion",
     "!MOC/MOC.md",
     "knowledge/ACL.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Attack/Constrained Delegation Abuse.md",
     "knowledge/ทริคหลบเลี่ยง.md",
-    "knowledge/How To Start.md",
     "knowledge/Basic AD.md",
     "Template/ชื่อท่า.md",
     "Attack/Unconstrained Delegation Abuse.md",
