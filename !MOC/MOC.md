@@ -1,3 +1,4 @@
+[[ทริคหลบเลี่ยง]]
 ### Methodology
 Phase zero → [[Basic AD]]
 Phase 0 → [[How To Start]]
