@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "!MOC/Attack MOC.md",
+                "file": "Attack/Golden Ticket.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Attack MOC"
+              "title": "Golden Ticket"
             }
           }
         ],
@@ -203,8 +203,8 @@
   },
   "active": "82026b8fe5f09ccd",
   "lastOpenFiles": [
-    "Attack/Golden Ticket.md",
     "!MOC/Attack MOC.md",
+    "Attack/Golden Ticket.md",
     "!MOC/MOC.md",
     "!MOC",
     "Attack",
