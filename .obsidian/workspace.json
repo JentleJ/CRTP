@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Unconstrained Delegation Abuse.md",
+                "file": "Attack/Constrained Delegation Abuse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unconstrained Delegation Abuse"
+              "title": "Constrained Delegation Abuse"
             }
           }
         ],
@@ -203,8 +203,9 @@
   },
   "active": "82026b8fe5f09ccd",
   "lastOpenFiles": [
-    "Attack/DCSync.md",
     "Attack/Unconstrained Delegation Abuse.md",
+    "Attack/Constrained Delegation Abuse.md",
+    "Attack/DCSync.md",
     "Attack/Golden Ticket.md",
     "Basic AD.md",
     "ACL.md",
@@ -232,7 +233,6 @@
     "knowledge/Lateral Movement.md",
     "knowledge/Invoke-SessionHunter.md",
     "knowledge/How To Start.md",
-    "knowledge/GPO & OU Enumeration.md",
     "Untitled.canvas",
     "Image",
     "Image/Pasted image 20260730230516.png",
