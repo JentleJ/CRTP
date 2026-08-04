@@ -12,6 +12,7 @@
 	- **Domain SID** (เลขประจำตัวโดเมน)
 	- **Domain name / FQDN**
 
+---
 ## ⚔️ คำสั่งโจมตี (Attack Command)
 
 **วิธีที่ 1: [[Mimikatz]]**
@@ -28,17 +29,24 @@ Rubeus.exe golden /user:Administrator /domain:corp.local /sid:S-1-5-21-xxxxxxxxx
 ```powershell
 mimikatz # kerberos::ptt golden.kirbi
 ```
+
+---
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)
+
 - คุณได้ **TGT (Ticket Granting Ticket)** ปลอม ที่บอกว่า "ผมคือ Administrator"
 - ใช้ตั๋วนี้ขอเข้าถึงเครื่องไหนในโดเมนก็ได้ทันที โดยไม่ต้องรู้รหัสผ่านจริงของ Administrator เลย
 - ตั๋วนี้ใช้ได้แม้ระบบจะ **เปลี่ยนรหัสผ่าน Administrator แล้ว** เพราะมันผูกกับ `krbtgt` ไม่ใช่ผูกกับรหัส Administrator
 
 ## ➡️ ขั้นต่อไป (Next Step / Attack Path)
+
 - ใช้ตั๋วนี้เข้าถึง Domain Controller เครื่องอื่น หรือทำ **DCSync** ต่อ เพื่อดึงข้อมูลบัญชีทั้งโดเมน
 - ใช้เป็นทาง **Persistence** กลับเข้าระบบทีหลัง แม้จะถูกไล่ออกจากเครื่องแรกไปแล้ว
 ## 🛡️ ร่องรอยที่ทิ้งไว้ (Detection Notes - optional)
+
 - ตั๋วปลอมมักมีอายุการใช้งานผิดปกติ (default Mimikatz ตั้ง 10 ปี ถ้าไม่ระบุ `/endin` เอง) — ทีมรักษาความปลอดภัยเช็คจุดนี้ได้
 - Event ID 4624 (logon) ที่ไม่มี event 4768/4769 คู่กันตามปกติ ก็เป็นสัญญาณน่าสงสัย
 
 ## 💡 จุดที่ต้องระวัง / คำถามที่ชอบออกสอบ
--
+
+- Golden Ticket ต้องใช้ **krbtgt hash** เท่านั้น — อย่าสับสนกับ **Silver Ticket** ที่ใช้ hash ของ **service account** แทน (ปลอมได้แค่เข้าถึง service เดียว ไม่ใช่ทั้งโดเมน)
+- ถ้าเปลี่ยนรหัส `krbtgt` **2 ครั้งติดกัน** (ต้อง 2 ครั้งเพราะระบบเก็บ password history ไว้ 1 รุ่นเก่า) ตั๋วปลอมทั้งหมดจะใช้ไม่ได้ทันที — เป็นวิธีแก้ที่คนชอบถามว่า "ทำไมต้องเปลี่ยน 2 รอบ"
