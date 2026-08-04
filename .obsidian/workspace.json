@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ทริคหลบเลี่ยง.md",
+                "file": "knowledge/How To Start.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ทริคหลบเลี่ยง"
+              "title": "How To Start"
             }
           }
         ],
@@ -204,23 +204,23 @@
   "active": "82026b8fe5f09ccd",
   "lastOpenFiles": [
     "!MOC/MOC.md",
-    "ทริคหลบเลี่ยง.md",
+    "knowledge/ACL.md",
+    "ยังไม่ได้ตั้งชื่อ.canvas",
+    "Attack/Constrained Delegation Abuse.md",
+    "knowledge/ทริคหลบเลี่ยง.md",
     "knowledge/How To Start.md",
-    "Basic AD.md",
-    "ACL.md",
+    "knowledge/Basic AD.md",
     "Template/ชื่อท่า.md",
     "Attack/Unconstrained Delegation Abuse.md",
-    "Attack/Constrained Delegation Abuse.md",
     "Attack/Golden Ticket.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "SID.md",
+    "knowledge/SID.md",
     "Attack/DCSync.md",
     "!MOC/Attack MOC.md",
     "!MOC",
     "Attack",
-    "BloodHound อ่านได้แค่ไหน.md",
-    "Priv Esc.md",
-    "ยังไม่ได้ตั้งชื่อ.canvas",
+    "knowledge/BloodHound อ่านได้แค่ไหน.md",
+    "knowledge/Priv Esc.md",
     "conflict-files-obsidian-git.md",
     "Template",
     "knowledge/Domain Enumeration.md",
@@ -232,7 +232,6 @@
     "knowledge/SOAPHound.md",
     "knowledge/Persistence.md",
     "knowledge/Offensive PowerShell and .NET tradecraft.md",
-    "knowledge/Local PrivEsc.md",
     "Untitled.canvas",
     "Image",
     "Image/Pasted image 20260730230516.png",
