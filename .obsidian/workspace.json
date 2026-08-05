@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "1adaa0d08ae78419",
+        "id": "f3af93d319d20e79",
         "type": "tabs",
         "children": [
           {
-            "id": "4473a17048aeb594",
+            "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MOC.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "MOC"
-            }
-          },
-          {
-            "id": "82026b8fe5f09ccd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Evasion/sdfsf.md",
+                "file": "Evasion/Evasion Tools.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "sdfsf"
+              "title": "Evasion Tools"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -57,11 +42,11 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "File explorer"
             }
           },
           {
@@ -70,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "=",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +63,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Search"
+              "title": "ค้นหา"
             }
           },
           {
@@ -86,7 +71,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "บุ๊กมาร์ก"
             }
@@ -95,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -111,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ACL.md",
+                "file": "Evasion/Evasion Tools.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +109,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "แบ็คลิงค์"
             }
           },
           {
@@ -186,57 +174,63 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
+      "switcher:เปิด quick switcher": false,
+      "graph:เปิดมุมมองกราฟ": false,
+      "canvas:สร้างผืนผ้าใบใหม่": false,
+      "daily-notes:เปิดโน้ตของวันนี้": false,
+      "templates:แทรกเทมเพลต": false,
+      "command-palette:เปิดกระดานคำสั่ง": false,
+      "bases:สร้างฐานใหม่": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "82026b8fe5f09ccd",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "knowledge/How To Start.md",
-    "Evasion/sdfsf.md",
-    "Evasion",
+    "!MOC/Evasion Moc.md",
+    "!MOC/Attack MOC.md",
+    "Evasion/Evasion Tools.md",
     "!MOC/MOC.md",
-    "knowledge/ACL.md",
-    "ยังไม่ได้ตั้งชื่อ.canvas",
-    "Attack/Constrained Delegation Abuse.md",
-    "knowledge/ทริคหลบเลี่ยง.md",
-    "knowledge/Basic AD.md",
-    "Template/ชื่อท่า.md",
+    "Golden Ticket.md",
+    "Knowledge/ทริคหลบเลี่ยง.md",
+    "Knowledge/SID.md",
+    "Knowledge/Priv Esc.md",
+    "Knowledge/BloodHound อ่านได้แค่ไหน.md",
+    "Knowledge/Basic AD.md",
+    "Knowledge/ACL.md",
+    "Evasion",
     "Attack/Unconstrained Delegation Abuse.md",
     "Attack/Golden Ticket.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "knowledge/SID.md",
     "Attack/DCSync.md",
-    "!MOC/Attack MOC.md",
-    "!MOC",
+    "Attack/Constrained Delegation Abuse.md",
     "Attack",
-    "knowledge/BloodHound อ่านได้แค่ไหน.md",
-    "knowledge/Priv Esc.md",
-    "conflict-files-obsidian-git.md",
+    "!MOC",
+    "Template/ชื่อท่า.md",
+    "ยังไม่ได้ตั้งชื่อ.canvas",
+    "BloodHound อ่านได้แค่ไหน.md",
+    "Priv Esc.md",
+    "SID.md",
+    "Basic AD.md",
+    "MOC.md",
     "Template",
-    "knowledge/Domain Enumeration.md",
-    "knowledge/BloodHound & SOAPHound Enumeration.md",
-    "knowledge/Potential From Enumeration.md",
-    "knowledge/User Hunting & Local Admin Enumeration.md",
-    "knowledge/Trusts & Forest Enumeration.md",
-    "knowledge/Share & File Enumeration.md",
-    "knowledge/SOAPHound.md",
-    "knowledge/Persistence.md",
-    "knowledge/Offensive PowerShell and .NET tradecraft.md",
+    "ACL.md",
+    "Knowledge/BloodHound.md",
+    "Knowledge/Tools.md",
+    "Knowledge/How To Start.md",
+    "Knowledge",
+    "Defense Evasion - MDE",
+    "Defense Evasion (MDE",
     "Untitled.canvas",
-    "Image",
+    "Attachments/Pasted image 20260730230516.png",
+    "Attachments",
+    "MOC.md.tmp.30484.64f8ffb7d22c",
+    "05 Learning Objectives/LO Index.md.tmp.30484.96761d33bec4",
+    "06 Lab Environment/Lab Topology.canvas",
     "Image/Pasted image 20260730230516.png",
-    "knowledge"
+    "Pasted image 20260730230516.png"
   ]
 }
