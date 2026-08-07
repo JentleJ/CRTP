@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Checklists.md",
+                "file": "Attack/Kerberoasting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Checklists"
+              "title": "Kerberoasting"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Checklists.md",
+                "file": "Attack/Kerberoasting.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -191,6 +191,7 @@
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
     "Attack/ACL Abuse.md",
+    "Attack/Kerberoasting.md",
     "Checklists.md",
     "Attack/AdminSDHolder.md",
     "Evasion/Evasion Tools.md",
@@ -219,7 +220,6 @@
     "Priv Esc.md",
     "SID.md",
     "Basic AD.md",
-    "MOC.md",
     "Template",
     "Knowledge",
     "Defense Evasion - MDE",
