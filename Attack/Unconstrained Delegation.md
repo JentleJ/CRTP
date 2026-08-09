@@ -70,7 +70,7 @@ mimikatz # kerberos::ptt [ticket_ที่ดักได้].kirbi
 
 - **จุดสำคัญที่สุด:** Unconstrained Delegation เก็บ TGT ไว้ "แบบเต็มใบ" ต่างจาก **Constrained Delegation** ที่จำกัดว่าปลอมตัวได้แค่กับ service ที่ระบุไว้เท่านั้น (นี่คือเหตุผลที่มันอันตรายกว่ามาก และ Microsoft แนะนำให้เลิกใช้ Unconstrained ไปนานแล้ว)
 - คำถามฮิต: "ทำไม Domain Controller ถึงมักตกเป็นเหยื่อของเทคนิคนี้เสมอ (ผ่าน Printer Bug)?" → เพราะ **DC ทุกตัว default จะมี Print Spooler service เปิดอยู่** และ DC เองก็มักถูกตั้งค่าให้ trust สำหรับ delegation โดยธรรมชาติของ role มันเอง
-- ต้องแยกให้ออกจาก **[[Constrained Delegation Abuse]]** (ใช้ S4U2Self/S4U2Proxy แทน) และ [[Resource-Based Constrained Delegation (RBCD)]]** ซึ่งเป็นอีก 2 ท่าที่คล้ายกันแต่กลไกต่างกันโดยสิ้นเชิง — เหมาะเป็นหัวข้อถัดไป
+- ต้องแยกให้ออกจาก **[[Constrained Delegation]]** (ใช้ S4U2Self/S4U2Proxy แทน) และ [[Resource-Based Constrained Delegation (RBCD)]]** ซึ่งเป็นอีก 2 ท่าที่คล้ายกันแต่กลไกต่างกันโดยสิ้นเชิง — เหมาะเป็นหัวข้อถัดไป
 
 ---
 
