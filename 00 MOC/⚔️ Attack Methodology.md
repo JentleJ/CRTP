@@ -1,6 +1,6 @@
 ## 🔍 Phase 1 — Reconnaissance & Enumeration (สำรวจเป้าหมาย)
 
-- **Domain Enumeration**
+- **[[Domain Enumeration]]**
     - PowerView (`Get-DomainUser`, `Get-DomainComputer` ฯลฯ)
     - ActiveDirectory Module (`Get-ADUser`, `Get-ADComputer` ฯลฯ)
     - BloodHound + SharpHound
@@ -30,7 +30,7 @@
     - winPEAS
 - **Service Misconfiguration**
     - PowerUp (`Get-ServiceUnquoted`, `Get-ModifiableServiceFile`)
-- **Feature Abuse — Jenkins**
+- **[[Feature Abuse — Jenkins]]**
     - Groovy Script Console (built-in Jenkins)
     - PowerShell reverse shell
 - **GPO Abuse (GPOddity)**

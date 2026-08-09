@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/ทริคหลบเลี่ยง.md",
+                "file": "Feature Abuse — Jenkins.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ทริคหลบเลี่ยง"
+              "title": "Feature Abuse — Jenkins"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/ทริคหลบเลี่ยง.md",
+                "file": "Feature Abuse — Jenkins.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,12 +190,17 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Evasion/Evasion Tools.md",
-    "00 MOC/Evasion Moc.md",
-    "00 MOC/MOC.md",
     "00 MOC/⚔️ Attack Methodology.md",
-    "00 MOC/Attack MOC.md",
+    "Feature Abuse — Jenkins.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/ACLs Enumeration.md",
+    "Knowledge/Potential From Enumeration.md",
+    "00 MOC/Evasion Moc.md",
+    "Attack/ACL Abuse.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
+    "Evasion/Evasion Tools.md",
+    "00 MOC/MOC.md",
+    "00 MOC/Attack MOC.md",
     "Template/ชื่อท่า.md",
     "Attack/DCSync.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
@@ -208,18 +213,13 @@
     "Attack/Skeleton Key.md",
     "Attack/Golden Ticket.md",
     "Attack/AdminSDHolder.md",
-    "Attack/ACL Abuse.md",
     "Golden Ticket.md",
     "Knowledge/SID.md",
     "Knowledge/Priv Esc.md",
-    "Knowledge/BloodHound อ่านได้แค่ไหน.md",
-    "Knowledge/Basic AD.md",
-    "Knowledge/ACL.md",
     "Evasion",
     "Attack",
     "00 MOC",
     "ยังไม่ได้ตั้งชื่อ.canvas",
-    "BloodHound อ่านได้แค่ไหน.md",
     "Template",
     "Knowledge",
     "Defense Evasion - MDE",
