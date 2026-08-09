@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Knowledge/ทริคหลบเลี่ยง.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "ทริคหลบเลี่ยง"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Knowledge/ทริคหลบเลี่ยง.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,25 +190,26 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Attack/Resource-Based Constrained Delegation (RBCD).md",
+    "Evasion/Evasion Tools.md",
+    "00 MOC/Evasion Moc.md",
+    "00 MOC/MOC.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "00 MOC/Attack MOC.md",
+    "Knowledge/ทริคหลบเลี่ยง.md",
+    "Template/ชื่อท่า.md",
+    "Attack/DCSync.md",
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/Constrained Delegation.md",
     "Attack/Unconstrained Delegation.md",
     "Attack/AS-REP Roasting.md",
     "Attack/Kerberoasting.md",
-    "00 MOC/Attack MOC.md",
-    "00 MOC/Evasion Moc.md",
-    "00 MOC/MOC.md",
     "Checklists.md",
     "Attack/Silver Ticket.md",
     "Attack/Skeleton Key.md",
     "Attack/Golden Ticket.md",
-    "Evasion/Evasion Tools.md",
     "Attack/AdminSDHolder.md",
     "Attack/ACL Abuse.md",
-    "Attack/DCSync.md",
     "Golden Ticket.md",
-    "Knowledge/ทริคหลบเลี่ยง.md",
     "Knowledge/SID.md",
     "Knowledge/Priv Esc.md",
     "Knowledge/BloodHound อ่านได้แค่ไหน.md",
@@ -217,7 +218,6 @@
     "Evasion",
     "Attack",
     "00 MOC",
-    "Template/ชื่อท่า.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "BloodHound อ่านได้แค่ไหน.md",
     "Template",

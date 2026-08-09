@@ -47,7 +47,7 @@
     - MiniDumpDotNet _(ใช้ตอน MDE เปิดอยู่)_
 - **Dump จาก Registry (ไม่แตะ LSASS)**
     - SafetyKatz (`lsadump::sam`, `lsadump::lsa`)
-- **DCSync (ดึง Hash จาก DC โดยตรง)**
+- **[[DCSync]] (ดึง Hash จาก DC โดยตรง)**
     - SafetyKatz (`lsadump::dcsync`)
     - Mimikatz
 
@@ -104,7 +104,7 @@
 - **DSRM Password Abuse**
     - SafetyKatz (`lsadump::sam`)
     - Registry edit (`DsrmAdminLogonBehavior`)
-- **AdminSDHolder Backdoor**
+- **[[AdminSDHolder]] Backdoor**
     - PowerView (`Add-DomainObjectAcl`)
     - RACE Toolkit
 - **Custom SSP**

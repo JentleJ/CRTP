@@ -3,3 +3,5 @@
 ```
 $env:PSExecutionPolicyPreference="bypass"
 ```
+
+[[ทริคหลบเลี่ยง]]
