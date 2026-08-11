@@ -37,20 +37,20 @@ Rubeus.exe asktgt /user:administrator /certificate:esc1.pfx /password:SecretPass
 ---
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)
 
-- xxx
-- xxx
-- xxx
+- ได้ Certificate ในชื่อ Administrator
+- ได้ Kerberos TGT ของ Administrator
+- เข้าระบบในฐานะ Domain Admin หรือ Enterprise Admin ได้เลย
 
 ## ➡️ ขั้นต่อไป (Next Step / Attack Path)
 
-- xxx
-- xxx
+- ใช้ TGT ที่ได้ไป [[DCSync]] เพื่อดึง Hash ทั้งหมด
+- ใช้ Certificate ข้ามไปขอสิทธิ์ใน Forest อื่น
 ## 🛡️ ร่องรอยที่ทิ้งไว้ (Detection Notes - optional)
 
-- xxx
-- xx
+- มีการขอ Certificate จาก Template ที่มี ENROLLEE_SUPPLIES_SUBJECT
+- ชื่อใน Certificate ไม่ตรงกับชื่อ Account ที่ขอมา
 
 ## 💡 จุดที่ต้องระวัง / คำถามที่ชอบออกสอบ
 
-- xxx
-- xxx
+- ESC1 ไม่ได้ใช้ Exploit เลย แค่ขอบัตรตามขั้นตอนปกติ แต่กรอกชื่อคนอื่น
+- Certificate ที่ได้มามีอายุนานกว่า Kerberos Ticket มาก ถึงแม้ Admin จะ Reset Password แล้ว Certificate ยังใช้ได้อยู่
