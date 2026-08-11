@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ESC3.md",
+                "file": "Attack/ESC3.md",
                 "mode": "source",
                 "source": false
               },
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 399.1000061035156
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ESC3.md",
+                "file": "Attack/ESC3.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,32 +190,32 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "ESC1.md",
-    "ESC3.md",
+    "Attack/AD CS Abuse.md",
+    "Attack/AdminSDHolder.md",
+    "Attack/AS-REP Roasting.md",
+    "Attack/DCSync.md",
+    "Attack/Constrained Delegation.md",
     "Certify.exe.md",
-    "AD CS Abuse.md",
-    "00 MOC/⚔️ Attack Methodology.md",
-    "00 MOC/Evasion Moc.md",
-    "Template/ชื่อท่า.md",
-    "Checklists.md",
     "Feature Abuse — Jenkins.md",
+    "Checklists.md",
+    "00 MOC/MOC.md",
+    "00 MOC/Evasion Moc.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Evasion/Evasion Tools.md",
+    "Attack/ESC3.md",
+    "Attack/ESC1.md",
+    "Template/ชื่อท่า.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "Knowledge/Potential From Enumeration.md",
     "Attack/ACL Abuse.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
-    "Evasion/Evasion Tools.md",
-    "00 MOC/MOC.md",
     "00 MOC/Attack MOC.md",
-    "Attack/DCSync.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "Attack/Constrained Delegation.md",
     "Attack/Unconstrained Delegation.md",
-    "Attack/AS-REP Roasting.md",
     "Attack/Kerberoasting.md",
     "Attack/Silver Ticket.md",
     "Attack/Skeleton Key.md",
-    "Attack/Golden Ticket.md",
     "Evasion",
     "Attack",
     "00 MOC",
