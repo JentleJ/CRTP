@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ESC1.md",
+                "file": "AD CS Abuse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ESC1"
+              "title": "AD CS Abuse"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ESC1.md",
+                "file": "AD CS Abuse.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,6 +190,7 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "ESC3.md",
     "AD CS Abuse.md",
     "ESC1.md",
     "00 MOC/⚔️ Attack Methodology.md",
@@ -215,7 +216,6 @@
     "Attack/Skeleton Key.md",
     "Attack/Golden Ticket.md",
     "Attack/AdminSDHolder.md",
-    "Golden Ticket.md",
     "Evasion",
     "Attack",
     "00 MOC",
