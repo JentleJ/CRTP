@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Certify.exe.md",
+                "file": "ESC3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Certify.exe"
+              "title": "ESC3"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Certify.exe.md",
+                "file": "ESC3.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -191,6 +191,7 @@
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
     "ESC1.md",
+    "ESC3.md",
     "Certify.exe.md",
     "AD CS Abuse.md",
     "00 MOC/⚔️ Attack Methodology.md",
@@ -198,7 +199,6 @@
     "Template/ชื่อท่า.md",
     "Checklists.md",
     "Feature Abuse — Jenkins.md",
-    "ESC3.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "Knowledge/Potential From Enumeration.md",
