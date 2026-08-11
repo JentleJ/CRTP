@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ESC1.md",
+                "file": "ESC3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ESC1"
+              "title": "ESC3"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ESC1.md",
+                "file": "ESC3.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,8 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "ESC3.md",
     "ESC1.md",
+    "ESC3.md",
     "Certify.exe.md",
     "AD CS Abuse.md",
     "00 MOC/⚔️ Attack Methodology.md",
