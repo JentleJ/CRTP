@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/ESC3.md",
+                "file": "Attack/ยังไม่ได้ตั้งชื่อ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ESC3"
+              "title": "ยังไม่ได้ตั้งชื่อ"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 399.1000061035156
+    "width": 200
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/ESC3.md",
+                "file": "Attack/ยังไม่ได้ตั้งชื่อ.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,6 +190,8 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Attack/ESC3.md",
+    "Attack/ยังไม่ได้ตั้งชื่อ.md",
     "Attack/AD CS Abuse.md",
     "Attack/AdminSDHolder.md",
     "Attack/AS-REP Roasting.md",
@@ -202,7 +204,6 @@
     "00 MOC/Evasion Moc.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Evasion/Evasion Tools.md",
-    "Attack/ESC3.md",
     "Attack/ESC1.md",
     "Template/ชื่อท่า.md",
     "Knowledge/Domain Enumeration.md",
@@ -215,7 +216,6 @@
     "Attack/Unconstrained Delegation.md",
     "Attack/Kerberoasting.md",
     "Attack/Silver Ticket.md",
-    "Attack/Skeleton Key.md",
     "Evasion",
     "Attack",
     "00 MOC",
