@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AD CS Abuse.md",
+                "file": "Template/ชื่อท่า.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AD CS Abuse"
+              "title": "ชื่อท่า"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "AD CS Abuse.md",
+                "file": "Template/ชื่อท่า.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,15 +190,16 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "ESC1.md",
+    "Checklists.md",
+    "Feature Abuse — Jenkins.md",
+    "00 MOC/Evasion Moc.md",
     "AD CS Abuse.md",
+    "ESC1.md",
     "ESC3.md",
     "00 MOC/⚔️ Attack Methodology.md",
-    "Feature Abuse — Jenkins.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "Knowledge/Potential From Enumeration.md",
-    "00 MOC/Evasion Moc.md",
     "Attack/ACL Abuse.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
     "Evasion/Evasion Tools.md",
@@ -211,7 +212,6 @@
     "Attack/Unconstrained Delegation.md",
     "Attack/AS-REP Roasting.md",
     "Attack/Kerberoasting.md",
-    "Checklists.md",
     "Attack/Silver Ticket.md",
     "Attack/Skeleton Key.md",
     "Attack/Golden Ticket.md",
