@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "PowerShell Remoting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "PowerShell Remoting"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "PowerShell Remoting.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,11 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Feature Abuse — Jenkins.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "PowerShell Remoting.md",
+    "WinRS.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
+    "Feature Abuse — Jenkins.md",
     "trust.md",
     "Attack/ESC3.md",
     "Attack/AD CS Abuse.md",
@@ -213,9 +216,6 @@
     "Knowledge/ทริคหลบเลี่ยง.md",
     "00 MOC/Attack MOC.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "Attack/Unconstrained Delegation.md",
-    "Attack/Kerberoasting.md",
-    "Attack/Silver Ticket.md",
     "Evasion",
     "Attack",
     "00 MOC",

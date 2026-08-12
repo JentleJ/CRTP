@@ -60,7 +60,7 @@
     - `Enter-PSSession`
 - **[[WinRS]] (Stealthy กว่า PSRemoting)**
     - `winrs` (built-in Windows)
-- **Pass the Hash / Over Pass the Hash**
+- **[[Pass the Hash N Over Pass the Hash]]**
     - SafetyKatz (`sekurlsa::pth`)
     - Rubeus (`asktgt /rc4` หรือ `/aes256`)
 
