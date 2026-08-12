@@ -55,10 +55,10 @@
 
 ## 🏃 Phase 4 — Lateral Movement (ย้ายไปเครื่องอื่น)
 
-- **PowerShell Remoting**
+- **[[PowerShell Remoting]]**
     - `Invoke-Command`
     - `Enter-PSSession`
-- **WinRS (Stealthy กว่า PSRemoting)**
+- **[[WinRS]] (Stealthy กว่า PSRemoting)**
     - `winrs` (built-in Windows)
 - **Pass the Hash / Over Pass the Hash**
     - SafetyKatz (`sekurlsa::pth`)
