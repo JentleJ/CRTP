@@ -116,13 +116,13 @@
 
 ## 🌐 Phase 7 — Cross Trust Attacks (ข้ามไป Domain/Forest อื่น)
 
-- **Child → Parent Domain (sIDHistory)**
+- **[[Child → Parent Domain (sIDHistory)]]**
     - Rubeus (`silver /service:krbtgt + asktgs`)
     - SafetyKatz (`kerberos::golden /sids:...`)
-- **Forest Trust Abuse**
+- **[[Forest Trust Abuse]]**
     - SafetyKatz (`lsadump::trust`)
     - Rubeus
-- **MSSQL Database Links**
+- **[[MSSQL Database Links]]**
     - PowerUpSQL (`Get-SQLServerLinkCrawl`)
     - Manual OpenQuery chains
 

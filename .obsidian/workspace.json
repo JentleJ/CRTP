@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/ยังไม่ได้ตั้งชื่อ.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ยังไม่ได้ตั้งชื่อ"
+              "title": "⚔️ Attack Methodology"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/ยังไม่ได้ตั้งชื่อ.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,8 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "trust.md",
     "Attack/ESC3.md",
-    "Attack/ยังไม่ได้ตั้งชื่อ.md",
     "Attack/AD CS Abuse.md",
     "Attack/AdminSDHolder.md",
     "Attack/AS-REP Roasting.md",
