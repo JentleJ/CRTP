@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "User Hunting & Local Admin Enumeration"
+              "title": "⚔️ Attack Methodology"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,6 +190,7 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/MOC.md",
     "00 MOC/Evasion Moc.md",
@@ -215,7 +216,6 @@
     "PowerShell Remoting.md",
     "Attack/Kerberoasting.md",
     "WinRS.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Evasion",
     "Attack",
     "00 MOC",
