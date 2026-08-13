@@ -28,3 +28,10 @@ Enterprise Admins = RID 519 (ทุก Domain ในโลก)
 ```
 
 เปรียบเหมือน: **เลขห้องประชุมผู้บริหารอยู่ที่ชั้น 512 ทุกสาขาทั่วโลก** — รู้แค่ว่าอาคารไหน (Domain Identifier) ก็ไปถึงได้เลย
+
+RID ที่สำคัญ
+519 = Enterprise Admins
+512 = Domain Admins
+516 = Domain Controllers
+518 = Schema Admins
+500 = Administrator
