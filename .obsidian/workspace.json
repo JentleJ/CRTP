@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Forest Trust Abuse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "Forest Trust Abuse"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Forest Trust Abuse.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,18 +190,19 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Child → Parent Domain (sIDHistory).md",
+    "Forest Trust Abuse.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/MOC.md",
     "00 MOC/Evasion Moc.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Invoke-SessionHunter.md",
     "Attack/AS-REP Roasting.md",
     "Attack/AdminSDHolder.md",
     "Knowledge/SID.md",
     "Attack/ESC1.md",
     "Certify.exe.md",
-    "Child → Parent Domain (sIDHistory).md",
     "Attack/AD CS Abuse.md",
     "Knowledge/Basic AD.md",
     "Knowledge/Basic Enumeration.md",
@@ -212,7 +213,6 @@
     "Attack/Constrained Delegation.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
     "Attack/Unconstrained Delegation.md",
-    "Forest Trust Abuse.md",
     "PowerShell Remoting.md",
     "Attack/Kerberoasting.md",
     "WinRS.md",
