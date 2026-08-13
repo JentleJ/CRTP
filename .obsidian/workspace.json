@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "Knowledge/Basic Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Resource-Based Constrained Delegation (RBCD)"
+              "title": "Basic Enumeration"
             }
           }
         ]
@@ -43,7 +43,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": ""
+                "searchQuery": "SID"
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "sid",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,11 +79,12 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 278.3000183105469
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -99,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "Knowledge/Basic Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,7 +191,10 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/SID.md",
+    "Child → Parent Domain (sIDHistory).md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/ACL Abuse.md",
     "Knowledge/ACL.md",
     "MSSQL Database Links.md",
@@ -204,7 +208,6 @@
     "Knowledge/ทริคหลบเลี่ยง.md",
     "Attack/Unconstrained Delegation.md",
     "Forest Trust Abuse.md",
-    "Child → Parent Domain (sIDHistory).md",
     "PowerShell Remoting.md",
     "Attack/Kerberoasting.md",
     "WinRS.md",
@@ -214,8 +217,6 @@
     "Attack/ESC3.md",
     "Attack/DCSync.md",
     "Checklists.md",
-    "Evasion/Evasion Tools.md",
-    "Attack/ESC1.md",
     "Evasion",
     "Attack",
     "00 MOC",
