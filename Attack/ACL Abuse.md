@@ -138,7 +138,7 @@ Set-DomainUserPassword -Identity TargetUser -AccountPassword (ConvertTo-SecureSt
 
 - มี GenericWrite บน User → ทำ **[[Kerberoasting]]** (Set SPN แล้ว crack hash)
 - มี GenericAll/WriteDACL บน Group → เพิ่มตัวเองเข้า **Domain Admins**
-- มี GenericAll/GenericWrite บน Computer → ทำ **[[RBCD]]** ต่อ
+- มี GenericAll/GenericWrite บน Computer → ทำ **[[Resource-Based Constrained Delegation (RBCD)]]** ต่อ
 - เข้าถึง Domain Admin แล้ว → **[[DCSync]]** → **[[Golden Ticket]]**
 
 ## 🛡️ ร่องรอยที่ทิ้งไว้ (Detection Notes)
