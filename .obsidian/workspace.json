@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MSSQL Database Links.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MSSQL Database Links"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MSSQL Database Links.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -191,8 +191,10 @@
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
     "00 MOC/⚔️ Attack Methodology.md",
-    "Certify.exe.md",
     "Attack/ACL Abuse.md",
+    "Knowledge/ACL.md",
+    "MSSQL Database Links.md",
+    "Certify.exe.md",
     "Attack/Constrained Delegation.md",
     "Attack/AS-REP Roasting.md",
     "Attack/AdminSDHolder.md",
@@ -201,7 +203,6 @@
     "00 MOC/Evasion Moc.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
     "Attack/Unconstrained Delegation.md",
-    "MSSQL Database Links.md",
     "Forest Trust Abuse.md",
     "Child → Parent Domain (sIDHistory).md",
     "PowerShell Remoting.md",
@@ -215,7 +216,6 @@
     "Checklists.md",
     "Evasion/Evasion Tools.md",
     "Attack/ESC1.md",
-    "Template/ชื่อท่า.md",
     "Evasion",
     "Attack",
     "00 MOC",
