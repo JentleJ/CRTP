@@ -19,6 +19,11 @@
 
 **วิธีที่: [[Certify.exe]]**
 
+**ขั้นที่ 0 — Enum**
+```powershell
+Certify.exe cas
+```
+
 **ขั้นที่ 1 — หา Template ที่มีช่องโหว่**
 
 ```powershell
