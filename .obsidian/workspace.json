@@ -11,14 +11,17 @@
             "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
-                "mode": "source",
-                "source": false
+                "file": "ยังไม่ได้ตั้งชื่อ.canvas",
+                "viewState": {
+                  "x": -80,
+                  "y": -100,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "icon": "lucide-layout-dashboard",
+              "title": "ยังไม่ได้ตั้งชื่อ"
             }
           }
         ]
@@ -99,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Child → Parent Domain (sIDHistory).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +193,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Forest Trust Abuse.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "ยังไม่ได้ตั้งชื่อ.canvas",
+    "Forest Trust Abuse.md",
     "Child → Parent Domain (sIDHistory).md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
@@ -215,11 +219,9 @@
     "Attack/Unconstrained Delegation.md",
     "PowerShell Remoting.md",
     "Attack/Kerberoasting.md",
-    "WinRS.md",
     "Evasion",
     "Attack",
     "00 MOC",
-    "ยังไม่ได้ตั้งชื่อ.canvas",
     "Template",
     "Knowledge",
     "Defense Evasion - MDE",
