@@ -11,17 +11,14 @@
             "id": "41627ced08f09e79",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "ยังไม่ได้ตั้งชื่อ.canvas",
-                "viewState": {
-                  "x": -80,
-                  "y": -100,
-                  "zoom": 0
-                }
+                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "ยังไม่ได้ตั้งชื่อ"
+              "icon": "lucide-file",
+              "title": "⚔️ Attack Methodology"
             }
           }
         ]
@@ -102,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Child → Parent Domain (sIDHistory).md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,10 +190,10 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "00 MOC/⚔️ Attack Methodology.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
-    "Forest Trust Abuse.md",
     "Child → Parent Domain (sIDHistory).md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Forest Trust Abuse.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/MOC.md",
