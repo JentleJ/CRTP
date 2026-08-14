@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Child → Parent Domain (sIDHistory).md",
+                "file": "Template/ชื่อท่า.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Child → Parent Domain (sIDHistory)"
+              "title": "ชื่อท่า"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Child → Parent Domain (sIDHistory).md",
+                "file": "Template/ชื่อท่า.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,10 +190,12 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Checklists.md",
+    "Forest Trust Abuse.md",
+    "trust.md",
+    "Child → Parent Domain (sIDHistory).md",
     "00 MOC/⚔️ Attack Methodology.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
-    "Child → Parent Domain (sIDHistory).md",
-    "Forest Trust Abuse.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/MOC.md",
@@ -215,7 +217,6 @@
     "Knowledge/ทริคหลบเลี่ยง.md",
     "Attack/Unconstrained Delegation.md",
     "PowerShell Remoting.md",
-    "Attack/Kerberoasting.md",
     "Evasion",
     "Attack",
     "00 MOC",
