@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Domain Enumeration.md",
+                "file": "Feature Abuse — Jenkins.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Domain Enumeration"
+              "title": "Feature Abuse — Jenkins"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Domain Enumeration.md",
+                "file": "Feature Abuse — Jenkins.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,11 +190,12 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/Potential From Enumeration.md",
-    "Knowledge/Domain Enumeration.md",
-    "Knowledge/Trusts & Forest Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "00 MOC/Evasion Moc.md",
+    "Evasion/Evasion Tools.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/Potential From Enumeration.md",
+    "Knowledge/Trusts & Forest Enumeration.md",
     "00 MOC/MOC.md",
     "Child → Parent Domain (sIDHistory).md",
     "Attack/AD CS Abuse.md",
@@ -216,7 +217,6 @@
     "Attack/ACL Abuse.md",
     "Knowledge/ACL.md",
     "MSSQL Database Links.md",
-    "Attack/Constrained Delegation.md",
     "Evasion",
     "Attack",
     "00 MOC",
