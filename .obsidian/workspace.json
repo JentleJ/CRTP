@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MSSQL Database Links.md",
+                "file": "Attack/ACL Abuse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MSSQL Database Links"
+              "title": "ACL Abuse"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MSSQL Database Links.md",
+                "file": "Attack/ACL Abuse.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,12 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Forest Trust Abuse.md",
+    "00 MOC/MOC.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/GPO & OU Enumeration.md",
+    "MSSQL Database Links.md",
+    "Forest Trust Abuse.md",
     "Attack/AdminSDHolder.md",
     "Child → Parent Domain (sIDHistory).md",
     "Attack/Skeleton Key.md",
@@ -200,13 +204,10 @@
     "Feature Abuse — Jenkins.md",
     "Knowledge/Basic AD.md",
     "00 MOC/Evasion Moc.md",
-    "00 MOC/MOC.md",
     "Evasion/Evasion Tools.md",
     "Knowledge/How To Start.md",
     "WinRS.md",
     "PowerShell Remoting.md",
-    "MSSQL Database Links.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/Potential From Enumeration.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "Attack/AD CS Abuse.md",
@@ -216,7 +217,6 @@
     "Checklists.md",
     "trust.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
-    "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Evasion",
     "Attack",
     "00 MOC",
