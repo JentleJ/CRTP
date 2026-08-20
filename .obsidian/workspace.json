@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/ACL Abuse.md",
+                "file": "Template/ชื่อท่า.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "ACL Abuse"
+              "title": "ชื่อท่า"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/ACL Abuse.md",
+                "file": "Template/ชื่อท่า.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,10 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "00 MOC/MOC.md",
+    "Diamond Ticket.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/ACL Abuse.md",
+    "00 MOC/MOC.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "MSSQL Database Links.md",
@@ -214,8 +216,6 @@
     "Attack/ESC1.md",
     "Certify.exe.md",
     "Template/ชื่อท่า.md",
-    "Checklists.md",
-    "trust.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",
