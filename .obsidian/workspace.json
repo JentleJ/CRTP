@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Forest Trust Abuse.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forest Trust Abuse"
+              "title": "⚔️ Attack Methodology"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Forest Trust Abuse.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -191,6 +191,7 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Forest Trust Abuse.md",
     "Feature Abuse — Jenkins.md",
     "DSRM Password Abuse.md",
     "00 MOC/⚔️ Attack Methodology.md",
@@ -201,7 +202,6 @@
     "Knowledge/Domain Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "MSSQL Database Links.md",
-    "Forest Trust Abuse.md",
     "Attack/AdminSDHolder.md",
     "Child → Parent Domain (sIDHistory).md",
     "Attack/Skeleton Key.md",
