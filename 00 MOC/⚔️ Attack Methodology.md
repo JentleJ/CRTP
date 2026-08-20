@@ -101,7 +101,7 @@
     - Rubeus (`diamond`)
 - **[[Skeleton Key]]**
     - SafetyKatz (`misc::skeleton`)
-- **DSRM Password Abuse**
+- **[[DSRM Password Abuse]]**
     - SafetyKatz (`lsadump::sam`)
     - Registry edit (`DsrmAdminLogonBehavior`)
 - **[[AdminSDHolder]] Backdoor**
