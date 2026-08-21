@@ -1,5 +1,4 @@
-
-# [[ACL  อะไร ทำอะไร?]]
+# [[ACL  อะไร ทำอะไร]]
 ## 🔍 Phase 1 — Reconnaissance & Enumeration (สำรวจเป้าหมาย)
 
 - **[[Domain Enumeration]]**

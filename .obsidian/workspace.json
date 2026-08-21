@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Attack/AS-REP Roasting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "AS-REP Roasting"
             }
           }
         ]
@@ -191,8 +191,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Targeted Kerberoasting - Set SPN.md",
+    "ACL  อะไร ทำอะไร.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Targeted Kerberoasting - Set SPN.md",
     "Security Descriptor Backdoor (WMI, PSRemoting).md",
     "Security Descriptor Backdoor (WMI/PSRemoting).md",
     "Security Descriptor Backdoor (WMI",
@@ -217,7 +218,6 @@
     "Evasion/Evasion Tools.md",
     "Knowledge/How To Start.md",
     "WinRS.md",
-    "PowerShell Remoting.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",
