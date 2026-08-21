@@ -10,5 +10,6 @@ Find-InterestingDomainAcl -ResolveGUIDs | ?{$_.IdentityReferenceName -match "RDP
 
 ### Flag 3
 ```powershell
-
+Get-DomainGPO | ?{$_.IdentityReferenceName -match "student"}
 ```
+
