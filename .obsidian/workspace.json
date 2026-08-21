@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Unconstrained Delegation.md",
+                "file": "Knowledge/How To Start.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unconstrained Delegation"
+              "title": "How To Start"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "invi",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,7 +79,8 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -191,7 +192,15 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/Offensive PowerShell and .NET tradecraft.md",
+    "Knowledge/How To Start.md",
+    "Evasion/Evasion Tools.md",
+    "Knowledge/Basic AD.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Basic Enumeration.md",
+    "Knowledge/PowerView.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/GPO & OU Enumeration.md",
     "Attack/Unconstrained Delegation.md",
     "ACL  อะไร ทำอะไร.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
@@ -210,14 +219,6 @@
     "Template/ชื่อท่า.md",
     "Attack/ACL Abuse.md",
     "00 MOC/MOC.md",
-    "Knowledge/Domain Enumeration.md",
-    "Knowledge/GPO & OU Enumeration.md",
-    "MSSQL Database Links.md",
-    "Child → Parent Domain (sIDHistory).md",
-    "Attack/Skeleton Key.md",
-    "Attack/Golden Ticket.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Knowledge/Basic AD.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",
