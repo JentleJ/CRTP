@@ -58,8 +58,8 @@ runas /user:john cmd.exe
 ---
 ### Flag 7
 
-```
-เยี่ยมชมหน้าเว็บแล้ว login builduser:builuser
+```http
+http://172.16.3.11:8080/ <-- เยี่ยมชมหน้าเว็บแล้ว login builduser:builuser -->
 ```
 
 ---
