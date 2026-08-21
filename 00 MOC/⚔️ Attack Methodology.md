@@ -87,6 +87,8 @@
 - **[[AD CS Abuse]]**
     - Certify (`find /vulnerable`, `request`)
     - Rubeus (`asktgt /certificate`)
+- Targeted Kerberoasting 
+	- เครื่องมือ: PowerView (Set-DomainObject) Rubeus (kerberoast)
 
 ---
 
