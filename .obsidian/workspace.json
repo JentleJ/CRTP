@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/GPO & OU Enumeration.md",
+                "file": "Knowledge/Trusts & Forest Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GPO & OU Enumeration"
+              "title": "Trusts & Forest Enumeration"
             }
           }
         ]
@@ -192,6 +192,7 @@
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
     "Knowledge/Domain Enumeration.md",
+    "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "Flag1.md",
@@ -203,7 +204,6 @@
     "Knowledge/How To Start.md",
     "Knowledge/Offensive PowerShell and .NET tradecraft.md",
     "Knowledge/PowerView.md",
-    "Knowledge/GPO & OU Enumeration.md",
     "Attack/Unconstrained Delegation.md",
     "ACL  อะไร ทำอะไร.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
