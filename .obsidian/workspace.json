@@ -41,15 +41,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/How To Start.md",
+                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "How To Start"
+              "title": "User Hunting & Local Admin Enumeration"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -107,8 +108,7 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -218,15 +218,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Knowledge/Domain Enumeration.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "WinRS.md",
+    "Security Descriptor Backdoor (WMI, PSRemoting).md",
+    "Custom SSP.md",
     "Knowledge/How To Start.md",
-    "Evasion/Evasion Tools.md",
     "Knowledge/Local PrivEsc.md",
     "TASK/All Flag.md",
+    "Evasion/Evasion Tools.md",
     "Knowledge/Tools.md",
-    "00 MOC/⚔️ Attack Methodology.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
@@ -243,11 +246,8 @@
     "Attack/AdminSDHolder.md",
     "Attack/AS-REP Roasting.md",
     "Targeted Kerberoasting - Set SPN.md",
-    "Security Descriptor Backdoor (WMI, PSRemoting).md",
     "Security Descriptor Backdoor (WMI/PSRemoting).md",
     "Security Descriptor Backdoor (WMI",
-    "Custom SSP.md",
-    "DSRM Password Abuse.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",
