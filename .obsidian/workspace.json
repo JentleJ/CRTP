@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/AS-REP Roasting.md",
+                "file": "ACL  อะไร ทำอะไร.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AS-REP Roasting"
+              "title": "ACL  อะไร ทำอะไร"
             }
           }
         ]
@@ -191,7 +191,11 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "ACL  อะไร ทำอะไร.md",
+    "Attack/DCSync.md",
+    "Attack/AdminSDHolder.md",
+    "Attack/AS-REP Roasting.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Targeted Kerberoasting - Set SPN.md",
     "Security Descriptor Backdoor (WMI, PSRemoting).md",
@@ -208,16 +212,12 @@
     "Knowledge/Domain Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "MSSQL Database Links.md",
-    "Attack/AdminSDHolder.md",
     "Child → Parent Domain (sIDHistory).md",
     "Attack/Skeleton Key.md",
     "Attack/Golden Ticket.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Basic AD.md",
     "00 MOC/Evasion Moc.md",
-    "Evasion/Evasion Tools.md",
-    "Knowledge/How To Start.md",
-    "WinRS.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",

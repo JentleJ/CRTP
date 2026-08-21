@@ -10,40 +10,38 @@
 └── Reset password of members
 
 ### เป้าหมายเป็น Computer
-└── Resource-based Constrained Delegation (RBCD)
+└── [[Resource-Based Constrained Delegation (RBCD)]]
 
 ### เป้าหมายเป็น Domain Object
-├── DCSync
-└── AdminSDHolder Backdoor
+├── [[DCSync]]
+└── [[AdminSDHolder]] Backdoor
 
 ### เป้าหมายเป็น GPO
-└── GPO Abuse (GPOddity)
+└── [[GPO Abuse (GPOddity)]]
 
 ---
 
-### GenericWrite
+## GenericWrite
 
-```
-เป้าหมายเป็น User
-├── Targeted Kerberoasting - Set SPN
-└── Targeted Kerberoasting - AS-REPs
+### เป้าหมายเป็น User
+├── [[Targeted Kerberoasting - Set SPN]]
+└── [[AS-REP Roasting]]
 
-เป้าหมายเป็น Computer
-└── Resource-based Constrained Delegation (RBCD)
-```
+### เป้าหมายเป็น Computer
+└── [[Resource-based Constrained Delegation (RBCD)]]
+
 
 ---
 
 ### WriteDACL
 
-```
 เป้าหมายเป็น Domain Object
-├── เพิ่มสิทธิ์ DCSync ให้ตัวเอง
+├── เพิ่มสิทธิ์ [[DCSync]] ให้ตัวเอง
 └── เพิ่มสิทธิ์ FullControl ให้ตัวเอง
 
 เป้าหมายเป็น GPO
-└── GPO Abuse (GPOddity)
-```
+└── [[GPO Abuse (GPOddity)]]
+
 
 ---
 
@@ -110,5 +108,3 @@
 ```
 
 ---
-
-ทำ format card ของ Persistence using ACLs ต่อเลยมั้ยครับ? 😊
