@@ -56,8 +56,14 @@ runas /user:john cmd.exe
 ```
 
 ---
-
 ### Flag 7
+
+```
+เยี่ยมชมหน้าเว็บแล้ว login builduser:builuser
+```
+
+---
+### Flag 8
 
 ```
 
