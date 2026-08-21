@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ACL  อะไร ทำอะไร.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACL  อะไร ทำอะไร"
+              "title": "⚔️ Attack Methodology"
             }
           }
         ]
@@ -191,8 +191,8 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "ACL  อะไร ทำอะไร.md",
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/DCSync.md",
     "Attack/AdminSDHolder.md",
     "Attack/AS-REP Roasting.md",
