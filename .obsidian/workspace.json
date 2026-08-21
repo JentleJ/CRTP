@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/ACLs Enumeration.md",
+                "file": "Knowledge/GPO & OU Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACLs Enumeration"
+              "title": "GPO & OU Enumeration"
             }
           }
         ]
@@ -192,6 +192,7 @@
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
     "Knowledge/Domain Enumeration.md",
+    "Knowledge/ACLs Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "Flag1.md",
     "TASK/All Flag.md",
@@ -218,7 +219,6 @@
     "Forest Trust Abuse.md",
     "Feature Abuse — Jenkins.md",
     "Diamond Ticket.md",
-    "Template/ชื่อท่า.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",
