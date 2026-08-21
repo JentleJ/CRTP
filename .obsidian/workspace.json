@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Security Descriptor Backdoor (WMI, PSRemoting).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "Security Descriptor Backdoor (WMI, PSRemoting)"
             }
           }
         ]
@@ -191,8 +191,11 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Custom SSP.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Security Descriptor Backdoor (WMI, PSRemoting).md",
+    "Security Descriptor Backdoor (WMI/PSRemoting).md",
+    "Security Descriptor Backdoor (WMI",
+    "Custom SSP.md",
     "DSRM Password Abuse.md",
     "Forest Trust Abuse.md",
     "Feature Abuse — Jenkins.md",
@@ -215,8 +218,6 @@
     "WinRS.md",
     "PowerShell Remoting.md",
     "Knowledge/Potential From Enumeration.md",
-    "Knowledge/Trusts & Forest Enumeration.md",
-    "Attack/AD CS Abuse.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",
@@ -229,7 +230,6 @@
     "Attachments/Pasted image 20260730230516.png",
     "Attachments",
     "MOC.md.tmp.30484.64f8ffb7d22c",
-    "05 Learning Objectives/LO Index.md.tmp.30484.96761d33bec4",
     "06 Lab Environment/Lab Topology.canvas",
     "Image/Pasted image 20260730230516.png",
     "Pasted image 20260730230516.png"

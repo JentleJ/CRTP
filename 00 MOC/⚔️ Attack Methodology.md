@@ -109,7 +109,7 @@
     - RACE Toolkit
 - **[[Custom SSP]]**
     - Mimikatz / mimilib.dll
-- **Security Descriptor Backdoor (WMI/PSRemoting)**
+- **[[Security Descriptor Backdoor (WMI, PSRemoting)]]**
     - RACE Toolkit (`Set-RemoteWMI`, `Set-RemotePSRemoting`)
 - **Persistence using ACLs**
 	- 
