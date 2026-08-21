@@ -44,7 +44,7 @@ Invoke-AllChecks
 ### Flag 6
 
 ```powershell
-. C:\AD\Tools\PowerUp.ps1                                
+. C:\AD\Tools\PowerUp.ps1    #ได้ flag แล้ว                            
 ```
 
 ```powershell
