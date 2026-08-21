@@ -1,15 +1,39 @@
 ### Flag 1
+
 ```powershell
 Get-DomainGroupMember -Identity "Enterprise Admins" -Domain moneycorp.local 
 ```
 
+---
 ### Flag 2
+
 ```powershell
 Find-InterestingDomainAcl -ResolveGUIDs | ?{$_.IdentityReferenceName -match "RDPUsers"}
 ```
 
+---
 ### Flag 3
+
+**ขั้นที่ 1 — หา gplink จาก OU ก่อน**
 ```powershell
-Get-DomainGPO | ?{$_.IdentityReferenceName -match "student"}
+Get-DomainOU -Identity "StudentMachines" | select gplink
 ```
 
+**ขั้นที่ 2 — เอา GUID จาก gplink ไปหา GPO**
+```powershell
+Get-DomainGPO -Identity "{GUID ที่ได้มา}"
+```
+
+---
+### Flag 4
+
+```powershell
+Get-DomainTrust -Domain dollarcorp.moneycorp.local
+```
+
+---
+### Flag 5
+
+```powershell
+
+```

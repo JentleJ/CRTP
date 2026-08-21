@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/GPO & OU Enumeration.md",
+                "file": "Knowledge/Local PrivEsc.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GPO & OU Enumeration"
+              "title": "Local PrivEsc"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -69,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "powerup",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -93,7 +94,8 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -203,19 +205,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "90353fcf32fd9998",
   "lastOpenFiles": [
-    "Knowledge/GPO & OU Enumeration.md",
-    "Knowledge/Domain Enumeration.md",
-    "Knowledge/ACLs Enumeration.md",
-    "TASK/All Flag.md",
-    "Knowledge/Basic Enumeration.md",
+    "Knowledge/Tools.md",
+    "Knowledge/Local PrivEsc.md",
+    "Evasion/Evasion Tools.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Domain Enumeration.md",
     "Knowledge/Trusts & Forest Enumeration.md",
+    "TASK/All Flag.md",
+    "Knowledge/GPO & OU Enumeration.md",
+    "Knowledge/ACLs Enumeration.md",
+    "Knowledge/Basic Enumeration.md",
     "Flag1.md",
     "TASK",
     "Knowledge/Basic AD.md",
-    "Evasion/Evasion Tools.md",
     "Knowledge/How To Start.md",
     "Knowledge/Offensive PowerShell and .NET tradecraft.md",
     "Knowledge/PowerView.md",
@@ -231,8 +235,6 @@
     "Security Descriptor Backdoor (WMI",
     "Custom SSP.md",
     "DSRM Password Abuse.md",
-    "Forest Trust Abuse.md",
-    "Feature Abuse — Jenkins.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",
