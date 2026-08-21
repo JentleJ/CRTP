@@ -35,5 +35,14 @@ Get-DomainTrust -Domain dollarcorp.moneycorp.local
 ### Flag 5
 
 ```powershell
+. .\PowerUp.ps1
+
+Invoke-AllChecks
+```
+
+---
+### Flag 6
+
+```powershell
 
 ```

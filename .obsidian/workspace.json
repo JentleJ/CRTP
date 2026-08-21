@@ -35,8 +35,7 @@
               "title": "Local PrivEsc"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,10 +204,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90353fcf32fd9998",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/Tools.md",
     "Knowledge/Local PrivEsc.md",
+    "Knowledge/Tools.md",
     "Evasion/Evasion Tools.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Domain Enumeration.md",
