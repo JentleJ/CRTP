@@ -1,3 +1,5 @@
+
+# [[ACL  อะไร ทำอะไร?]]
 ## 🔍 Phase 1 — Reconnaissance & Enumeration (สำรวจเป้าหมาย)
 
 - **[[Domain Enumeration]]**
@@ -87,7 +89,7 @@
 - **[[AD CS Abuse]]**
     - Certify (`find /vulnerable`, `request`)
     - Rubeus (`asktgt /certificate`)
-- Targeted Kerberoasting 
+- **[[Targeted Kerberoasting - Set SPN]]** 
 	- เครื่องมือ: PowerView (Set-DomainObject) Rubeus (kerberoast)
 
 ---

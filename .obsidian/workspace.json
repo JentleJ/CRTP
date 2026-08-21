@@ -191,8 +191,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Security Descriptor Backdoor (WMI, PSRemoting).md",
+    "Targeted Kerberoasting - Set SPN.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Security Descriptor Backdoor (WMI, PSRemoting).md",
     "Security Descriptor Backdoor (WMI/PSRemoting).md",
     "Security Descriptor Backdoor (WMI",
     "Custom SSP.md",
@@ -217,7 +218,6 @@
     "Knowledge/How To Start.md",
     "WinRS.md",
     "PowerShell Remoting.md",
-    "Knowledge/Potential From Enumeration.md",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
     "Attack",
