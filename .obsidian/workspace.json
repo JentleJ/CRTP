@@ -49,8 +49,7 @@
               "title": "User Hunting & Local Admin Enumeration"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -218,8 +217,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/User Hunting & Local Admin Enumeration.md",
+    "TASK/All Flag.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "WinRS.md",
@@ -227,7 +228,6 @@
     "Custom SSP.md",
     "Knowledge/How To Start.md",
     "Knowledge/Local PrivEsc.md",
-    "TASK/All Flag.md",
     "Evasion/Evasion Tools.md",
     "Knowledge/Tools.md",
     "Knowledge/Trusts & Forest Enumeration.md",
@@ -246,7 +246,6 @@
     "Attack/AdminSDHolder.md",
     "Attack/AS-REP Roasting.md",
     "Targeted Kerberoasting - Set SPN.md",
-    "Security Descriptor Backdoor (WMI/PSRemoting).md",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
