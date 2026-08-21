@@ -35,8 +35,7 @@
               "title": "ACLs Enumeration"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -204,15 +203,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90353fcf32fd9998",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/ACLs Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "TASK/All Flag.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Trusts & Forest Enumeration.md",
-    "Knowledge/ACLs Enumeration.md",
     "Flag1.md",
     "TASK",
     "Knowledge/Basic AD.md",
