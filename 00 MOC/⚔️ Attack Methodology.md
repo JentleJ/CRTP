@@ -107,7 +107,7 @@
 - **[[AdminSDHolder]] Backdoor**
     - PowerView (`Add-DomainObjectAcl`)
     - RACE Toolkit
-- **Custom SSP**
+- **[[Custom SSP]]**
     - Mimikatz / mimilib.dll
 - **Security Descriptor Backdoor (WMI/PSRemoting)**
     - RACE Toolkit (`Set-RemoteWMI`, `Set-RemotePSRemoting`)
