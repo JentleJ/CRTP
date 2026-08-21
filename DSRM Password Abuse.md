@@ -47,6 +47,18 @@ Enter-PSSession -ComputerName 172.16.2.1 `
 -Authentication NegotiateWithImplicitCredential
 ```
 
+> Registry key ทำหน้าที่อะไร?
+
+```
+DsrmAdminLogonBehavior คือ "กฎ" ว่า
+DSRM account จะ login ได้ตอนไหน
+
+/d
+ค่า 0 = login ได้แค่ตอน Safe Mode เท่านั้น  (default)
+ค่า 1 = login ได้ตอน Safe Mode + DC หยุด AD Services
+ค่า 2 = login ได้ตลอดเวลา ไม่ว่า DC จะอยู่สถานะไหน ← เราต้องการอันนี้
+```
+
 ---
 
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)
