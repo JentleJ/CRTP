@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/GPO & OU Enumeration.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GPO & OU Enumeration"
+              "title": "⚔️ Attack Methodology"
             }
           },
           {
@@ -220,9 +220,9 @@
   },
   "active": "90353fcf32fd9998",
   "lastOpenFiles": [
-    "TASK/All Flag.md",
-    "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Domain Enumeration.md",
+    "Knowledge/GPO & OU Enumeration.md",
+    "TASK/All Flag.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Local PrivEsc.md",
     "Knowledge/Share & File Enumeration.md",
