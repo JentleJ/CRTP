@@ -10,6 +10,7 @@ Get-DomainGPO
 Get-DomainGPO -ComputerIdentity dcorp-student1
 
 # ดึงข้อมูล GPO เฉพาะตาม GUID (ที่ได้มาจาก attribute gplink ของ OU)
+Get-DomainOU -Identity "StudentMachines" | select gplink
 Get-DomainGPO -Identity "{0D1CC23D-1F20-4EEE-AF64-D99597AE2A6E}"
 ```
 

