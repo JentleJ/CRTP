@@ -63,7 +63,8 @@
               "title": "Flag 4"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,8 +232,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "LO3.md",
@@ -265,7 +267,6 @@
     "Knowledge/WinRS.md",
     "Knowledge/PowerShell Remoting.md",
     "00 MOC/Evasion Moc.md",
-    "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Local PrivEsc.md",
     "00 MOC/MOC.md",
     "Knowledge/ACL  อะไร ทำอะไร.md",
