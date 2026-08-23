@@ -27,9 +27,10 @@
 ## 🔺 Phase 2 — Local Privilege Escalation (ยกสิทธิ์บนเครื่องตัวเอง)
 
 - **ตรวจหาช่องโหว่ทั่วไป**
-    - PowerUp (`Invoke-AllChecks`)
-    - PrivescCheck (`Invoke-PrivEscCheck`)
-    - winPEAS
+	- [[Local PrivEsc]] 
+	    - PowerUp (`Invoke-AllChecks`)
+	    - PrivescCheck (`Invoke-PrivEscCheck`)
+	    - winPEAS
 - **Service Misconfiguration**
     - PowerUp (`Get-ServiceUnquoted`, `Get-ModifiableServiceFile`)
 - **[[Feature Abuse — Jenkins]]**

@@ -63,7 +63,8 @@
               "title": "Lab Structure"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +86,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": ""
+                "searchQuery": "power"
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -97,7 +98,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "powerup",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -121,7 +122,8 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -231,8 +233,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Pasted image 20260823172252.png",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Local PrivEsc.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "LO5.md",
@@ -264,11 +269,8 @@
     "Pasted image 20260823140505.png",
     "Pasted image 20260823135826.png",
     "Pasted image 20260823135731.png",
-    "00 MOC/⚔️ Attack Methodology.md",
     "hahah.md",
     "Knowledge/WinRS.md",
-    "Knowledge/PowerShell Remoting.md",
-    "00 MOC/Evasion Moc.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
