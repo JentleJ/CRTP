@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "LO5.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "LO5"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Flag 8.md",
+                "file": "LO3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Flag 8"
+              "title": "LO3"
             }
           },
           {
@@ -63,7 +63,8 @@
               "title": "Lab Structure"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -232,10 +233,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "Flag 8.md",
+    "TASK/All Flag.md",
+    "LO2.md",
     "LO5.md",
+    "Flag 8.md",
+    "Knowledge/Local PrivEsc.md",
+    "00 MOC/⚔️ Attack Methodology.md",
     "Pasted image 20260823181747.png",
     "Pasted image 20260823181652.png",
     "Pasted image 20260823181611.png",
@@ -246,13 +251,10 @@
     "Pasted image 20260823174302.png",
     "Pasted image 20260823174022.png",
     "Pasted image 20260823173834.png",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Flag 5.md",
-    "Knowledge/Local PrivEsc.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Trusts & Forest Enumeration.md",
-    "TASK/All Flag.md",
     "LO4.md",
     "Lab Structure.md",
     "LO3.md",
@@ -261,7 +263,6 @@
     "Flag 4.md",
     "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Basic Enumeration.md",
-    "LO2.md",
     "Knowledge/Share & File Enumeration.md",
     "LO1.md",
     "Flag 1.md",
