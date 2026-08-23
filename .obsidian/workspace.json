@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/ACLs Enumeration.md",
+                "file": "Knowledge/GPO & OU Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACLs Enumeration"
+              "title": "GPO & OU Enumeration"
             }
           },
           {
@@ -63,8 +63,7 @@
               "title": "Flag 4"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,15 +231,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "TASK/All Flag.md",
-    "LO3.md",
-    "LO2.md",
+    "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
+    "LO3.md",
+    "TASK/All Flag.md",
+    "LO2.md",
     "Flag 4.md",
     "Pasted image 20260823161007.png",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/Share & File Enumeration.md",
     "LO1.md",
     "Flag 1.md",
