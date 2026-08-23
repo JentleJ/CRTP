@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Trusts & Forest Enumeration.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Trusts & Forest Enumeration"
+              "title": "⚔️ Attack Methodology"
             }
           },
           {
@@ -63,8 +63,7 @@
               "title": "Lab Structure"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,15 +231,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "TASK/All Flag.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/User Hunting & Local Admin Enumeration.md",
     "LO5.md",
-    "LO4.md",
     "Knowledge/Trusts & Forest Enumeration.md",
+    "TASK/All Flag.md",
+    "LO4.md",
     "Lab Structure.md",
     "LO3.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "Flag 3.md",
     "Pasted image 20260823165423.png",
@@ -266,7 +266,6 @@
     "Pasted image 20260823135731.png",
     "00 MOC/⚔️ Attack Methodology.md",
     "hahah.md",
-    "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/WinRS.md",
     "Knowledge/PowerShell Remoting.md",
     "00 MOC/Evasion Moc.md",
