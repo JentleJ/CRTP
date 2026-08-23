@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ย้ายของ.md",
+                "file": "LO1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ย้ายของ"
+              "title": "LO1"
             }
           }
         ],
@@ -220,10 +220,11 @@
   },
   "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "00 MOC/⚔️ Attack Methodology.md",
     "TASK/All Flag.md",
-    "hahah.md",
+    "LO1.md",
     "ย้ายของ.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "hahah.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/WinRS.md",
@@ -246,7 +247,6 @@
     "Knowledge/Flag1.md",
     "TASK",
     "Knowledge/Basic AD.md",
-    "Knowledge/Offensive PowerShell and .NET tradecraft.md",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
     "Evasion",
