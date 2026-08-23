@@ -10,6 +10,8 @@ Invoke-ShareFinder -Verbose
 
 # ค้นหาไฟล์สำคัญหรือไฟล์สุ่มเสี่ยง (Sensitive Files) บนคอมพิวเตอร์ในโดเมน
 Invoke-FileFinder -Verbose
+
+Invoke-ShareFinder -CheckShareAccess
 ```
 _อธิบาย:_
 - `Get-NetFileServer`: ใช้ค้นหาและระบุรายชื่อเซิร์ฟเวอร์ที่มีบทบาทเป็น File Server ภายในโดเมน
