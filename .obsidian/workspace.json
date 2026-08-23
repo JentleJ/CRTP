@@ -63,8 +63,7 @@
               "title": "LO4"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,10 +231,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/Trusts & Forest Enumeration.md",
     "LO4.md",
+    "Knowledge/Trusts & Forest Enumeration.md",
     "TASK/All Flag.md",
     "LO3.md",
     "Knowledge/Domain Enumeration.md",
