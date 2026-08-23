@@ -1,3 +1,4 @@
+## [[Lab Structure]]
 ## Learning Objective
 [[LO1]]
 [[LO2]]

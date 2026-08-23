@@ -4,7 +4,8 @@ Get-DomainObjectAcl -SamAccountName Control* -ResolveGUIDs
 ```
 
 ![[Pasted image 20260823140505.png]]
-GenericALL
+
+>[!success] GenericALL
 
 หรือลองใช้ BloodHound ดู
 ```powershell

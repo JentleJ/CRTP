@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Flag 2.md",
+                "file": "LO1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Flag 2"
+              "title": "LO1"
             }
           },
           {
@@ -234,12 +234,15 @@
   },
   "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Pasted image 20260823143410.png",
+    "TASK/All Flag.md",
+    "Lab Structure.md",
+    "Knowledge/Domain Enumeration.md",
     "LO1.md",
+    "Flag 3.md",
     "Flag 2.md",
     "Flag 1.md",
-    "Knowledge/Domain Enumeration.md",
     "Flag 4.md",
-    "TASK/All Flag.md",
     "ย้ายของ.md",
     "Pasted image 20260823141913.png",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
@@ -267,9 +270,6 @@
     "Knowledge/ACL  อะไร ทำอะไร.md",
     "Security Descriptor Backdoor (WMI/PSRemoting).md",
     "Knowledge/Trusts & Forest Enumeration.md",
-    "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
-    "Knowledge/Custom SSP.md",
-    "Knowledge/How To Start.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
