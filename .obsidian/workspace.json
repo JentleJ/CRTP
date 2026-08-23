@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/ACLs Enumeration.md",
+                "file": "Knowledge/Trusts & Forest Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACLs Enumeration"
+              "title": "Trusts & Forest Enumeration"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO3.md",
+                "file": "LO4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO3"
+              "title": "LO4"
             }
           },
           {
@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -232,16 +232,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "83fd1ff9af74a660",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "TASK/All Flag.md",
+    "Knowledge/Trusts & Forest Enumeration.md",
     "LO4.md",
+    "TASK/All Flag.md",
     "LO3.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/ACLs Enumeration.md",
     "Flag 3.md",
     "Pasted image 20260823165423.png",
     "Flag 4.md",
-    "Knowledge/ACLs Enumeration.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "LO2.md",
@@ -269,7 +270,6 @@
     "Knowledge/PowerShell Remoting.md",
     "00 MOC/Evasion Moc.md",
     "Knowledge/Local PrivEsc.md",
-    "00 MOC/MOC.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
