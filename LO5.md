@@ -15,7 +15,10 @@ Invoke-ServiceAbuse -Name 'AbyssWebServer'
 ```powershell
 Find-LocalAdminAccess -Verbose
 ```
->
+>`dcorp-ci`
+>`dcorp-adminsrv`
+>`dcorp-appsrv`
+>`dcorp-mgmt`
 
 **Using privileges of a user on Jenkins on 172.16.3.11:8080, get admin privileges on 172.16.3.11 - the dcorp-ci server**
 ```
