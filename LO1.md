@@ -3,6 +3,7 @@
 	– Computers
 	– Domain Administrators
 	– Enterprise Administrator
+[[Lab Structure]] ได้ [[Flag 1]], [[Flag 2]], [[Flag 3]] and [[Flag 4]]
 
 **Use BloodHound to identify the shortest path to Domain Admins in the dollarcorp domain**:
 ![[Pasted image 20260823143410.png]]
