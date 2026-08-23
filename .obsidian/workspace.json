@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO2.md",
+                "file": "LO3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO2"
+              "title": "LO3"
             }
           },
           {
@@ -234,17 +234,18 @@
   },
   "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "Pasted image 20260823161007.png",
+    "TASK/All Flag.md",
+    "LO3.md",
+    "LO2.md",
     "Knowledge/ACLs Enumeration.md",
+    "Flag 4.md",
+    "Pasted image 20260823161007.png",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Share & File Enumeration.md",
-    "LO2.md",
-    "TASK/All Flag.md",
     "LO1.md",
     "Flag 1.md",
     "Flag 2.md",
     "Flag 3.md",
-    "Flag 4.md",
     "Pasted image 20260823145232.png",
     "Pasted image 20260823145028.png",
     "Knowledge/PowerHuntShares.md",
@@ -260,7 +261,6 @@
     "Pasted image 20260823135731.png",
     "00 MOC/⚔️ Attack Methodology.md",
     "Pasted image 20260823134853.png",
-    "Pasted image 20260823134558.png",
     "hahah.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/WinRS.md",
