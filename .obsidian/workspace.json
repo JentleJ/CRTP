@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO1.md",
+                "file": "LO1-4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO1"
+              "title": "LO1-4"
             }
           },
           {
@@ -49,7 +49,8 @@
               "title": "ย้ายของ"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -217,12 +218,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "Knowledge/BloodHound & SOAPHound Enumeration.md",
-    "LO1.md",
-    "ย้ายของ.md",
+    "Pasted image 20260823141913.png",
     "Knowledge/Domain Enumeration.md",
+    "Knowledge/BloodHound & SOAPHound Enumeration.md",
+    "LO1-4.md",
+    "ย้ายของ.md",
     "Knowledge/ACLs Enumeration.md",
     "Pasted image 20260823140739.png",
     "Pasted image 20260823140505.png",
@@ -253,7 +255,6 @@
     "Knowledge/How To Start.md",
     "Evasion/Evasion Tools.md",
     "Knowledge/Tools.md",
-    "Knowledge/Flag1.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
