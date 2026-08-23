@@ -24,12 +24,13 @@ Get-DomainGPO -Identity "{0BF8D01C-1F62-4BDC-958C-57140B67D147}"
 >DevOps Policy
 
 **Enumerate ACLs for the Applocker and DevOps GPO**
-Appl
+Applocker
 ```powershell
 Get-DomainObjectAcl -Identity "Applocker" -ResolveGUIDs
 ```
 >
 
+DevOps GPO
 ```powershell
 Get-DomainObjectAcl -Identity "DevOps Policy" -ResolveGUIDs
 ```
