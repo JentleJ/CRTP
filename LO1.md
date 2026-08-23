@@ -44,7 +44,9 @@ GenericALL
 
 หรือลองใช้ BloodHound ดู
 ```powershell
+mkdir C:\AD\Tools\BHOutput #สร้างไว้เก็บไฟล์ BloodHound โดยเฉพาะ
 
+C:\AD\Tools\Loader.exe -Path C:\AD\Tools\SharpHound\SharpHound.exe ` -args "--collectionmethods All --outputdirectory C:\AD\Tools\BHOutput\"
 ```
 ![[Pasted image 20260823140739.png]]
 ---

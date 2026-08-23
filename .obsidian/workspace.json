@@ -49,7 +49,8 @@
               "title": "ย้ายของ"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -217,8 +218,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "ย้ายของ.md",
+    "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "LO1.md",
@@ -234,7 +237,6 @@
     "Pasted image 20260823134537.png",
     "Pasted image 20260823134437.png",
     "Pasted image 20260823134115.png",
-    "ย้ายของ.md",
     "hahah.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/WinRS.md",
