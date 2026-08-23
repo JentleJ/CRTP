@@ -63,7 +63,8 @@
               "title": "Flag 4"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,8 +232,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Pasted image 20260823161007.png",
+    "Knowledge/ACLs Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Share & File Enumeration.md",
     "LO2.md",
@@ -250,7 +253,6 @@
     "ย้ายของ.md",
     "Pasted image 20260823141913.png",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
-    "Knowledge/ACLs Enumeration.md",
     "Pasted image 20260823140739.png",
     "Pasted image 20260823140505.png",
     "Knowledge/Basic Enumeration.md",
@@ -268,7 +270,6 @@
     "Knowledge/Local PrivEsc.md",
     "00 MOC/MOC.md",
     "Knowledge/ACL  อะไร ทำอะไร.md",
-    "Security Descriptor Backdoor (WMI/PSRemoting).md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
