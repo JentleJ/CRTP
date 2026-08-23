@@ -35,10 +35,16 @@ S-1-5-21-335606122-960912869-3279953914-500
 
 **Flag 2**
 **ActiveDirectory Rights for RDPUsers group on the users named ControlxUser** : ACL แน่ๆ
+```powershell
+Get-DomainObjectAcl -SamAccountName Control* -ResolveGUIDs
 ```
 
+![[Pasted image 20260823140505.png]]
+GenericALL
+
+หรือลองใช้ BloodHound ดู
+```powershell
+
 ```
-
-
-
+![[Pasted image 20260823140739.png]]
 ---
