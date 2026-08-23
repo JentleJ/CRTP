@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Basic Enumeration.md",
+                "file": "Knowledge/GPO & OU Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Basic Enumeration"
+              "title": "GPO & OU Enumeration"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO6.md",
+                "file": "TASK/All Flag.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO6"
+              "title": "All Flag"
             }
           },
           {
@@ -63,8 +63,7 @@
               "title": "Lab Structure"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -233,13 +232,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/Basic Enumeration.md",
     "TASK/All Flag.md",
     "LO6.md",
     "LO3.md",
-    "Knowledge/Basic Enumeration.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Local PrivEsc.md",
