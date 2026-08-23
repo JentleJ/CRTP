@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO1-4.md",
+                "file": "Flag 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO1-4"
+              "title": "Flag 2"
             }
           },
           {
@@ -47,6 +47,20 @@
               },
               "icon": "lucide-file",
               "title": "ย้ายของ"
+            }
+          },
+          {
+            "id": "83fd1ff9af74a660",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Flag 4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Flag 4"
             }
           }
         ],
@@ -220,11 +234,15 @@
   },
   "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "Pasted image 20260823141913.png",
+    "LO1.md",
+    "Flag 2.md",
+    "Flag 1.md",
     "Knowledge/Domain Enumeration.md",
-    "Knowledge/BloodHound & SOAPHound Enumeration.md",
-    "LO1-4.md",
+    "Flag 4.md",
+    "TASK/All Flag.md",
     "ย้ายของ.md",
+    "Pasted image 20260823141913.png",
+    "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
     "Pasted image 20260823140739.png",
     "Pasted image 20260823140505.png",
@@ -232,7 +250,6 @@
     "Pasted image 20260823135826.png",
     "Pasted image 20260823135731.png",
     "00 MOC/⚔️ Attack Methodology.md",
-    "TASK/All Flag.md",
     "Pasted image 20260823134853.png",
     "Pasted image 20260823134558.png",
     "Pasted image 20260823134537.png",
@@ -253,8 +270,6 @@
     "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
     "Knowledge/Custom SSP.md",
     "Knowledge/How To Start.md",
-    "Evasion/Evasion Tools.md",
-    "Knowledge/Tools.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
@@ -266,7 +281,6 @@
     "Defense Evasion - MDE",
     "Defense Evasion (MDE",
     "Untitled.canvas",
-    "Attachments/Pasted image 20260730230516.png",
     "Attachments",
     "06 Lab Environment/Lab Topology.canvas"
   ]

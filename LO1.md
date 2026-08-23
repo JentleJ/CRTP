@@ -13,7 +13,7 @@ Geyt-DomainTrust | select SourceName, TargetName, TrustDirection, TrustAttribute
 ![[Pasted image 20260823134537.png]]
 เราจะเห็นอีก Forest นึงคือ eurocorp.local และได้ flag 4 ด้วย เลยหาต่อ
 
-**Flag 4**
+**[[Flag 4]]**
 **Trust Direction for the trust between dollarcorp.moneycorp.local and eurocorp.local**
 ```
 Bidirectional
@@ -30,7 +30,7 @@ Get-Forest -Forest eurocorp.local
 ---
 ### Enum Domain ที่เราอยู่
 
-**Flag 1**
+**[[Flag 1]]**
 **SID of the member of the Enterprise Admins group** = แปลว่า enum group
 ```powershell
 Get-DomainGroupMember -Identity "Administrators" -Recurse
@@ -39,7 +39,7 @@ Get-DomainGroupMember -Identity "Administrators" -Recurse
 **SID of the member of the Enterprise Admins group**
 S-1-5-21-335606122-960912869-3279953914-500
 
-**Flag 2**
+**[[Flag 2]]**
 **ActiveDirectory Rights for RDPUsers group on the users named ControlxUser** : ACL แน่ๆ
 ```powershell
 Get-DomainObjectAcl -SamAccountName Control* -ResolveGUIDs
@@ -64,5 +64,6 @@ STUDENTS
 
 ---
 ## Learning Objective 1
-[-]Enumerate following for the dollarcorp domain:
- 
+Enumerate following for the dollarcorp domain:
+Use BloodHound to identify the shortest path to Domain Admins in the dollarcorp domain
+Find a file share where studentx has Write permissions
