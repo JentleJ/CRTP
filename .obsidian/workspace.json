@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Flag 1.md",
+                "file": "LO2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Flag 1"
+              "title": "LO2"
             }
           },
           {
@@ -63,7 +63,8 @@
               "title": "Flag 4"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,16 +232,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "Flag 1.md",
+    "TASK/All Flag.md",
     "LO1.md",
+    "LO2.md",
+    "Flag 1.md",
+    "Pasted image 20260823145232.png",
+    "Pasted image 20260823145028.png",
     "Knowledge/Share & File Enumeration.md",
     "Knowledge/PowerHuntShares.md",
     "Knowledge/Domain Enumeration.md",
     "Flag 4.md",
     "Pasted image 20260823143410.png",
-    "TASK/All Flag.md",
     "Lab Structure.md",
     "Flag 3.md",
     "Flag 2.md",
@@ -256,8 +260,6 @@
     "00 MOC/⚔️ Attack Methodology.md",
     "Pasted image 20260823134853.png",
     "Pasted image 20260823134558.png",
-    "Pasted image 20260823134537.png",
-    "Pasted image 20260823134437.png",
     "hahah.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/WinRS.md",
@@ -268,7 +270,6 @@
     "00 MOC/MOC.md",
     "Knowledge/ACL  อะไร ทำอะไร.md",
     "Security Descriptor Backdoor (WMI/PSRemoting).md",
-    "Knowledge/Trusts & Forest Enumeration.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
