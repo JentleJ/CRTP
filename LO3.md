@@ -28,10 +28,8 @@ Applocker
 ```powershell
 Get-DomainObjectAcl -Identity "Applocker" -ResolveGUIDs
 ```
->
 
 DevOps GPO
 ```powershell
 Get-DomainObjectAcl -Identity "DevOps Policy" -ResolveGUIDs
 ```
->
