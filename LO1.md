@@ -46,7 +46,12 @@ GenericALL
 ```powershell
 mkdir C:\AD\Tools\BHOutput #สร้างไว้เก็บไฟล์ BloodHound โดยเฉพาะ
 
-C:\AD\Tools\Loader.exe -Path C:\AD\Tools\SharpHound\SharpHound.exe ` -args "--collectionmethods All --outputdirectory C:\AD\Tools\BHOutput\"
+C:\AD\Tools\Loader.exe -Path C:\AD\Tools\sharphound\SharpHound.exe -args --collectionmethods All --outputdirectory C:\AD\Tools\BHoutput
 ```
+ 
 ![[Pasted image 20260823140739.png]]
+
+**Flag 3**
+**Display name of the GPO applied on StudentMachines OU**
+
 ---

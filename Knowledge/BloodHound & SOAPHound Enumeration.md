@@ -8,6 +8,10 @@
 # รัน SharpHound ผ่าน Loader.exe เพื่อรวบรวมข้อมูลทั้งหมดในโดเมน
 C:\AD\Tools\Loader.exe -Path C:\AD\Tools\SharpHound\SharpHound.exe -args --collectionmethods All
 ```
+
+```powershell
+C:\AD\Tools\Loader.exe -Path C:\AD\Tools\sharphound\SharpHound.exe -args --collectionmethods All --outputdirectory C:\AD\Tools\BHOutput
+```
 _อธิบาย:_
 - **`--collectionmethods All`**: ดึงข้อมูลทุกแง่มุมในระบบ เช่น Users, Groups, Sessions, ACLs, Trusts, GPOLocalGroup ฯลฯ
 - ข้อมูลที่ได้จะถูกนำไปอัปโหลดเข้าตัว BloodHound GUI (หรือ BloodHound CE) เพื่อวิเคราะห์โหนดและเส้นทาง

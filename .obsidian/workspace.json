@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/BloodHound & SOAPHound Enumeration.md",
+                "file": "Knowledge/Domain Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BloodHound & SOAPHound Enumeration"
+              "title": "Domain Enumeration"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "ย้ายของ"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -218,13 +217,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "ย้ายของ.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
+    "LO1.md",
+    "ย้ายของ.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
-    "LO1.md",
     "Pasted image 20260823140739.png",
     "Pasted image 20260823140505.png",
     "Knowledge/Basic Enumeration.md",
