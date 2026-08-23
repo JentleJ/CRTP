@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "User Hunting & Local Admin Enumeration"
             }
           }
         ],
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "winrs",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -108,8 +108,7 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -221,13 +220,13 @@
   },
   "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "Knowledge/WinRS.md",
+    "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/WinRS.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "ย้ายของ.md",
     "Knowledge/PowerShell Remoting.md",
     "00 MOC/Evasion Moc.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "TASK/All Flag.md",
