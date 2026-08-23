@@ -9,6 +9,9 @@ Get-DomainTrust -Domain dollarcorp.moneycorp.local
 ```
 
 **Map External trusts in moneycorp.local forest.**
+```powershell
+Get-DomainTrust | ?{$_.TrustAttributes -eq "FILTER_SIDS"}
+```
 
 **Identify external trusts of dollarcorp domain. Can you enumerate trusts for a trusting forest?**
 ```powershell

@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO4.md",
+                "file": "LO5.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO4"
+              "title": "LO5"
             }
           },
           {
@@ -55,15 +55,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO4.md",
+                "file": "Lab Structure.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO4"
+              "title": "Lab Structure"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,11 +232,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "TASK/All Flag.md",
+    "LO5.md",
     "LO4.md",
     "Knowledge/Trusts & Forest Enumeration.md",
-    "TASK/All Flag.md",
+    "Lab Structure.md",
     "LO3.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/ACLs Enumeration.md",
@@ -254,7 +257,6 @@
     "Pasted image 20260823145028.png",
     "Knowledge/PowerHuntShares.md",
     "Pasted image 20260823143410.png",
-    "Lab Structure.md",
     "ย้ายของ.md",
     "Pasted image 20260823141913.png",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
@@ -268,7 +270,6 @@
     "Knowledge/WinRS.md",
     "Knowledge/PowerShell Remoting.md",
     "00 MOC/Evasion Moc.md",
-    "Knowledge/Local PrivEsc.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
