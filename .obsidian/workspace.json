@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO3.md",
+                "file": "LO6.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO3"
+              "title": "LO6"
             }
           },
           {
@@ -63,7 +63,8 @@
               "title": "Lab Structure"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,15 +232,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "TASK/All Flag.md",
+    "LO3.md",
+    "Knowledge/Offensive PowerShell and .NET tradecraft.md",
     "00 MOC/MOC.md",
     "Knowledge/How To Start.md",
     "Knowledge/Basic AD.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/GPO & OU Enumeration.md",
-    "LO3.md",
-    "TASK/All Flag.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "LO6.md",
@@ -268,7 +270,6 @@
     "Knowledge/Share & File Enumeration.md",
     "LO1.md",
     "Flag 1.md",
-    "Flag 2.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
