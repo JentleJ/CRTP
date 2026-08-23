@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/WinRS.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WinRS"
+              "title": "⚔️ Attack Methodology"
             }
           }
         ],
@@ -221,10 +221,10 @@
   },
   "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Knowledge/WinRS.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "ย้ายของ.md",
-    "Knowledge/WinRS.md",
     "Knowledge/PowerShell Remoting.md",
     "00 MOC/Evasion Moc.md",
     "Knowledge/Domain Enumeration.md",
