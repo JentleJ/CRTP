@@ -1,8 +1,8 @@
+### ดูโครงสร้าง Forest
+
 **1. เช็คก่อนว่าเราอยู่ที่ไหน**
 ![[Pasted image 20260823134853.png]]
 dollarcorp.moneycorp.local
-
----
 
 **2. พยายามดูโครงสร้างคร่าวๆ**
 ```powershell
@@ -24,7 +24,21 @@ Get-Forest -Forest eurocorp.local
 ---
 ### Enum Domain ที่เราอยู่
 
-**1. Flag 1**
+**Flag 1**
+**SID of the member of the Enterprise Admins group** = แปลว่า enum group
 ```powershell
 Get-DomainGroupMember -Identity "Administrators" -Recurse
 ```
+![[Pasted image 20260823135826.png]]
+**SID of the member of the Enterprise Admins group**
+S-1-5-21-335606122-960912869-3279953914-500
+
+**Flag 2**
+**ActiveDirectory Rights for RDPUsers group on the users named ControlxUser** : ACL แน่ๆ
+```
+
+```
+
+
+
+---
