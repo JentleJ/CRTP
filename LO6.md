@@ -1,0 +1,1 @@
+**Abuse an overly permissive Group Policy to add studentx to the local administrators group on dcorp-ci**

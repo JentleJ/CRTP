@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO5.md",
+                "file": "Knowledge/Basic Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO5"
+              "title": "Basic Enumeration"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LO3.md",
+                "file": "LO6.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO3"
+              "title": "LO6"
             }
           },
           {
@@ -236,11 +236,16 @@
   "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
     "TASK/All Flag.md",
-    "LO2.md",
-    "LO5.md",
-    "Flag 8.md",
-    "Knowledge/Local PrivEsc.md",
+    "LO6.md",
+    "LO3.md",
+    "Knowledge/Basic Enumeration.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/GPO & OU Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Local PrivEsc.md",
+    "LO5.md",
+    "LO2.md",
+    "Flag 8.md",
     "Pasted image 20260823181747.png",
     "Pasted image 20260823181652.png",
     "Pasted image 20260823181611.png",
@@ -252,17 +257,13 @@
     "Pasted image 20260823174022.png",
     "Pasted image 20260823173834.png",
     "Flag 5.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "LO4.md",
     "Lab Structure.md",
-    "LO3.md",
     "Knowledge/ACLs Enumeration.md",
     "Flag 3.md",
     "Flag 4.md",
-    "Knowledge/GPO & OU Enumeration.md",
-    "Knowledge/Basic Enumeration.md",
     "Knowledge/Share & File Enumeration.md",
     "LO1.md",
     "Flag 1.md",
@@ -270,7 +271,6 @@
     "Knowledge/PowerHuntShares.md",
     "ย้ายของ.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
-    "hahah.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
