@@ -24,7 +24,7 @@ Get-Forest -Forest eurocorp.local
 ---
 ### Enum Domain ที่เราอยู่
 
-**1. **
+**1. Flag 1**
 ```powershell
-
+Get-DomainGroupMember -Identity "Administrators" -Recurse
 ```

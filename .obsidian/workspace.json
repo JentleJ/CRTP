@@ -49,7 +49,8 @@
               "title": "LO1"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -217,8 +218,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Pasted image 20260823135731.png",
+    "Knowledge/Basic Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "TASK/All Flag.md",
@@ -234,7 +237,6 @@
     "Knowledge/WinRS.md",
     "Knowledge/PowerShell Remoting.md",
     "00 MOC/Evasion Moc.md",
-    "Knowledge/Basic Enumeration.md",
     "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Local PrivEsc.md",
     "Knowledge/Share & File Enumeration.md",
