@@ -74,7 +74,7 @@ C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-
 
 ```
 
-เป็นที่มาของ [[Flag 10-17]]
+เป็นที่มาของ [[Flag 11-17]]
 
 **• Escalate privilege to DA by abusing derivative local admin through dcorp-adminsrv.On dcorp-adminsrv, tackle application allowlisting using:** 
 	**– Gaps in Applocker rules.** 
