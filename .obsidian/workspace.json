@@ -63,7 +63,8 @@
               "title": "Lab Structure"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,11 +232,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Pasted image 20260824102207.png",
+    "Pasted image 20260824102150.png",
+    "Pasted image 20260824102144.png",
+    "Knowledge/WinRS.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/PowerShell Remoting.md",
-    "Knowledge/WinRS.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/ACL  อะไร ทำอะไร.md",
@@ -261,14 +265,11 @@
     "Pasted image 20260823174414.png",
     "Pasted image 20260823174335.png",
     "Pasted image 20260823174302.png",
-    "Pasted image 20260823174022.png",
-    "Pasted image 20260823173834.png",
     "Flag 5.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "LO4.md",
     "Lab Structure.md",
     "Knowledge/ACLs Enumeration.md",
-    "Flag 3.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
