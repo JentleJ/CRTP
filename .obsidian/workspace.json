@@ -41,12 +41,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ย้ายของ.md",
+                "file": "LO8.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "ย้ายของ"
+              "title": "LO8"
             }
           },
           {
@@ -55,12 +56,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Flag 10.md",
+                "file": "Attack/Golden Ticket.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Flag 10"
+              "title": "Golden Ticket"
             }
           }
         ],
@@ -142,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "DSRM Password Abuse.md",
+                "file": "Attack/Golden Ticket.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -217,8 +218,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -234,19 +234,20 @@
   },
   "active": "83fd1ff9af74a660",
   "lastOpenFiles": [
-    "Pasted image 20260824232131.png",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "LO8.md",
     "00 MOC/Flag MOC.md",
-    "Flag 10.md",
-    "00 MOC/Evasion Moc.md",
     "TASK/LO7.md",
     "Flag 11-17.md",
+    "ย้ายของ.md",
+    "00 MOC/Evasion Moc.md",
+    "Flag 10.md",
+    "Pasted image 20260824232131.png",
     "Pasted image 20260824230621.png",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "00 MOC/MOC.md",
     "Attack/DCSync.md",
     "Pasted image 20260824134647.png",
-    "ย้ายของ.md",
     "Pasted image 20260824125835.png",
     "Knowledge/WinRS.md",
     "TASK/Flag 1.md",
@@ -270,7 +271,6 @@
     "TASK/LO5.md",
     "TASK/Image/Pasted image 20260823181747.png",
     "TASK/Image/Pasted image 20260823181652.png",
-    "TASK/Image/Pasted image 20260823181611.png",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
