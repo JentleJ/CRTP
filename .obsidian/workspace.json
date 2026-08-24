@@ -63,8 +63,7 @@
               "title": "LO7"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,11 +231,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "83fd1ff9af74a660",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "TASK/LO7.md",
     "Attack/DCSync.md",
     "00 MOC/⚔️ Attack Methodology.md",
-    "TASK/LO7.md",
     "Pasted image 20260824134647.png",
     "00 MOC/Flag MOC.md",
     "ย้ายของ.md",
