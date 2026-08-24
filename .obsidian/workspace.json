@@ -41,13 +41,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TASK/LO7.md",
+                "file": "LO8.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "LO7"
+              "title": "LO8"
             }
           },
           {
@@ -143,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TASK/LO7.md",
+                "file": "LO8.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -235,10 +235,10 @@
   "active": "90353fcf32fd9998",
   "lastOpenFiles": [
     "00 MOC/Flag MOC.md",
+    "TASK/LO7.md",
     "LO8.md",
     "Attack/Golden Ticket.md",
     "00 MOC/⚔️ Attack Methodology.md",
-    "TASK/LO7.md",
     "Flag 11-17.md",
     "ย้ายของ.md",
     "00 MOC/Evasion Moc.md",
