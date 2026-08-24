@@ -63,7 +63,8 @@
               "title": "LO7"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -231,10 +232,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "83fd1ff9af74a660",
   "lastOpenFiles": [
-    "Attack/Pass the Hash N Over Pass the Hash.md",
+    "Pasted image 20260824230621.png",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "TASK/LO7.md",
     "00 MOC/Flag MOC.md",
     "00 MOC/MOC.md",
@@ -269,7 +271,6 @@
     "TASK/Image/Pasted image 20260823181652.png",
     "TASK/Image/Pasted image 20260823181611.png",
     "TASK/Image/Pasted image 20260823180020.png",
-    "TASK/Flag 5.md",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",
