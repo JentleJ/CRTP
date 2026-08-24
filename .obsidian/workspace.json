@@ -234,8 +234,9 @@
   },
   "active": "83fd1ff9af74a660",
   "lastOpenFiles": [
-    "00 MOC/⚔️ Attack Methodology.md",
     "LO8.md",
+    "Attack/Golden Ticket.md",
+    "00 MOC/⚔️ Attack Methodology.md",
     "00 MOC/Flag MOC.md",
     "TASK/LO7.md",
     "Flag 11-17.md",
@@ -268,7 +269,6 @@
     "Knowledge/Basic AD.md",
     "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Basic Enumeration.md",
-    "TASK/LO5.md",
     "TASK/Image/Pasted image 20260823181747.png",
     "TASK/Image/Pasted image 20260823181652.png",
     "TASK",
