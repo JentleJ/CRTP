@@ -6,6 +6,11 @@
 
 **• Compromise the machine and escalate privileges to Domain Admin by abusing reverse shell on dcorp-ci.**
 
+```powershell
+winrs -r:dcorp-mgmt cmd /c "set username"
+```
+![[Pasted image 20260824104726.png]]
+เรามีสิทธิ์ remote ไปที่ mgmt
 
 **• Escalate privilege to DA by abusing derivative local admin through dcorp-adminsrv.On dcorp-adminsrv, tackle application allowlisting using:** 
 	**– Gaps in Applocker rules.** 
