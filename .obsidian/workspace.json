@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/WinRS.md",
+                "file": "Knowledge/User Hunting & Local Admin Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WinRS"
+              "title": "User Hunting & Local Admin Enumeration"
             }
           },
           {
@@ -63,8 +63,7 @@
               "title": "Lab Structure"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,20 +231,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/Domain Enumeration.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Local PrivEsc.md",
+    "Knowledge/WinRS.md",
+    "LO07.md",
     "Pasted image 20260824102207.png",
     "Pasted image 20260824102150.png",
     "Pasted image 20260824102144.png",
-    "Knowledge/WinRS.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/PowerShell Remoting.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/ACL  อะไร ทำอะไร.md",
     "00 MOC/MOC.md",
     "Knowledge/Offensive PowerShell and .NET tradecraft.md",
-    "LO07.md",
     "TASK/All Flag.md",
     "LO6.md",
     "LO3.md",
@@ -253,7 +253,6 @@
     "Knowledge/Basic AD.md",
     "Knowledge/GPO & OU Enumeration.md",
     "Knowledge/Basic Enumeration.md",
-    "Knowledge/Local PrivEsc.md",
     "LO5.md",
     "LO2.md",
     "Flag 8.md",
@@ -264,7 +263,6 @@
     "Pasted image 20260823174446.png",
     "Pasted image 20260823174414.png",
     "Pasted image 20260823174335.png",
-    "Pasted image 20260823174302.png",
     "Flag 5.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "LO4.md",
