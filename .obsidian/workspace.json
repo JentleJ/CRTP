@@ -65,7 +65,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -143,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Golden Ticket.md",
+                "file": "LO8.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -232,10 +232,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "83fd1ff9af74a660",
+  "active": "90353fcf32fd9998",
   "lastOpenFiles": [
-    "LO8.md",
     "Attack/Golden Ticket.md",
+    "LO8.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "00 MOC/Flag MOC.md",
     "TASK/LO7.md",
