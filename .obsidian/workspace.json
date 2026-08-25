@@ -64,8 +64,7 @@
               "title": "L09"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -99,7 +98,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "DSRM",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -123,7 +122,8 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -143,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "L09.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -232,21 +232,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "83fd1ff9af74a660",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "00 MOC/Flag MOC.md",
+    "Attack/Silver Ticket.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "L09.md",
+    "00 MOC/Flag MOC.md",
     "LO8.md",
     "TASK/LO7.md",
     "Attack/Golden Ticket.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Flag 11-17.md",
     "ย้ายของ.md",
     "00 MOC/Evasion Moc.md",
     "Flag 10.md",
     "Pasted image 20260824232131.png",
     "Pasted image 20260824230621.png",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "00 MOC/MOC.md",
     "Attack/DCSync.md",
     "Pasted image 20260824134647.png",
@@ -268,7 +269,6 @@
     "TASK/LO3.md",
     "Knowledge/How To Start.md",
     "Knowledge/Basic AD.md",
-    "Knowledge/GPO & OU Enumeration.md",
     "TASK/Image/Pasted image 20260823181747.png",
     "TASK/Image/Pasted image 20260823181652.png",
     "TASK",
