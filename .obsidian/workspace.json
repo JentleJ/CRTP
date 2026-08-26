@@ -64,8 +64,7 @@
               "title": "L09"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -143,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "LO8.md",
+                "file": "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -232,8 +231,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90353fcf32fd9998",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "LO8.md",
     "00 MOC/Flag MOC.md",
     "Flag 11-17.md",
     "TASK/LO7.md",
@@ -243,7 +243,6 @@
     "BH Cypher.md",
     "Attack/Silver Ticket.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
-    "LO8.md",
     "Attack/Golden Ticket.md",
     "ย้ายของ.md",
     "00 MOC/Evasion Moc.md",
