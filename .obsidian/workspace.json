@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
+                "file": "BH Cypher.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Security Descriptor Backdoor (WMI, PSRemoting)"
+              "title": "BH Cypher"
             }
           },
           {
@@ -142,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
+                "file": "BH Cypher.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -233,12 +233,12 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
     "LO8.md",
     "00 MOC/Flag MOC.md",
     "Flag 11-17.md",
     "TASK/LO7.md",
     "L09.md",
-    "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
     "00 MOC/⚔️ Attack Methodology.md",
     "BH Cypher.md",
     "Attack/Silver Ticket.md",
