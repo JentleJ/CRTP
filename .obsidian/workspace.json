@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/DCSync.md",
+                "file": "Attack/Constrained Delegation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DCSync"
+              "title": "Constrained Delegation"
             }
           },
           {
@@ -41,13 +41,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab Hash.md",
+                "file": "00 MOC/Flag MOC.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Lab Hash"
+              "title": "Flag MOC"
             }
           },
           {
@@ -64,8 +64,7 @@
               "title": "L09"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -144,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Lab Hash.md",
+                "file": "Attack/Constrained Delegation.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -233,17 +232,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90353fcf32fd9998",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/DCSync.md",
     "00 MOC/Flag MOC.md",
     "Lab Hash.md",
     "Flag 11-17.md",
     "TASK/LO7.md",
-    "Attack/DCSync.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "L09.md",
     "LO8.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Attack/Unconstrained Delegation.md",
     "BH Cypher.md",
     "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
