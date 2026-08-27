@@ -64,7 +64,8 @@
               "title": "L09"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -122,12 +123,12 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 278.3000183105469
+    "width": 278.3000183105469,
+    "collapsed": true
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -143,7 +144,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Forest Trust Abuse.md",
+                "file": "Lab Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -218,7 +219,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -232,16 +234,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "Knowledge/Forest Trust Abuse.md",
+    "Lab Hash.md",
+    "00 MOC/Flag MOC.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
-    "Lab Hash.md",
     "Knowledge/Basic Enumeration.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/Constrained Delegation.md",
-    "00 MOC/Flag MOC.md",
     "L09.md",
     "Attack/DCSync.md",
     "Flag 11-17.md",
@@ -266,7 +269,6 @@
     "Pasted image 20260824104726.png",
     "TASK/Image",
     "Knowledge/Domain Enumeration.md",
-    "Knowledge/User Hunting & Local Admin Enumeration.md",
     "TASK/Image/Pasted image 20260824102150.png",
     "TASK/Image/Pasted image 20260824102144.png",
     "TASK/Image/Pasted image 20260823181747.png",
