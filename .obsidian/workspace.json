@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Constrained Delegation.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Constrained Delegation"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           },
           {
@@ -143,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Constrained Delegation.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -234,10 +234,10 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/Constrained Delegation.md",
     "Lab Hash.md",
     "00 MOC/Flag MOC.md",
-    "Attack/Constrained Delegation.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "L09.md",
     "Attack/DCSync.md",
