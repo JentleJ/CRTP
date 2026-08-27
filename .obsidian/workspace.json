@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Resource-Based Constrained Delegation (RBCD)"
+              "title": "Pass the Hash N Over Pass the Hash"
             }
           },
           {
@@ -64,7 +64,8 @@
               "title": "L09"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -143,7 +144,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "Lab Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -232,13 +233,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "00 MOC/⚔️ Attack Methodology.md",
-    "Attack/Constrained Delegation.md",
-    "Lab Hash.md",
-    "00 MOC/Flag MOC.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
+    "Lab Hash.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
+    "Attack/Constrained Delegation.md",
+    "00 MOC/Flag MOC.md",
     "L09.md",
     "Attack/DCSync.md",
     "Flag 11-17.md",
@@ -268,7 +270,6 @@
     "TASK/Image/Pasted image 20260824102150.png",
     "TASK/Image/Pasted image 20260824102144.png",
     "Knowledge/PowerShell Remoting.md",
-    "Knowledge/ACL  อะไร ทำอะไร.md",
     "TASK/Image/Pasted image 20260823181747.png",
     "TASK/Image/Pasted image 20260823181652.png",
     "TASK",
