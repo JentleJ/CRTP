@@ -64,8 +64,8 @@ S-1-5-21-335606122-960912869-3279953914
 
 ### Trust Keys ทั้งหมดที่ได้มา
 
-| Domain             | Direction | rc4_hmac_nt                          | aes256_hmac                                                      |
-| ------------------ | --------- | ------------------------------------ | ---------------------------------------------------------------- |
-| **EUROCORP.LOCAL** | **[In]**  | **8dcfee918b47ef114e831d49b53b7704** | b850850c4d5e89db1f88996fa26137a092ce659b62c6cd8bebc6fcd86a1a70e9 |
-| MONEYCORP.LOCAL    | [In]      | b499446eaf92ddca0ce4e465f10b56fb     | e4a9de8c8e05d175d4a0b5361ec9a1390eadc434dd5f2eb93568264c01e59a12 |
-| US.DOLLARCORP      | [In]      | 0fe68566292b9c7f5c5cdddb20c515d7     | 0299b25453a0f98015ca8ad7d35511f50ea790f44526930cd40b87d6a8dd3893 |
+| Domain             | Direction | rc4_hmac_nt                      | aes256_hmac                                                      |
+| ------------------ | --------- | -------------------------------- | ---------------------------------------------------------------- |
+| **EUROCORP.LOCAL** | **[In]**  | 8dcfee918b47ef114e831d49b53b7704 | b850850c4d5e89db1f88996fa26137a092ce659b62c6cd8bebc6fcd86a1a70e9 |
+| MONEYCORP.LOCAL    | [In]      | b499446eaf92ddca0ce4e465f10b56fb | e4a9de8c8e05d175d4a0b5361ec9a1390eadc434dd5f2eb93568264c01e59a12 |
+| US.DOLLARCORP      | [In]      | 0fe68566292b9c7f5c5cdddb20c515d7 | 0299b25453a0f98015ca8ad7d35511f50ea790f44526930cd40b87d6a8dd3893 |
