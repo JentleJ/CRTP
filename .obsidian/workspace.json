@@ -65,7 +65,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -144,7 +144,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TASK/LO7.md",
+                "file": "L09.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -233,8 +233,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90353fcf32fd9998",
+  "active": "83fd1ff9af74a660",
   "lastOpenFiles": [
+    "TASK/LO7.md",
     "00 MOC/Flag MOC.md",
     "LO8.md",
     "Attack/DCSync.md",
@@ -245,7 +246,6 @@
     "BH Cypher.md",
     "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
     "Flag 11-17.md",
-    "TASK/LO7.md",
     "Attack/Silver Ticket.md",
     "Attack/Golden Ticket.md",
     "ย้ายของ.md",
