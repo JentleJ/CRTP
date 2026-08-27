@@ -1,4 +1,6 @@
 ## [[Lab Structure]]
+
+[[Lab Hash]]
 ## Learning Objective
 [[LO1]]
 [[LO2]]
