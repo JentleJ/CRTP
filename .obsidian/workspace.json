@@ -64,7 +64,8 @@
               "title": "L09"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -126,7 +127,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 278.3000183105469
+    "width": 278.3000183105469,
+    "collapsed": true
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -142,7 +144,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Unconstrained Delegation.md",
+                "file": "LO8.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -231,10 +233,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "90353fcf32fd9998",
   "lastOpenFiles": [
-    "LO8.md",
     "Attack/Unconstrained Delegation.md",
+    "LO8.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "BH Cypher.md",
     "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
