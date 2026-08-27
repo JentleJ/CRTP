@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BH Cypher.md",
+                "file": "Attack/Unconstrained Delegation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BH Cypher"
+              "title": "Unconstrained Delegation"
             }
           },
           {
@@ -142,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "BH Cypher.md",
+                "file": "Attack/Unconstrained Delegation.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -233,14 +233,14 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "00 MOC/⚔️ Attack Methodology.md",
+    "BH Cypher.md",
     "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
     "LO8.md",
     "00 MOC/Flag MOC.md",
     "Flag 11-17.md",
     "TASK/LO7.md",
     "L09.md",
-    "00 MOC/⚔️ Attack Methodology.md",
-    "BH Cypher.md",
     "Attack/Silver Ticket.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Attack/Golden Ticket.md",
