@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Forest Trust Abuse.md",
+                "file": "Attack/ESC1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forest Trust Abuse"
+              "title": "ESC1"
             }
           },
           {
@@ -126,8 +126,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 278.3000183105469,
-    "collapsed": true
+    "width": 278.3000183105469
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -235,10 +234,11 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Lab Hash.md",
-    "Knowledge/Forest Trust Abuse.md",
-    "00 MOC/Flag MOC.md",
+    "Attack/AD CS Abuse.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Forest Trust Abuse.md",
+    "Lab Hash.md",
+    "00 MOC/Flag MOC.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Knowledge/Basic Enumeration.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
@@ -267,7 +267,6 @@
     "TASK/Image/Pasted image 20260824102207.png",
     "Pasted image 20260824104726.png",
     "TASK/Image",
-    "Knowledge/Domain Enumeration.md",
     "TASK/Image/Pasted image 20260824102150.png",
     "TASK/Image/Pasted image 20260824102144.png",
     "TASK/Image/Pasted image 20260823181747.png",
