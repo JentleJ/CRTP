@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Golden Ticket.md",
+                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Golden Ticket"
+              "title": "Pass the Hash N Over Pass the Hash"
             }
           },
           {
@@ -74,8 +74,7 @@
               "title": "แท็บใหม่"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -243,14 +242,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/MSSQL Database Links.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
+    "00 MOC/⚔️ Attack Methodology.md",
     "Attack/Golden Ticket.md",
+    "Knowledge/MSSQL Database Links.md",
     "Lab Hash.md",
     "TASK/LO7.md",
     "L09.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "00 MOC/Flag MOC.md",
     "Attack/AD CS Abuse.md",
     "Knowledge/Certify.exe.md",
@@ -259,7 +259,6 @@
     "Knowledge/Forest Trust Abuse.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Knowledge/Basic Enumeration.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/Constrained Delegation.md",
     "Attack/DCSync.md",
