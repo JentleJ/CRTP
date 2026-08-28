@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/ESC3.md",
+                "file": "Knowledge/Certify.exe.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ESC3"
+              "title": "Certify.exe"
             }
           },
           {
@@ -235,8 +235,8 @@
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
     "Attack/AD CS Abuse.md",
-    "Attack/ESC1.md",
     "Attack/ESC3.md",
+    "Attack/ESC1.md",
     "Knowledge/Certify.exe.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Forest Trust Abuse.md",
