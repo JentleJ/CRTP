@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Constrained Delegation.md",
+                "file": "Attack/DCSync.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Constrained Delegation"
+              "title": "DCSync"
             }
           },
           {
@@ -78,8 +78,7 @@
               "title": "ย้ายของ"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -157,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Lab Hash.md",
+                "file": "Attack/DCSync.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -246,15 +245,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "90353fcf32fd9998",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Attack/Constrained Delegation.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/Constrained Delegation.md",
+    "Lab Hash.md",
     "Attack/Unconstrained Delegation.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Knowledge/Domain Enumeration.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Lab Hash.md",
     "TASK/LO7.md",
     "00 MOC/Flag MOC.md",
     "L09.md",

