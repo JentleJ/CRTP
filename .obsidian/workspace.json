@@ -68,13 +68,18 @@
             "id": "a1e9f8595aa0a24c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "ย้ายของ.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "แท็บใหม่"
+              "title": "ย้ายของ"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -242,17 +247,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "a1e9f8595aa0a24c",
   "lastOpenFiles": [
-    "Knowledge/BloodHound & SOAPHound Enumeration.md",
-    "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
-    "Knowledge/MSSQL Database Links.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Attack/Golden Ticket.md",
-    "Lab Hash.md",
-    "TASK/LO7.md",
     "L09.md",
+    "Lab Hash.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/BloodHound & SOAPHound Enumeration.md",
+    "Knowledge/MSSQL Database Links.md",
+    "Attack/Golden Ticket.md",
+    "TASK/LO7.md",
     "00 MOC/Flag MOC.md",
     "Attack/AD CS Abuse.md",
     "Knowledge/Certify.exe.md",
