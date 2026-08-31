@@ -78,8 +78,7 @@
               "title": "Child → Parent Domain (sIDHistory)"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -157,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Child → Parent Domain (sIDHistory).md",
+                "file": "Attack/ESC1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -246,8 +245,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a1e9f8595aa0a24c",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/Child → Parent Domain (sIDHistory).md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/trust.md",
     "ย้ายของ.md",
@@ -269,7 +269,6 @@
     "Knowledge/MSSQL Database Links.md",
     "Attack/Golden Ticket.md",
     "Knowledge/Forest Trust Abuse.md",
-    "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Knowledge/Basic Enumeration.md",
     "Flag 11-17.md",
     "LO8.md",
