@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/ESC1.md",
+                "file": "Knowledge/SID.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ESC1"
+              "title": "SID"
             }
           },
           {
@@ -156,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/ESC1.md",
+                "file": "Knowledge/SID.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -247,12 +247,12 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Attack/ESC1.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/trust.md",
     "ย้ายของ.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Attack/ESC1.md",
     "Knowledge/Certify.exe.md",
     "Attack/AD CS Abuse.md",
     "Attack/ESC3.md",
