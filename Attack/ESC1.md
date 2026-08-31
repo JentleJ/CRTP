@@ -24,6 +24,10 @@
 Certify.exe cas
 ```
 
+```powershell
+C:\AD\Tools\Certify.exe cas /domain:moneycorp.local 
+```
+
 **ขั้นที่ 1 — หา Template ที่มีช่องโหว่**
 
 ```powershell
