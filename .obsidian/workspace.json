@@ -247,6 +247,8 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/Certify.exe.md",
+    "Attack/ESC1.md",
     "Attack/AD CS Abuse.md",
     "Attack/ESC3.md",
     "00 MOC/⚔️ Attack Methodology.md",
@@ -264,8 +266,6 @@
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/MSSQL Database Links.md",
     "Attack/Golden Ticket.md",
-    "Knowledge/Certify.exe.md",
-    "Attack/ESC1.md",
     "Knowledge/Forest Trust Abuse.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Knowledge/Basic Enumeration.md",
