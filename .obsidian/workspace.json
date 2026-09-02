@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Evasion/Evasion Tools.md",
+                "file": "Knowledge/Basic Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Evasion Tools"
+              "title": "Basic Enumeration"
             }
           },
           {
@@ -156,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Evasion/Evasion Tools.md",
+                "file": "Knowledge/Basic Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -247,6 +247,9 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Knowledge/Domain Enumeration.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Evasion/Evasion Tools.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
     "ย้ายของ.md",
     "00 MOC/MOC.md",
@@ -256,7 +259,6 @@
     "Knowledge/SID.md",
     "TASK/LO7.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/trust.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Certify.exe.md",
@@ -265,14 +267,12 @@
     "Attack/Constrained Delegation.md",
     "Attack/Unconstrained Delegation.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "Knowledge/Domain Enumeration.md",
     "00 MOC/Flag MOC.md",
     "L09.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/MSSQL Database Links.md",
     "Attack/Golden Ticket.md",
     "Knowledge/Forest Trust Abuse.md",
-    "Knowledge/Basic Enumeration.md",
     "Pasted image 20260824232131.png",
     "Pasted image 20260824230621.png",
     "Pasted image 20260824134647.png",
