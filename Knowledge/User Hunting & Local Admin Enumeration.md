@@ -2,6 +2,7 @@
 
 #### 🔑 การค้นหาสิทธิ์ Local Admin (Local Admin Access Hunting)
 
+Find-PSRemotingLocalAdminAccess.ps1
 ```powershell
 # ค้นหาเครื่องคอมพิวเตอร์ทั้งหมดในโดเมนที่ผู้ใช้ปัจจุบันมีสิทธิ์ Local Admin
 Find-LocalAdminAccess -Verbose
