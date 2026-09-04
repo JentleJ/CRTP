@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PowerShell Encoded Command (Base64 Encoding).md",
+                "file": "ปิดไฟล์วอล.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PowerShell Encoded Command (Base64 Encoding)"
+              "title": "ปิดไฟล์วอล"
             }
           },
           {
@@ -78,7 +78,8 @@
               "title": "Child → Parent Domain (sIDHistory)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -156,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "PowerShell Encoded Command (Base64 Encoding).md",
+                "file": "Knowledge/Feature Abuse — Jenkins.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -245,11 +246,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
+    "ปิดไฟล์วอล.md",
+    "PowerShell Encoded Command (Base64 Encoding).md",
     "Knowledge/Feature Abuse — Jenkins.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
-    "PowerShell Encoded Command (Base64 Encoding).md",
     "Evasion/Evasion Tools.md",
     "00 MOC/MOC.md",
     "00 MOC/Flag MOC.md",
@@ -273,7 +275,6 @@
     "Knowledge/SID.md",
     "TASK/LO7.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
-    "Knowledge/trust.md",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
     "Knowledge/Pasted image 20260824125835.png",

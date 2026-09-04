@@ -1,3 +1,4 @@
+# !! อย่าลืมที่จะปิดไฟล์วอร์
 ## 🎯 อยู่ที่ขั้นตอนไหน (Attack Phase)
 
 **Privilege Escalation via Feature Abuse** — ใช้ Jenkins ที่ตั้งค่าไม่ดีเพื่อรัน command บนเครื่อง Server ในฐานะ Administrator/ciadmin แล้วต่อยอดไปยัง Domain
