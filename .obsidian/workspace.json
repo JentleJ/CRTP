@@ -247,6 +247,8 @@
   },
   "active": "83fd1ff9af74a660",
   "lastOpenFiles": [
+    "Execution Policy Bypass.md",
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "TASK/LO7.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Domain Enumeration.md",
@@ -272,8 +274,6 @@
     "Knowledge/ย้ายของ.md",
     "Attack/DCSync.md",
     "Attack/ESC1.md",
-    "Knowledge/Lab Hash.md",
-    "Knowledge/SID.md",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
     "Knowledge/Pasted image 20260824125835.png",
