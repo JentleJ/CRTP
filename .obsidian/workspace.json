@@ -105,7 +105,8 @@
               "title": "Lab Hash"
             }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -183,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Diamond Ticket.md",
+                "file": "Knowledge/Lab Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -272,16 +273,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "1cc059e6856cc828",
   "lastOpenFiles": [
-    "Attack/Silver Ticket.md",
-    "Knowledge/Lab Hash.md",
+    "Knowledge/Diamond Ticket.md",
     "Attack/Kerberoasting.md",
+    "Knowledge/Child → Parent Domain (sIDHistory).md",
+    "Knowledge/BloodHound & SOAPHound Enumeration.md",
+    "PowerShell Encoded Command (Base64 Encoding).md",
+    "Knowledge/Lab Hash.md",
+    "Attack/Silver Ticket.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Evasion/Evasion Tools.md",
     "ปิดไฟล์วอล.md",
     "Execution Policy Bypass.md",
-    "PowerShell Encoded Command (Base64 Encoding).md",
     "00 MOC/MOC.md",
     "00 MOC/Flag MOC.md",
     "TASK/LO7.md",
@@ -294,13 +298,10 @@
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Domain Enumeration.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Feature Abuse — Jenkins.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
     "Template/ชื่อท่า.md",
     "Knowledge/Pasted image 20260824232131.png",
-    "TASK/hahah.md",
-    "Knowledge/Basic AD.md",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
     "Knowledge/Pasted image 20260824125835.png",
