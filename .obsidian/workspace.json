@@ -105,8 +105,7 @@
               "title": "Lab Hash"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -184,7 +183,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Lab Hash.md",
+                "file": "Attack/Silver Ticket.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -273,11 +272,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1cc059e6856cc828",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Attack/Kerberoasting.md",
     "Knowledge/Lab Hash.md",
     "Attack/Silver Ticket.md",
+    "Attack/Kerberoasting.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Evasion/Evasion Tools.md",
     "ปิดไฟล์วอล.md",
