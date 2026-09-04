@@ -90,8 +90,23 @@
               "icon": "lucide-file",
               "title": "Kerberoasting"
             }
+          },
+          {
+            "id": "1cc059e6856cc828",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Knowledge/Lab Hash.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lab Hash"
+            }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -169,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Silver Ticket.md",
+                "file": "Knowledge/Lab Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -258,8 +273,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "1cc059e6856cc828",
   "lastOpenFiles": [
+    "Attack/Kerberoasting.md",
+    "Knowledge/Lab Hash.md",
+    "Attack/Silver Ticket.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Evasion/Evasion Tools.md",
     "ปิดไฟล์วอล.md",
@@ -270,8 +288,6 @@
     "TASK/LO7.md",
     "Knowledge/LO8.md",
     "TASK/LO5.md",
-    "Knowledge/Lab Hash.md",
-    "Attack/Kerberoasting.md",
     "ทำ Port Forward.md",
     "00 MOC/Evasion Moc.md",
     "Attack/ACL Abuse.md",
@@ -286,7 +302,6 @@
     "Knowledge/Pasted image 20260824232131.png",
     "TASK/hahah.md",
     "Knowledge/Basic AD.md",
-    "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
     "Knowledge/Pasted image 20260824125835.png",
