@@ -105,8 +105,7 @@
               "title": "Lab Hash"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -184,7 +183,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/DCSync.md",
+                "file": "Knowledge/Diamond Ticket.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -273,13 +272,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "83fd1ff9af74a660",
+  "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "Attack/DCSync.md",
     "Knowledge/Diamond Ticket.md",
     "Attack/Kerberoasting.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
-    "Attack/DCSync.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Knowledge/Lab Hash.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
