@@ -105,7 +105,8 @@
               "title": "Lab Hash"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -183,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Attack/Kerberoasting.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -272,10 +273,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "36dcc9b069000297",
   "lastOpenFiles": [
-    "Knowledge/Custom SSP.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Custom SSP.md",
     "Template/ชื่อท่า.md",
     "PowerShell Encoded Command (Base64 Encoding).md",
     "Knowledge/DSRM Password Abuse.md",
@@ -284,7 +286,6 @@
     "Knowledge/Lab Hash.md",
     "Attack/DCSync.md",
     "Knowledge/Diamond Ticket.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Attack/Kerberoasting.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",

