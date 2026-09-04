@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Silver Ticket.md",
+                "file": "Knowledge/Diamond Ticket.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Silver Ticket"
+              "title": "Diamond Ticket"
             }
           },
           {
@@ -183,7 +183,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Silver Ticket.md",
+                "file": "Knowledge/Diamond Ticket.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -274,8 +274,8 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
-    "Knowledge/Lab Hash.md",
     "Attack/Silver Ticket.md",
+    "Knowledge/Lab Hash.md",
     "Attack/Kerberoasting.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Evasion/Evasion Tools.md",
