@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           },
           {
@@ -155,7 +155,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -246,13 +246,13 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "00 MOC/⚔️ Attack Methodology.md",
     "ปิดไฟล์วอล.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Execution Policy Bypass.md",
     "TASK/LO7.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Domain Enumeration.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Feature Abuse — Jenkins.md",
     "PowerShell Encoded Command (Base64 Encoding).md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
