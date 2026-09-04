@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
+                "file": "TASK/LO7.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pass the Hash N Over Pass the Hash"
+              "title": "LO7"
             }
           },
           {
@@ -76,6 +76,16 @@
               "icon": "lucide-file",
               "title": "Child → Parent Domain (sIDHistory)"
             }
+          },
+          {
+            "id": "36dcc9b069000297",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "แท็บใหม่"
+            }
           }
         ]
       }
@@ -111,7 +121,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "echo",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -135,7 +145,8 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -155,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
+                "file": "TASK/LO7.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -246,20 +257,21 @@
   },
   "active": "41627ced08f09e79",
   "lastOpenFiles": [
+    "TASK/LO7.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "00 MOC/Evasion Moc.md",
+    "00 MOC/Flag MOC.md",
+    "00 MOC/MOC.md",
+    "Knowledge/ย้ายของ.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/Domain Enumeration.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Execution Policy Bypass.md",
-    "TASK/LO7.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Feature Abuse — Jenkins.md",
     "PowerShell Encoded Command (Base64 Encoding).md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Evasion/Evasion Tools.md",
-    "00 MOC/MOC.md",
-    "00 MOC/Flag MOC.md",
-    "00 MOC/Evasion Moc.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
     "Template/ชื่อท่า.md",
     "Knowledge/Pasted image 20260824232131.png",
@@ -270,7 +282,6 @@
     "Knowledge/ACLs Enumeration.md",
     "Knowledge/PowerView.md",
     "Knowledge/Basic Enumeration.md",
-    "Knowledge/ย้ายของ.md",
     "Attack/DCSync.md",
     "Attack/ESC1.md",
     "Knowledge/Pasted image 20260824230621.png",
