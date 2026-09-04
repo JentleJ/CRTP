@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "Attack/DCSync.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Resource-Based Constrained Delegation (RBCD)"
+              "title": "DCSync"
             }
           },
           {
@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Child → Parent Domain (sIDHistory).md",
+                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Child → Parent Domain (sIDHistory)"
+              "title": "Pass the Hash N Over Pass the Hash"
             }
           },
           {
@@ -106,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -184,7 +184,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Lab Hash.md",
+                "file": "Attack/DCSync.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -273,14 +273,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1cc059e6856cc828",
+  "active": "83fd1ff9af74a660",
   "lastOpenFiles": [
     "Knowledge/Diamond Ticket.md",
     "Attack/Kerberoasting.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
+    "Attack/DCSync.md",
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
+    "Knowledge/Lab Hash.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "PowerShell Encoded Command (Base64 Encoding).md",
-    "Knowledge/Lab Hash.md",
     "Attack/Silver Ticket.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Evasion/Evasion Tools.md",
@@ -295,12 +298,9 @@
     "00 MOC/Evasion Moc.md",
     "Attack/ACL Abuse.md",
     "Knowledge/ย้ายของ.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Domain Enumeration.md",
-    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Knowledge/Feature Abuse — Jenkins.md",
     "Knowledge/ทริคหลบเลี่ยง.md",
-    "Template/ชื่อท่า.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
