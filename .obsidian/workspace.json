@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/ทริคหลบเลี่ยง.md",
+                "file": "PowerShell Encoded Command (Base64 Encoding).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ทริคหลบเลี่ยง"
+              "title": "PowerShell Encoded Command (Base64 Encoding)"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
+                "file": "Knowledge/Feature Abuse — Jenkins.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pass the Hash N Over Pass the Hash"
+              "title": "Feature Abuse — Jenkins"
             }
           },
           {
@@ -78,7 +78,8 @@
               "title": "Child → Parent Domain (sIDHistory)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -156,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/ทริคหลบเลี่ยง.md",
+                "file": "Knowledge/Feature Abuse — Jenkins.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -245,17 +246,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41627ced08f09e79",
+  "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
-    "00 MOC/Evasion Moc.md",
-    "00 MOC/⚔️ Attack Methodology.md",
-    "00 MOC/Flag MOC.md",
-    "00 MOC/MOC.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
+    "PowerShell Encoded Command (Base64 Encoding).md",
     "Evasion/Evasion Tools.md",
     "Knowledge/Feature Abuse — Jenkins.md",
+    "00 MOC/MOC.md",
+    "00 MOC/Flag MOC.md",
+    "00 MOC/Evasion Moc.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/ทริคหลบเลี่ยง.md",
     "Template/ชื่อท่า.md",
     "Knowledge/Pasted image 20260824232131.png",
-    "Knowledge/ทริคหลบเลี่ยง.md",
     "TASK/hahah.md",
     "Knowledge/Basic AD.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
@@ -272,8 +275,6 @@
     "TASK/LO7.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Knowledge/trust.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Knowledge/Certify.exe.md",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
     "Knowledge/Pasted image 20260824125835.png",
