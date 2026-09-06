@@ -82,7 +82,7 @@ Get-SQLInstanceDomain | Get-SQLConnectionTestThreaded -Verbose
 ```powershell
 Get-SQLServerLink -Instance dcorp-mssql -Verbose
 ```
-
+ 
 → ดูว่า dcorp-mssql เชื่อมกับ Server ไหนบ้าง
 
 ---
@@ -170,4 +170,3 @@ Get-SQLServerLinkCrawl -Instance dcorp-mssql -Query "exec master..xp_cmdshell 'p
 
 ---
 
-อยากให้สรุปตาม Template ของทั้ง 3 กลุ่มไหมครับ หรืออยากถามอะไรเพิ่ม?
