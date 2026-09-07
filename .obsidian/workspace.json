@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TASK/LO7.md",
+                "file": "GEN COM.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO7"
+              "title": "GEN COM"
             }
           },
           {
@@ -290,13 +290,13 @@
   },
   "active": "c3b1bad856a534f6",
   "lastOpenFiles": [
-    "TASK/LO7.md",
     "GEN COM.md",
+    "TASK/LO7.md",
+    "Knowledge/Forest Trust Abuse.md",
     "Knowledge/Lab Hash.md",
     "Attack/ESC3.md",
     "Knowledge/MSSQL Database Links.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Knowledge/Forest Trust Abuse.md",
     "Knowledge/DSRM Password Abuse.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
