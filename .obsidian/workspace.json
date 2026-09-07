@@ -106,7 +106,7 @@
             }
           },
           {
-            "id": "c3b1bad856a534f6",
+            "id": "62dc41d8e480be8d",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -288,21 +288,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c3b1bad856a534f6",
+  "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
+    "Knowledge/Cross-Trust and Forest Escalation.md",
     "GEN COM.md",
-    "TASK/LO7.md",
+    "Attack/Unconstrained Delegation.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Forest Trust Abuse.md",
+    "TASK/LO7.md",
     "Knowledge/Lab Hash.md",
     "Attack/ESC3.md",
     "Knowledge/MSSQL Database Links.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/DSRM Password Abuse.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Attack/Constrained Delegation.md",
     "ทำ Port Forward.md",
-    "Attack/Unconstrained Delegation.md",
     "Attack/Silver Ticket.md",
     "Set Pass.md",
     "Attack/DCSync.md",
@@ -315,7 +316,6 @@
     "Knowledge/ย้ายของ.md",
     "Attack/Kerberoasting.md",
     "Knowledge/Custom SSP.md",
-    "Template/ชื่อท่า.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
