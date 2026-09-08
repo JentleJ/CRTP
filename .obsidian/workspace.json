@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Forest Trust Abuse.md",
+                "file": "Set Pass.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forest Trust Abuse"
+              "title": "Set Pass"
             }
           }
         ],
@@ -154,7 +154,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "copy",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -178,8 +178,7 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -199,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Forest Trust Abuse.md",
+                "file": "Set Pass.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -290,11 +289,11 @@
   },
   "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
+    "Knowledge/Forest Trust Abuse.md",
     "Knowledge/Cross-Trust and Forest Escalation.md",
     "GEN COM.md",
     "Attack/Unconstrained Delegation.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Knowledge/Forest Trust Abuse.md",
     "TASK/LO7.md",
     "Knowledge/Lab Hash.md",
     "Attack/ESC3.md",
