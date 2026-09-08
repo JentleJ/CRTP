@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Set Pass.md",
+                "file": "Knowledge/Local PrivEsc.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Set Pass"
+              "title": "Local PrivEsc"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Set Pass.md",
+                "file": "Knowledge/Local PrivEsc.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,6 +289,8 @@
   },
   "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Set Pass.md",
     "Knowledge/Forest Trust Abuse.md",
     "Knowledge/Cross-Trust and Forest Escalation.md",
     "GEN COM.md",
@@ -299,12 +301,10 @@
     "Attack/ESC3.md",
     "Knowledge/MSSQL Database Links.md",
     "Knowledge/DSRM Password Abuse.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Attack/Constrained Delegation.md",
     "ทำ Port Forward.md",
     "Attack/Silver Ticket.md",
-    "Set Pass.md",
     "Attack/DCSync.md",
     "00 MOC/Flag MOC.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
