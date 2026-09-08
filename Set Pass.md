@@ -1,3 +1,3 @@
 ```powershell
-Set-DomainUserPassword -Identity studentx -AccountPassword (ConvertTo-SecureString "Password" -AsPlainText -Force) -Verbose
+Set-DomainUserPassword -Identity student668 -AccountPassword (ConvertTo-SecureString "Password" -AsPlainText -Force) -Verbose
 ```
