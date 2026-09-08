@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Attack/Silver Ticket.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "แก้ AppLocker"
+              "title": "Silver Ticket"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Attack/Silver Ticket.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,14 +289,14 @@
   },
   "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
-    "TASK/hahah.md",
+    "00 MOC/⚔️ Attack Methodology.md",
     "แก้ AppLocker.md",
+    "TASK/hahah.md",
     "Knowledge/ย้ายของ.md",
     "TASK/LO7.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Set Pass.md",
     "Knowledge/Local PrivEsc.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Forest Trust Abuse.md",
     "Knowledge/Cross-Trust and Forest Escalation.md",
     "GEN COM.md",
