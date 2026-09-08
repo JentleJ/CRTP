@@ -6,8 +6,7 @@ Set-DomainUserPassword -Identity student668 -AccountPassword (ConvertTo-SecureSt
 ```
 
 ```powershell
-$old = Read-Host "nFmUfD8tp6U6VGyU" -AsSecureString
-$new = Read-Host "Password" -AsSecureString
+$user = [ADSI]"WinNT://dollarcorp/student668,user"
 
-Set-ADAccountPassword -Identity student668 -OldPassword $old -NewPassword $new
+$user.ChangePassword("nFmUfD8tp6U6VGyU","Password")
 ```
