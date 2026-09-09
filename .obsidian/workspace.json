@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ยังไม่ได้ตั้งชื่อ.md",
+                "file": "base64 encode command.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ยังไม่ได้ตั้งชื่อ"
+              "title": "base64 encode command"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ยังไม่ได้ตั้งชื่อ.md",
+                "file": "base64 encode command.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -290,7 +290,7 @@
   "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
     "Set Pass.md",
-    "ยังไม่ได้ตั้งชื่อ.md",
+    "base64 encode command.md",
     "PowerShell Encoded Command (Base64 Encoding).md",
     "GEN COM.md",
     "Execution Policy Bypass.md",
