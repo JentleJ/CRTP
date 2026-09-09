@@ -1,11 +1,3 @@
-	 # Cross Trust Attack กลุ่มที่ 3 — MSSQL Database Links
-
----
-
-## ก่อนอื่นต้องเข้าใจ Database Links ก่อนครับ
-
----
-
 ## Database Links คืออะไร?
 
 เปรียบเหมือน **ท่อต่อระหว่างฐานข้อมูล** ครับ
