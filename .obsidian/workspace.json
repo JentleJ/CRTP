@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "base64 encode command.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "base64 encode command"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "base64 encode command.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,6 +289,7 @@
   },
   "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
+    "00 MOC/⚔️ Attack Methodology.md",
     "Set Pass.md",
     "base64 encode command.md",
     "PowerShell Encoded Command (Base64 Encoding).md",
@@ -298,7 +299,6 @@
     "Credential Extraction.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Attack/DCSync.md",
