@@ -1,4 +1,4 @@
-	# [[ACL  อะไร ทำอะไร]]
+
 # [[ย้ายของ]]
 ## 🔍 Phase 1 — Reconnaissance & Enumeration (สำรวจเป้าหมาย)
 
