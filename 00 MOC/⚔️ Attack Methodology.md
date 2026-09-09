@@ -44,7 +44,7 @@
 
 ## 🔑 Phase 3 — Credential Extraction (ดึง Password / Hash)
 
-- [[Credential Extraction]]
+- **[[Credential Extraction]]**
 - **Dump จาก LSASS**
     - Mimikatz (`sekurlsa::ekeys`)
     - SafetyKatz

@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Attack/DCSync.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "แก้ AppLocker"
+              "title": "DCSync"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Attack/DCSync.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
