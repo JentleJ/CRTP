@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Constrained Delegation.md",
+                "file": "Knowledge/BloodHound.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Constrained Delegation"
+              "title": "BloodHound"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Constrained Delegation.md",
+                "file": "Knowledge/BloodHound.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,9 +289,9 @@
   },
   "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
+    "Attack/Constrained Delegation.md",
     "Attack/Golden Ticket.md",
     "Attack/DCSync.md",
-    "Attack/Constrained Delegation.md",
     "Attack/Unconstrained Delegation.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "00 MOC/Evasion Moc.md",
