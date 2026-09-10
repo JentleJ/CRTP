@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Unconstrained Delegation.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unconstrained Delegation"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Unconstrained Delegation.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,6 +289,7 @@
   },
   "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
+    "Attack/Unconstrained Delegation.md",
     "Attack/Silver Ticket.md",
     "แต่ละ Service จะเข้าตียังไง.md",
     "00 MOC/⚔️ Attack Methodology.md",
@@ -314,7 +315,6 @@
     "Knowledge/Local PrivEsc.md",
     "Knowledge/Forest Trust Abuse.md",
     "Knowledge/Cross-Trust and Forest Escalation.md",
-    "Attack/Unconstrained Delegation.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
