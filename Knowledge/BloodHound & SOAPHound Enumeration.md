@@ -50,6 +50,14 @@ SOAPHound.exe --buildcache -c C:\AD\Tools\cache.txt
 SOAPHound.exe -c C:\AD\Tools\cache.txt --bhdump -o C:\AD\Tools\bloodhound-output --nolaps
 ```
 
+```powershell
+# Step 1: build cache ก่อน
+SOAPHound.exe --buildcache -c C:\AD\Tools\cache.txt
+
+# Step 2: collect แบบ BloodHound compatible
+SOAPHound.exe -c C:\AD\Tools\cache.txt --bhdump -o C:\AD\Tools\bloodhound-output --nolaps
+```
+
 _อธิบาย:_
 - **`--buildcache`**: รวบรวมข้อมูลวัตถุทั้งหมดครั้งเดียวเพื่อลดจำนวน LDAP Query
 - **`--bhdump`**: บันทึกข้อมูลออกมาเป็นไฟล์ JSON สำหรับนำไป Import เข้า BloodHound
