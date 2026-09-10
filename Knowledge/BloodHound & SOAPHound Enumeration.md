@@ -18,9 +18,14 @@ _อธิบาย:_
 
 #### 🥷 การเก็บรวบรวมข้อมูลแบบหลบเลี่ยงการตรวจจับ (Stealthy Collection)
 
-```
+```powershell
 # รวบรวมข้อมูลโดยตัดวิธียอดนิยมที่สร้าง Log สุ่มเสี่ยง (Noisy Methods) ออกไป
 C:\AD\Tools\Loader.exe -Path C:\AD\Tools\SharpHound\SharpHound.exe -args --collectionmethods Group,GPOLocalGroup,Session,Trusts,ACL,Container,ObjectProps,SPNTargets --excludedcs
+```
+
+```powershell
+# เอา noisy methods ออก
+C:\AD\Tools\Loader.exe -Path C:\AD\Tools\SharpHound\SharpHound.exe -args --collectionmethods Group,GPOLocalGroup,Session,Trusts,ACL,Container,ObjectProps,SPNTargets,CertServices --excludedcs
 ```
 
 _อธิบาย:_
