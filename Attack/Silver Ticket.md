@@ -1,3 +1,5 @@
+
+## [[แต่ละ Service จะเข้าตียังไง]]
 ## 🎯 อยู่ที่ขั้นตอนไหน (Attack Phase)
 
 - **Lateral Movement / Persistence** — ใช้หลังจากได้ hash ของ service account มาแล้ว เพื่อเข้าถึง service นั้นโดยตรงโดยไม่ผ่าน DC เลย
