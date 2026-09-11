@@ -175,6 +175,30 @@ whoami
 
 ---
 
+### ก่อนเริ่ม — Migrate ไป explorer.exe ก่อน
+
+เปรียบเหมือน **ย้ายฐานปฏิบัติการ** จากกระท่อมไปอยู่ในตึกที่ดูปกติ
+
+```
+ps -e explorer.exe
+```
+
+จะเห็น PID ของ explorer.exe ของเรา เช่น:
+
+```
+6744   dcorp\student668   explorer.exe
+```
+
+แล้ว migrate เข้าไป:
+
+```
+migrate -p 6744
+```
+
+จะได้ session ใหม่โผล่มา ให้ `use` session ใหม่นั้นด้วยครับ
+
+---
+
 ## 🗺️ สรุปภาพรวม Flow ทั้งหมด
 
 ```
