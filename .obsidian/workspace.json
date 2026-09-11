@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Constrained Delegation.md",
+                "file": "Knowledge/Lab Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -287,17 +287,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "62dc41d8e480be8d",
+  "active": "1cc059e6856cc828",
   "lastOpenFiles": [
+    "Attack/Constrained Delegation.md",
+    "Attack/DCSync.md",
+    "Attack/Kerberoasting.md",
+    "Attack/Unconstrained Delegation.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Attack/Silver Ticket.md",
     "แต่ละ Service จะเข้าตียังไง.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
-    "Attack/Constrained Delegation.md",
     "Knowledge/BloodHound.md",
     "Attack/Golden Ticket.md",
-    "Attack/DCSync.md",
-    "Attack/Unconstrained Delegation.md",
     "00 MOC/Evasion Moc.md",
     "00 MOC/Flag MOC.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
@@ -314,7 +315,6 @@
     "Execution Policy Bypass.md",
     "amsi & sblogging byp.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
