@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Lab Hash.md",
+                "file": "Attack/Constrained Delegation.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -287,8 +287,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1cc059e6856cc828",
+  "active": "4e29281603be3c26",
   "lastOpenFiles": [
+    "Knowledge/Lab Hash.md",
     "Attack/Constrained Delegation.md",
     "Attack/DCSync.md",
     "Attack/Kerberoasting.md",
@@ -314,7 +315,6 @@
     "GEN COM.md",
     "Execution Policy Bypass.md",
     "amsi & sblogging byp.md",
-    "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
