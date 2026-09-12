@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/MSSQL Database Links.md",
+                "file": "Knowledge/DSRM Password Abuse.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -259,12 +259,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "62dc41d8e480be8d",
+  "active": "36dcc9b069000297",
   "lastOpenFiles": [
+    "Attack/Pass the Hash N Over Pass the Hash.md",
+    "Knowledge/MSSQL Database Links.md",
+    "Knowledge/DSRM Password Abuse.md",
+    "ทำ Port Forward.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "ยังไม่ได้ตั้งชื่อ.md",
     "Attack/Constrained Delegation.md",
-    "ทำ Port Forward.md",
     "Knowledge/Lab Hash.md",
     "Starting Sliver.md",
     "Attack/DCSync.md",
@@ -283,10 +286,7 @@
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Credential Extraction.md",
     "Knowledge/ย้ายของ.md",
-    "Knowledge/MSSQL Database Links.md",
     "Set Pass.md",
-    "base64 encode command.md",
-    "PowerShell Encoded Command (Base64 Encoding).md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
