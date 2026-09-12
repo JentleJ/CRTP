@@ -111,5 +111,3 @@ S4U2Proxy (แลกเป็นตั๋วเข้า service เป้าห
         ├──> service เป็น LDAP บน DC ──> DCSync ──> krbtgt hash ──> Golden Ticket
         └──> service เป็น CIFS ──> เข้าถึง file share ด้วยสิทธิ์สูง
 ```
-
-พร้อมไปต่อเรื่อง **RBCD (Resource-Based Constrained Delegation)** ไหมครับ? เป็นแฝดคนที่ 3 ที่ต่างจาก Constrained ตรงที่ **ฝ่ายเป้าหมายเป็นคนกำหนดว่าใครมาปลอมตัวได้** แทนที่จะเป็นฝ่ายต้นทาง — สลับด้านกันเลย น่าสนใจมากครับ
