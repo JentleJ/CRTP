@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Knowledge/ย้ายของ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "แก้ AppLocker"
+              "title": "ย้ายของ"
             }
           },
           {
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Knowledge/ย้ายของ.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -261,6 +261,8 @@
   },
   "active": "36dcc9b069000297",
   "lastOpenFiles": [
+    "00 MOC/⚔️ Attack Methodology.md",
+    "แก้ AppLocker.md",
     "amsi & sblogging byp.md",
     "Execution Policy Bypass.md",
     "ยังไม่ได้ตั้งชื่อ.md",
@@ -269,13 +271,11 @@
     "GEN COM.md",
     "Set Pass.md",
     "Starting Sliver.md",
-    "แก้ AppLocker.md",
     "แต่ละ Service จะเข้าตียังไง.md",
     "ทำ Port Forward.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Domain Enumeration.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/DSRM Password Abuse.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/MSSQL Database Links.md",
