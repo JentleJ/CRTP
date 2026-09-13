@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "41627ced08f09e79",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Knowledge/MSSQL Database Links.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "MSSQL Database Links"
-            }
-          },
-          {
             "id": "0afe7484894aaa8a",
             "type": "leaf",
             "state": {
@@ -41,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pass the Hash N Over Pass the Hash"
+              "title": "⚔️ Attack Methodology"
             }
           },
           {
@@ -92,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -114,7 +100,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": "หฟดำ"
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -126,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "safety",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -150,8 +136,7 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -260,10 +245,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "36dcc9b069000297",
+  "active": "a1e9f8595aa0a24c",
   "lastOpenFiles": [
-    "Knowledge/Domain Enumeration.md",
+    "Knowledge/Child → Parent Domain (sIDHistory).md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
+    "GEN COM.md",
+    "Knowledge/MSSQL Database Links.md",
+    "Knowledge/Domain Enumeration.md",
     "Mimikatz.md",
     "แก้ AppLocker.md",
     "amsi & sblogging byp.md",
@@ -276,18 +265,14 @@
     "ยังไม่ได้ตั้งชื่อ.md",
     "base64 encode command.md",
     "Credential Extraction.md",
-    "GEN COM.md",
     "Set Pass.md",
     "Starting Sliver.md",
     "ทำ Port Forward.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/DSRM Password Abuse.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Knowledge/MSSQL Database Links.md",
     "Attack/Constrained Delegation.md",
     "Knowledge/Lab Hash.md",
-    "Attack/DCSync.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
