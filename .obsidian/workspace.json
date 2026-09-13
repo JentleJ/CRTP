@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TASK/LO7.md",
+                "file": "amsi & sblogging byp.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LO7"
+              "title": "amsi & sblogging byp"
             }
           },
           {
@@ -114,7 +114,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": "xcopy"
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -126,7 +126,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "xcopy",
+                "query": "",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -150,8 +150,7 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -171,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TASK/LO7.md",
+                "file": "amsi & sblogging byp.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -262,9 +261,13 @@
   },
   "active": "36dcc9b069000297",
   "lastOpenFiles": [
-    "Knowledge/ย้ายของ.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "แก้ AppLocker.md",
+    "แต่ละ Service จะเข้าตียังไง.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "00 MOC/Flag MOC.md",
+    "00 MOC/Evasion Moc.md",
+    "TASK/LO7.md",
+    "Knowledge/ย้ายของ.md",
     "amsi & sblogging byp.md",
     "Execution Policy Bypass.md",
     "ยังไม่ได้ตั้งชื่อ.md",
@@ -273,7 +276,6 @@
     "GEN COM.md",
     "Set Pass.md",
     "Starting Sliver.md",
-    "แต่ละ Service จะเข้าตียังไง.md",
     "ทำ Port Forward.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
@@ -285,9 +287,6 @@
     "Knowledge/Lab Hash.md",
     "Attack/DCSync.md",
     "Attack/Kerberoasting.md",
-    "Attack/Unconstrained Delegation.md",
-    "Attack/Silver Ticket.md",
-    "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
