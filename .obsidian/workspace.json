@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Domain Enumeration.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Domain Enumeration"
+              "title": "⚔️ Attack Methodology"
             }
           },
           {
@@ -114,7 +114,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": ""
+                "searchQuery": "หฟดำ"
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -126,8 +126,8 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
-                "matchingCase": true,
+                "query": "safety",
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -150,7 +150,8 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -170,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Domain Enumeration.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -261,6 +262,7 @@
   },
   "active": "36dcc9b069000297",
   "lastOpenFiles": [
+    "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Mimikatz.md",
     "แก้ AppLocker.md",
@@ -280,7 +282,6 @@
     "ทำ Port Forward.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/DSRM Password Abuse.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/MSSQL Database Links.md",
