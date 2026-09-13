@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "amsi & sblogging byp.md",
+                "file": "Attack/Kerberoasting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "amsi & sblogging byp"
+              "title": "Kerberoasting"
             }
           },
           {
@@ -156,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "amsi & sblogging byp.md",
+                "file": "Attack/Kerberoasting.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -247,6 +247,7 @@
   },
   "active": "a1e9f8595aa0a24c",
   "lastOpenFiles": [
+    "amsi & sblogging byp.md",
     "base64 encode command.md",
     "Credential Extraction.md",
     "Execution Policy Bypass.md",
@@ -262,7 +263,6 @@
     "Knowledge/MSSQL Database Links.md",
     "Knowledge/Domain Enumeration.md",
     "แก้ AppLocker.md",
-    "amsi & sblogging byp.md",
     "00 MOC/Flag MOC.md",
     "00 MOC/Evasion Moc.md",
     "TASK/LO7.md",
