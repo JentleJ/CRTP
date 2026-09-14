@@ -1,3 +1,7 @@
+เช็ค CLM
+```powershell
+$ExecutionContext.SessionState.LanguageMode
+```
 ### แก้ AppLocker วิธีที่ 1 — หาช่องโหว่ใน Rules
 
 ```powershell
