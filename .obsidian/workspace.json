@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ปิดไฟล์วอล.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ปิดไฟล์วอล"
+              "title": "⚔️ Attack Methodology"
             }
           },
           {
@@ -156,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ปิดไฟล์วอล.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -248,12 +248,12 @@
   "active": "a1e9f8595aa0a24c",
   "lastOpenFiles": [
     "Knowledge/MSSQL Database Links.md",
+    "ปิดไฟล์วอล.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Attack/ACL Abuse.md",
     "แก้ AppLocker.md",
     "แต่ละ Service จะเข้าตียังไง.md",
     "amsi & sblogging byp.md",
-    "ปิดไฟล์วอล.md",
     "ยังไม่ได้ตั้งชื่อ.md",
     "Execution Policy Bypass.md",
     "base64 encode command.md",
