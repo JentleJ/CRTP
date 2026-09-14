@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/MSSQL Database Links.md",
+                "file": "ปิดไฟล์วอล.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MSSQL Database Links"
+              "title": "ปิดไฟล์วอล"
             }
           },
           {
@@ -156,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/MSSQL Database Links.md",
+                "file": "ปิดไฟล์วอล.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -247,6 +247,7 @@
   },
   "active": "a1e9f8595aa0a24c",
   "lastOpenFiles": [
+    "Knowledge/MSSQL Database Links.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Attack/ACL Abuse.md",
     "แก้ AppLocker.md",
@@ -265,7 +266,6 @@
     "Attack/Silver Ticket.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Knowledge/MSSQL Database Links.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/Flag MOC.md",
     "00 MOC/Evasion Moc.md",
