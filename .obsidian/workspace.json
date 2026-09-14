@@ -77,7 +77,8 @@
               "title": "MSSQL Database Links"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -155,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Basic Enumeration.md",
+                "file": "Attack/ESC1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -244,8 +245,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0afe7484894aaa8a",
+  "active": "a1e9f8595aa0a24c",
   "lastOpenFiles": [
+    "Knowledge/Basic Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "GEN COM.md",
@@ -271,7 +273,6 @@
     "Attack/Kerberoasting.md",
     "Mimikatz.md",
     "Attack/Silver Ticket.md",
-    "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
