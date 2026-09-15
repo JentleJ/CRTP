@@ -2,12 +2,6 @@
 
 #### 🔑 การค้นหาสิทธิ์ Local Admin (Local Admin Access Hunting)
 
-Find-PSRemotingLocalAdminAccess.ps1
-```powershell
-# ค้นหาเครื่องคอมพิวเตอร์ทั้งหมดในโดเมนที่ผู้ใช้ปัจจุบันมีสิทธิ์ Local Admin
-Find-LocalAdminAccess -Verbose
-```
-
 _อธิบาย:_
 - **`Find-LocalAdminAccess`**: คำสั่งจะดึงรายชื่อเครื่องจาก DC (`Get-NetComputer`) แล้วใช้ `Invoke-CheckLocalAdminAccess` แบบ Multi-threaded ตรวจสอบสิทธิ์ Local Admin บนแต่ละเครื่อง
 - _ทางเลือกอื่นกรณี พอร์ต RPC/SMB ถูกบล็อก:_ สามารถใช้สคริปต์สแกนผ่านโปรโตคอลอื่นได้ เช่น `Find-WMILocalAdminAccess.ps1` (WMI) หรือ `Find-PSRemotingLocalAdminAccess.ps1` (PSRemoting)
