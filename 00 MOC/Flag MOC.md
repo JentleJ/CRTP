@@ -88,14 +88,12 @@ User Name         : srvadmin
 Domain            : dcorp
 Logon Server      : DCORP-DC
 Logon Time        : 3/25/2026 5:35:58 AM
-SID               : S-1-5-21-719815819-3726368948-3917688648-1115
 
          * Username : srvadmin
          * Domain   : DOLLARCORP.MONEYCORP.LOCAL
          * Password : (null)
          * Key List :
            des_cbc_md4       145019659e1da3fb150ed94d510eb770276cfbd0cbd834a4ac331f2effe1dbb4
-           des_cbc_md4       a98e18228819e8eec3dfa33cb68b0728
            des_cbc_md4       a98e18228819e8eec3dfa33cb68b0728
            des_cbc_md4       a98e18228819e8eec3dfa33cb68b0728
            des_cbc_md4       a98e18228819e8eec3dfa33cb68b0728
