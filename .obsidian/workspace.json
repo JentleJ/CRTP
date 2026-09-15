@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Kerberoasting.md",
+                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -259,8 +259,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f9ebf1ec1b61ebdd",
+  "active": "1cf2af2eb9268026",
   "lastOpenFiles": [
+    "Attack/Kerberoasting.md",
     "00 MOC/Flag MOC.md",
     "TASK/Lab Structure.md",
     "Attack/DCSync.md",
@@ -286,7 +287,6 @@
     "Attack/Constrained Delegation.md",
     "Attack/ACL Abuse.md",
     "แต่ละ Service จะเข้าตียังไง.md",
-    "amsi & sblogging byp.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
