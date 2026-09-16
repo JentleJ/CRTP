@@ -25,8 +25,11 @@
 **ขั้นที่ 1: หา account ที่ตั้งค่า Constrained Delegation**
 
 ```powershell
-Get-DomainComputer -TrustedToAuth
-Get-DomainUser -TrustedToAuth
+Get-DomainComputer -TrustedToAuth | select samaccountname,dnshostname,msds-allowedtodelegateto
+```
+
+```powershell
+Get-DomainUser -TrustedToAuth | select samaccountname,msds-allowedtodelegateto
 ```
 
 > ผลลัพธ์จะโชว์ค่า `msDS-AllowedToDelegateTo` บอกว่า account นี้ปลอมตัวไปหา service ไหนได้บ้าง (เช่น `CIFS/sql01.corp.local`)
