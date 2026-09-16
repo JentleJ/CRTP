@@ -21,6 +21,10 @@
 
 ## ⚔️ คำสั่งโจมตี (Attack Command)
 
+```powershell
+Find-InterestingDomainAcl -ResolveGUIDs | ?{($_.IdentityReferenceName -match "studentx") -and ($_.ActiveDirectoryRights -match "GenericAll|GenericWrite|WriteProperty|WriteDacl|WriteOwner")}
+```
+
 **ขั้นที่ 1: สร้าง computer account ของตัวเอง (ถ้ายังไม่มี)**
 
 ```powershell
