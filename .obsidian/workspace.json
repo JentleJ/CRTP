@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -154,8 +154,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 278.3000183105469,
-    "collapsed": true
+    "width": 278.3000183105469
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -171,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -260,15 +259,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "62dc41d8e480be8d",
+  "active": "36dcc9b069000297",
   "lastOpenFiles": [
-    "Checklist สอบ.md",
+    "แต่ละ Service จะเข้าตียังไง.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
+    "Checklist สอบ.md",
     "Attack/Constrained Delegation.md",
     "Attack/Unconstrained Delegation.md",
     "Attack/AS-REP Roasting.md",
     "Session Hunting Checklist.md",
-    "แต่ละ Service จะเข้าตียังไง.md",
     "Attack/DCSync.md",
     "Attack/Kerberoasting.md",
     "Knowledge/Domain Enumeration.md",
