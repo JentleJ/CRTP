@@ -33,7 +33,7 @@ Get-DomainUser -TrustedToAuth | select samaccountname,msds-allowedtodelegateto
 ```
 
 > ผลลัพธ์จะโชว์ค่า `msDS-AllowedToDelegateTo` บอกว่า account นี้ปลอมตัวไปหา service ไหนได้บ้าง (เช่น `CIFS/sql01.corp.local`)
-
+ 
 **ขั้นที่ 2: ใช้ Rubeus ทำ S4U (ต้องมี hash ของ account ที่ควบคุมอยู่)**
 
 ```powershell
