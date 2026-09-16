@@ -9,7 +9,7 @@
 
 ## 🔑 เงื่อนไขที่ต้องมี (Prerequisites)
 
-- [ ] สิทธิ์ที่ต้องมี: สิทธิ์ **`WriteProperty`** หรือ **`GenericWrite`** บน attribute `msDS-AllowedToActOnBehalfOfOtherIdentity` ของ **computer object เป้าหมาย**
+- [ ] สิทธิ์ที่ต้องมี: สิทธิ์ **`WriteProperty`** หรือ **`GenericWrite`** บน attribute `ms-DS-Allowed-To-Act-On-Behalf-Of-Other-Identity` ของ **computer object เป้าหมาย**
 - [ ] ต้องมี **computer account เป็นของตัวเอง** ที่จะใช้ปลอมตัว (เช่น account ที่เราสร้างเองผ่าน `MachineAccountQuota`)
 - [ ] เครื่องมือที่ต้องมี: PowerView, Rubeus
 
