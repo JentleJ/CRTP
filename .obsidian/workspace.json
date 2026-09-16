@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/MSSQL Database Links.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MSSQL Database Links"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           },
           {
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/MSSQL Database Links.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -262,6 +262,10 @@
   "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/ACLs Enumeration.md",
+    "Knowledge/Domain Enumeration.md",
+    "Knowledge/ย้ายของ.md",
+    "Knowledge/MSSQL Database Links.md",
     "Knowledge/Targeted Kerberoasting - Set SPN.md",
     "Checklist สอบ.md",
     "Session Hunting Checklist.md",
@@ -272,21 +276,17 @@
     "Attack/AS-REP Roasting.md",
     "Attack/DCSync.md",
     "Attack/Kerberoasting.md",
-    "Knowledge/Domain Enumeration.md",
     "Attack/Silver Ticket.md",
     "00 MOC/Flag MOC.md",
     "Knowledge/Basic Enumeration.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "TASK/Lab Structure.md",
     "Knowledge/Lab Hash.md",
-    "Knowledge/MSSQL Database Links.md",
     "ทำ Port Forward.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "แก้ AppLocker.md",
     "Knowledge/PowerShell Remoting.md",
     "Knowledge/Invoke-SessionHunter.md",
-    "Knowledge/Trusts & Forest Enumeration.md",
-    "Knowledge/ACLs Enumeration.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
