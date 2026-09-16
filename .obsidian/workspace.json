@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ยังไม่ได้ตั้งชื่อ 1.md",
+                "file": "Checklist สอบ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ยังไม่ได้ตั้งชื่อ 1"
+              "title": "Checklist สอบ"
             }
           }
         ],
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ยังไม่ได้ตั้งชื่อ 1.md",
+                "file": "Checklist สอบ.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -262,7 +262,7 @@
   "active": "f9ebf1ec1b61ebdd",
   "lastOpenFiles": [
     "Knowledge/Domain Enumeration.md",
-    "ยังไม่ได้ตั้งชื่อ 1.md",
+    "Checklist สอบ.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Attack/Kerberoasting.md",
     "Attack/DCSync.md",
