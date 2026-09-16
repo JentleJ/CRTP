@@ -20,6 +20,10 @@ C:\AD\Tools\InviShell\RunWithRegistryNonAdmin.bat
 Get-DomainGroupMember -Identity "Domain Admins" -Recurse
 ```
 
+```powershell
+Get-DomainGroupMember -Identity "Domain Admins" -Recurse | select MemberName,MemberSID 
+```
+
 📌 **ถ้าเจอ** → จด list ชื่อ user ไว้ (เช่น `svcadmin`, `Administrator`) นี่คือ "หน้าคนร้าย" ที่เราจะตามหา
 
 ---
