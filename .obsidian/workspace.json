@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Silver Ticket.md",
+                "file": "แต่ละ Service จะเข้าตียังไง.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Silver Ticket"
+              "title": "แต่ละ Service จะเข้าตียังไง"
             }
           },
           {
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Silver Ticket.md",
+                "file": "แต่ละ Service จะเข้าตียังไง.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -261,6 +261,7 @@
   },
   "active": "1cf2af2eb9268026",
   "lastOpenFiles": [
+    "Attack/Silver Ticket.md",
     "Attack/Constrained Delegation.md",
     "Attack/DCSync.md",
     "00 MOC/Flag MOC.md",
@@ -286,7 +287,6 @@
     "Knowledge/Certify.exe.md",
     "Attack/ESC3.md",
     "Attack/ACL Abuse.md",
-    "แต่ละ Service จะเข้าตียังไง.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
