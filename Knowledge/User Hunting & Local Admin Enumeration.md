@@ -7,7 +7,7 @@ _อธิบาย:_
 - _ทางเลือกอื่นกรณี พอร์ต RPC/SMB ถูกบล็อก:_ สามารถใช้สคริปต์สแกนผ่านโปรโตคอลอื่นได้ เช่น `Find-WMILocalAdminAccess.ps1` (WMI) หรือ `Find-PSRemotingLocalAdminAccess.ps1` (PSRemoting)
 
 ```powershell
-Find-PSRemotingLocalAdminAccess
+Find-PSRemotingLocalAdminAccess -Domain dollarcorp.moneycorp.local
 ```
 
 #### 🎯 การค้นหาตำแหน่งล็อกอินของผู้ใช้เป้าหมาย (User Location Hunting)
