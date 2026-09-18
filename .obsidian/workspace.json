@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
+                "file": "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pass the Hash N Over Pass the Hash"
+              "title": "Security Descriptor Backdoor (WMI, PSRemoting)"
             }
           },
           {
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
+                "file": "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -261,8 +261,9 @@
   },
   "active": "a1e9f8595aa0a24c",
   "lastOpenFiles": [
-    "Attack/DCSync.md",
+    "00 MOC/⚔️ Attack Methodology.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
+    "Attack/DCSync.md",
     "00 MOC/Flag MOC.md",
     "Attack/Constrained Delegation.md",
     "Attack/Unconstrained Delegation.md",
@@ -277,7 +278,6 @@
     "Attack/ESC3.md",
     "Attack/AD CS Abuse.md",
     "Attack/ESC1.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/MSSQL Database Links.md",
     "Knowledge/Feature Abuse — Jenkins.md",
