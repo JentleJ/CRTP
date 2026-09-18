@@ -261,6 +261,7 @@
   "active": "0afe7484894aaa8a",
   "lastOpenFiles": [
     "Attack/Constrained Delegation.md",
+    "Attack/DCSync.md",
     "Attack/Unconstrained Delegation.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Basic Enumeration.md",
@@ -285,7 +286,6 @@
     "Knowledge/ย้ายของ.md",
     "Knowledge/Targeted Kerberoasting - Set SPN.md",
     "Attack/AS-REP Roasting.md",
-    "Attack/DCSync.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
