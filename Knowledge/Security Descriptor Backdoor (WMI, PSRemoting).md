@@ -31,9 +31,7 @@ C:\AD\Tools\InviShell\RunWithRegistryNonAdmin.bat
 
 ```powershell
 # ติดตั้ง
-Set-RemoteWMI -SamAccountName student1 `
--ComputerName dcorp-dc `
--namespace 'root\cimv2' -Verbose
+Set-RemoteWMI -SamAccountName student1 -ComputerName dcorp-dc -namespace 'root\cimv2' -Verbose
 
 # ทดสอบในฐานะ studentx
 Get-WmiObject -Class win32_operatingsystem `
