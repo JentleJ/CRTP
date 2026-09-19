@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Child → Parent Domain (sIDHistory).md",
+                "file": "Knowledge/Forest Trust Abuse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Child → Parent Domain (sIDHistory)"
+              "title": "Forest Trust Abuse"
             }
           }
         ],
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Child → Parent Domain (sIDHistory).md",
+                "file": "Knowledge/Forest Trust Abuse.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,11 +289,11 @@
   },
   "active": "75c58ed8ad6c528f",
   "lastOpenFiles": [
-    "Knowledge/Lab Hash.md",
+    "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
+    "Knowledge/Lab Hash.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "Attack/Constrained Delegation.md",
     "ปิดไฟล์วอล.md",
     "แต่ละ Service จะเข้าตียังไง.md",
