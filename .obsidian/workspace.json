@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ปิดไฟล์วอล.md",
+                "file": "Credential Extraction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ปิดไฟล์วอล"
+              "title": "Credential Extraction"
             }
           },
           {
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ปิดไฟล์วอล.md",
+                "file": "Credential Extraction.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,13 +289,13 @@
   },
   "active": "1cf2af2eb9268026",
   "lastOpenFiles": [
+    "ปิดไฟล์วอล.md",
     "Pasted image 20260919225026.png",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Share & File Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Forest Trust Abuse.md",
     "ทำ Port Forward.md",
-    "ปิดไฟล์วอล.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Attack/DCSync.md",
     "Tools/Tools.md",
@@ -326,7 +326,6 @@
     "TASK/Image/Pasted image 20260824102150.png",
     "TASK/Image/Pasted image 20260824102144.png",
     "TASK/Image/Pasted image 20260823181747.png",
-    "TASK/Image/Pasted image 20260823181652.png",
     "TASK",
     "Security Descriptor Backdoor (WMI",
     "ยังไม่ได้ตั้งชื่อ.canvas",

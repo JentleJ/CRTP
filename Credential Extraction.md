@@ -100,13 +100,13 @@ Find-InterestingDomainShareFile
 
 ## 📊 ตารางสรุป ฉบับรวดเร็ว
 
-|#|แหล่ง|คำสั่งหลัก|สิทธิ์ที่ต้องการ|เสี่ยงถูกจับ|
-|---|---|---|---|---|
-|1|LSASS|`sekurlsa::ekeys`|Admin|🔴 สูงมาก|
-|2|SAM Hive|`lsadump::evasive-sam`|SYSTEM|🟡 กลาง|
-|3|LSA Secrets|`lsadump::evasive-lsa /patch`|SYSTEM|🟡 กลาง|
-|4|DCSync|`lsadump::dcsync /user:...`|DA / Replication Rights|🟡 กลาง|
-|5|Insecure Storage|`type`, `dir`, PowerView|User ธรรมดา|🟢 ต่ำมาก|
+| #   | แหล่ง            | คำสั่งหลัก                    | สิทธิ์ที่ต้องการ        | เสี่ยงถูกจับ |
+| --- | ---------------- | ----------------------------- | ----------------------- | ------------ |
+| 1   | LSASS            | `sekurlsa::ekeys`             | Admin                   | 🔴 สูงมาก    |
+| 2   | SAM Hive         | `lsadump::evasive-sam`        | SYSTEM                  | 🟡 กลาง      |
+| 3   | LSA Secrets      | `lsadump::evasive-lsa /patch` | SYSTEM                  | 🟡 กลาง      |
+| 4   | DCSync           | `lsadump::dcsync /user:...`   | DA / Replication Rights | 🟡 กลาง      |
+| 5   | Insecure Storage | `type`, `dir`, PowerView      | User ธรรมดา             | 🟢 ต่ำมาก    |
 
 ---
 
