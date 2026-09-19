@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "แก้ AppLocker"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           },
           {
@@ -83,16 +83,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Unconstrained Delegation.md",
+                "file": "Attack/Constrained Delegation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unconstrained Delegation"
+              "title": "Constrained Delegation"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Unconstrained Delegation.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -259,15 +259,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f9ebf1ec1b61ebdd",
+  "active": "62dc41d8e480be8d",
   "lastOpenFiles": [
     "Attack/DCSync.md",
+    "Attack/Unconstrained Delegation.md",
+    "แก้ AppLocker.md",
+    "Attack/Constrained Delegation.md",
     "Mimikatz.md",
     "Tools/Tools.md",
     "Tools",
     "00 MOC/⚔️ Attack Methodology.md",
     "Credential Extraction.md",
-    "Attack/Unconstrained Delegation.md",
     "TASK/LO7.md",
     "Knowledge/Forest Trust Abuse.md",
     "ทำ Port Forward.md",
@@ -279,9 +281,7 @@
     "Knowledge/Security Descriptor Backdoor (WMI, PSRemoting).md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "00 MOC/Flag MOC.md",
-    "Attack/Constrained Delegation.md",
     "Knowledge/Basic Enumeration.md",
-    "แก้ AppLocker.md",
     "แต่ละ Service จะเข้าตียังไง.md",
     "base64 encode command.md",
     "amsi & sblogging byp.md",
