@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Credential Extraction.md",
+                "file": "Knowledge/Lab Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -287,8 +287,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1cf2af2eb9268026",
+  "active": "d48a50bc1faff40c",
   "lastOpenFiles": [
+    "Credential Extraction.md",
     "ปิดไฟล์วอล.md",
     "Pasted image 20260919225026.png",
     "00 MOC/⚔️ Attack Methodology.md",
@@ -311,7 +312,6 @@
     "แก้ AppLocker.md",
     "Attack/Unconstrained Delegation.md",
     "Tools",
-    "Credential Extraction.md",
     "TASK/LO7.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Attack/Kerberoasting.md",
