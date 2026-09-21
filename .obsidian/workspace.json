@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Session Hunting Checklist.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Session Hunting Checklist"
+              "title": "⚔️ Attack Methodology"
             }
           },
           {
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Session Hunting Checklist.md",
+                "file": "00 MOC/⚔️ Attack Methodology.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,13 +289,13 @@
   },
   "active": "d48a50bc1faff40c",
   "lastOpenFiles": [
+    "Session Hunting Checklist.md",
     "แต่ละ Service จะเข้าตียังไง.md",
     "Attack/Silver Ticket.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Forest Trust Abuse.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
-    "Session Hunting Checklist.md",
     "Checklist สอบ.md",
     "base64 encode command.md",
     "Pasted image 20260919225026.png",
