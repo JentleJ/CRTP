@@ -81,7 +81,7 @@ hashcat -a 0 -m 13100 hashes.txt wordlist.txt
 
 - **คำถามฮิตที่สุด:** "Kerberoasting ต่างจาก AS-REP Roasting ยังไง?" → นี่คือคู่ที่ข้อสอบชอบเอามาสลับกันบ่อยมาก ตอบได้เลยว่า:
 
-||Kerberoasting|AS-REP Roasting|
+| |Kerberoasting|AS-REP Roasting|
 |---|---|---|
 |**เป้าหมาย**|account ที่มี **SPN**|account ที่ปิด **Pre-Authentication**|
 |**สิทธิ์ที่ต้องมี**|Domain User ธรรมดา|ไม่ต้องมี account เลยก็ได้!|
