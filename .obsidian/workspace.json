@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Unconstrained Delegation.md",
+                "file": "Attack/Constrained Delegation.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -287,8 +287,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "62dc41d8e480be8d",
+  "active": "f9ebf1ec1b61ebdd",
   "lastOpenFiles": [
+    "Attack/Unconstrained Delegation.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/Kerberoasting.md",
     "Attack/Constrained Delegation.md",
@@ -315,7 +316,6 @@
     "Mimikatz.md",
     "00 MOC/Evasion Moc.md",
     "amsi & sblogging byp.md",
-    "ยังไม่ได้ตั้งชื่อ.md",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
