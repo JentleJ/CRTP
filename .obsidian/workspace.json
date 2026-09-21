@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Constrained Delegation.md",
+                "file": "ทำ Port Forward.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Constrained Delegation"
+              "title": "ทำ Port Forward"
             }
           },
           {
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Constrained Delegation.md",
+                "file": "ทำ Port Forward.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -289,10 +289,11 @@
   },
   "active": "f9ebf1ec1b61ebdd",
   "lastOpenFiles": [
+    "แก้ AppLocker.md",
+    "Attack/Constrained Delegation.md",
     "Attack/Unconstrained Delegation.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/Kerberoasting.md",
-    "Attack/Constrained Delegation.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Attack/AS-REP Roasting.md",
     "แต่ละ Service จะเข้าตียังไง.md",
@@ -315,7 +316,6 @@
     "Tools/Tools.md",
     "Mimikatz.md",
     "00 MOC/Evasion Moc.md",
-    "amsi & sblogging byp.md",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
