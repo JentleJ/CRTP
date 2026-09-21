@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Session Hunting Checklist.md",
+                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -287,8 +287,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d48a50bc1faff40c",
+  "active": "36dcc9b069000297",
   "lastOpenFiles": [
+    "Session Hunting Checklist.md",
     "Checklist สอบ.md",
     "base64 encode command.md",
     "Pasted image 20260919225026.png",
@@ -316,7 +317,6 @@
     "แก้ AppLocker.md",
     "Attack/Unconstrained Delegation.md",
     "Tools",
-    "TASK/LO7.md",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
     "Knowledge/Pasted image 20260824134647.png",
