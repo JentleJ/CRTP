@@ -139,16 +139,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Basic Enumeration.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Basic Enumeration"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -226,7 +226,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -315,11 +315,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d0b9a1fc816be5f9",
+  "active": "1b2c369087fb0321",
   "lastOpenFiles": [
+    "Knowledge/Basic Enumeration.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "ปิดไฟล์วอล.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "Knowledge/Basic Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "ยังไม่ได้ตั้งชื่อ 1.md",
@@ -341,7 +342,6 @@
     "amsi & sblogging byp.md",
     "Knowledge/BloodHound.md",
     "Knowledge/BloodHound อ่านได้แค่ไหน.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "แต่ละ Service จะเข้าตียังไง.md",
     "Pasted image 20260919225026.png",
     "Tools",
