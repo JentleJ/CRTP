@@ -4,39 +4,25 @@
     "type": "split",
     "children": [
       {
-        "id": "f3af93d319d20e79",
+        "id": "12cf375360676d56",
         "type": "tabs",
         "children": [
           {
-            "id": "0afe7484894aaa8a",
+            "id": "6535519ebbdc21e8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/DCSync.md",
+                "file": "Checklist สอบ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DCSync"
+              "title": "Checklist สอบ"
             }
           },
           {
-            "id": "a1e9f8595aa0a24c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "แต่ละ Service จะเข้าตียังไง.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "แต่ละ Service จะเข้าตียังไง"
-            }
-          },
-          {
-            "id": "36dcc9b069000297",
+            "id": "d0b9a1fc816be5f9",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -50,77 +36,49 @@
             }
           },
           {
-            "id": "1cf2af2eb9268026",
+            "id": "16150bb704b5798e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Credential Extraction.md",
+                "file": "amsi & sblogging byp.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Credential Extraction"
+              "title": "amsi & sblogging byp"
             }
           },
           {
-            "id": "62dc41d8e480be8d",
+            "id": "7263c6bdf3001dff",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Unconstrained Delegation.md",
+                "file": "Session Hunting Checklist.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unconstrained Delegation"
+              "title": "Session Hunting Checklist"
             }
           },
           {
-            "id": "f9ebf1ec1b61ebdd",
+            "id": "46ec0207c0b76676",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ทำ Port Forward.md",
+                "file": "Knowledge/BloodHound & SOAPHound Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ทำ Port Forward"
-            }
-          },
-          {
-            "id": "d48a50bc1faff40c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "แต่ละ Service จะเข้าตียังไง.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "แต่ละ Service จะเข้าตียังไง"
-            }
-          },
-          {
-            "id": "75c58ed8ad6c528f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "BloodHound & SOAPHound Enumeration"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -198,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ทำ Port Forward.md",
+                "file": "amsi & sblogging byp.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -287,35 +245,35 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f9ebf1ec1b61ebdd",
+  "active": "16150bb704b5798e",
   "lastOpenFiles": [
-    "แก้ AppLocker.md",
-    "Attack/Constrained Delegation.md",
-    "Attack/Unconstrained Delegation.md",
-    "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "Attack/Kerberoasting.md",
-    "00 MOC/⚔️ Attack Methodology.md",
-    "Attack/AS-REP Roasting.md",
-    "แต่ละ Service จะเข้าตียังไง.md",
-    "Attack/Silver Ticket.md",
     "Session Hunting Checklist.md",
-    "Knowledge/Forest Trust Abuse.md",
-    "Knowledge/Child → Parent Domain (sIDHistory).md",
+    "Knowledge/BloodHound & SOAPHound Enumeration.md",
+    "Knowledge/BloodHound.md",
+    "Knowledge/BloodHound อ่านได้แค่ไหน.md",
+    "amsi & sblogging byp.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Checklist สอบ.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "แต่ละ Service จะเข้าตียังไง.md",
+    "Attack/Unconstrained Delegation.md",
+    "Credential Extraction.md",
+    "ทำ Port Forward.md",
+    "แก้ AppLocker.md",
+    "Attack/Constrained Delegation.md",
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
+    "Attack/Kerberoasting.md",
+    "Attack/AS-REP Roasting.md",
+    "Attack/Silver Ticket.md",
+    "Knowledge/Forest Trust Abuse.md",
+    "Knowledge/Child → Parent Domain (sIDHistory).md",
     "base64 encode command.md",
     "Pasted image 20260919225026.png",
     "Knowledge/ย้ายของ.md",
     "Knowledge/Lab Hash.md",
-    "Credential Extraction.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/Share & File Enumeration.md",
     "Knowledge/Domain Enumeration.md",
-    "ทำ Port Forward.md",
-    "Attack/DCSync.md",
-    "Tools/Tools.md",
-    "Mimikatz.md",
-    "00 MOC/Evasion Moc.md",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
     "Knowledge/Pasted image 20260824230621.png",
