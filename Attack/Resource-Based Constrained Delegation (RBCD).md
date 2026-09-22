@@ -30,7 +30,7 @@ Set-DomainRBCD -Identity mgmtsrv.tech.corp -DelegateFrom 'studvm.tech.corp' -Ver
 ```
 
 ```powershell
-Get-DomainRBCD -Identity dcorp-mgmt
+Get-DomainRBCD -Identity mgmtsrv.tech.corp
 ```
 
 ```powershell

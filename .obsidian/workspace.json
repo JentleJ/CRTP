@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -198,7 +198,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "Knowledge/Local PrivEsc.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -287,8 +287,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "466506f65d776057",
+  "active": "46ec0207c0b76676",
   "lastOpenFiles": [
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/ESC1.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Local PrivEsc.md",
@@ -306,7 +307,6 @@
     "Credential Extraction.md",
     "ทำ Port Forward.md",
     "Attack/Constrained Delegation.md",
-    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/Kerberoasting.md",
     "Attack/AS-REP Roasting.md",
     "Attack/Silver Ticket.md",
