@@ -148,7 +148,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -226,7 +226,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Basic Enumeration.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -315,8 +315,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1b2c369087fb0321",
+  "active": "466506f65d776057",
   "lastOpenFiles": [
+    "Knowledge/Basic Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "ยังไม่ได้ตั้งชื่อ 1.md",
@@ -328,7 +329,6 @@
     "Execution Policy Bypass.md",
     "Knowledge/MSSQL Database Links.md",
     "Knowledge/Trusts & Forest Enumeration.md",
-    "Knowledge/Basic Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Knowledge/Local PrivEsc.md",
