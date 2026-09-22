@@ -132,9 +132,23 @@
               "icon": "lucide-file",
               "title": "Share & File Enumeration"
             }
+          },
+          {
+            "id": "1b2c369087fb0321",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ยังไม่ได้ตั้งชื่อ 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ยังไม่ได้ตั้งชื่อ 1"
+            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -212,7 +226,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Share & File Enumeration.md",
+                "file": "ยังไม่ได้ตั้งชื่อ 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -301,8 +315,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d4124e71a64e7606",
+  "active": "1b2c369087fb0321",
   "lastOpenFiles": [
+    "ยังไม่ได้ตั้งชื่อ 1.md",
+    "Knowledge/Share & File Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Attack/ESC3.md",
@@ -327,8 +343,6 @@
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "แต่ละ Service จะเข้าตียังไง.md",
     "Attack/Unconstrained Delegation.md",
-    "Credential Extraction.md",
-    "ทำ Port Forward.md",
     "Pasted image 20260919225026.png",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
