@@ -7,7 +7,7 @@ Invoke-AllChecks
 
 PrivescCheck: 
 ```powershell
-Invoke-PrivEscCheck  
+Invoke-PrivEscCheck
 ```
 
 PEASS-ng: 
