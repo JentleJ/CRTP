@@ -240,7 +240,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/BloodHound & SOAPHound Enumeration.md",
+                "file": "Exam hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -330,7 +330,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 819.8999633789062
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -344,8 +344,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6535519ebbdc21e8",
+  "active": "7ac16cc6fbb7837b",
   "lastOpenFiles": [
+    "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Checklist สอบ.md",
@@ -371,7 +372,6 @@
     "Knowledge/MSSQL Database Links.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
-    "Knowledge/Local PrivEsc.md",
     "Pasted image 20260919225026.png",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
