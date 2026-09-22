@@ -36,3 +36,6 @@
 | 1110    | puretech    | 29ab86c5c4d2aab957763e5c1720486d |
 | 1112    | FINANCE$    | 837402eafa59aa1cc1155ed08f112df3 |
 
+```
+Enter-PSSession -ComputerName finance-dc.finance.corp -Credential tech.corp\techadmin
+```
