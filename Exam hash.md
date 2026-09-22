@@ -10,3 +10,12 @@
 |              |                                    |                                                                    |                                                             |
 | Account      | NTLM                               | SHA1                                                               |                                                             |
 | `techsrv30$` | `2d89c0b99def039da7f6e4ae4f3768d5` | `ebf05f2a6c127d7ba7df37b67077d7cd58499090`                         |                                                             |
+
+
+| |ค่า|
+|---|---|
+|**Domain**|`tech.corp`|
+|**DC hostname**|`tech-dc`|
+|**DC FQDN**|`tech-dc.tech.corp`|
+|**DC IP**|`172.16.4.5`|
+|**CA Name**|`tech-tech-dc-CA`|
