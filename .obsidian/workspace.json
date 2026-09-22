@@ -134,7 +134,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -212,7 +212,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/MSSQL Database Links.md",
+                "file": "Execution Policy Bypass.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -301,8 +301,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "46ec0207c0b76676",
+  "active": "d4124e71a64e7606",
   "lastOpenFiles": [
+    "Knowledge/MSSQL Database Links.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Trusts & Forest Enumeration.md",
@@ -328,7 +329,6 @@
     "Attack/Constrained Delegation.md",
     "Attack/Kerberoasting.md",
     "Attack/AS-REP Roasting.md",
-    "Attack/Silver Ticket.md",
     "Pasted image 20260919225026.png",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
