@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Share & File Enumeration.md",
+                "file": "Knowledge/MSSQL Database Links.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Share & File Enumeration"
+              "title": "MSSQL Database Links"
             }
           },
           {
@@ -239,7 +239,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Share & File Enumeration.md",
+                "file": "Knowledge/MSSQL Database Links.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -345,8 +345,9 @@
   },
   "active": "6535519ebbdc21e8",
   "lastOpenFiles": [
-    "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Knowledge/Share & File Enumeration.md",
+    "Knowledge/Domain Enumeration.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
     "Knowledge/Forest Trust Abuse.md",
     "Attack/AD CS Abuse.md",
@@ -354,7 +355,6 @@
     "Attack/ESC3.md",
     "Attack/DCSync.md",
     "Attack/ESC1.md",
-    "Knowledge/Share & File Enumeration.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Exam hash.md",
     "Checklist สอบ.md",
