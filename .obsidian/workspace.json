@@ -125,12 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Execution Policy Bypass.md",
+                "file": "Knowledge/Feature Abuse — Jenkins.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Execution Policy Bypass"
+              "title": "Feature Abuse — Jenkins"
             }
           }
         ],
@@ -212,7 +212,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Execution Policy Bypass.md",
+                "file": "Knowledge/Feature Abuse — Jenkins.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -303,13 +303,13 @@
   },
   "active": "d4124e71a64e7606",
   "lastOpenFiles": [
-    "Knowledge/MSSQL Database Links.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Execution Policy Bypass.md",
+    "Knowledge/MSSQL Database Links.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
-    "Execution Policy Bypass.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Knowledge/Local PrivEsc.md",
     "แก้ AppLocker.md",
