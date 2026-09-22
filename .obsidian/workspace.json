@@ -162,7 +162,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -241,7 +241,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 447.9000244140625
+    "width": 799.0999755859375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -345,15 +345,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1b2c369087fb0321",
+  "active": "d0b9a1fc816be5f9",
   "lastOpenFiles": [
     "Exam hash.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "แก้ AppLocker.md",
     "Knowledge/ย้ายของ.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/Silver Ticket.md",
     "Knowledge/Basic Enumeration.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
