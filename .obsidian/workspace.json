@@ -241,7 +241,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/DCSync.md",
+                "file": "Exam hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -345,8 +345,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0d576a3cd5d67997",
+  "active": "7ac16cc6fbb7837b",
   "lastOpenFiles": [
+    "Attack/DCSync.md",
     "Credential Extraction.md",
     "00 MOC/⚔️ Attack Methodology.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
@@ -362,7 +363,6 @@
     "Attack/AD CS Abuse.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "Attack/ESC3.md",
-    "Attack/DCSync.md",
     "Attack/ESC1.md",
     "Checklist สอบ.md",
     "Attack/Constrained Delegation.md",
