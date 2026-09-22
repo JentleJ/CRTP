@@ -125,12 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/Feature Abuse — Jenkins.md",
+                "file": "Knowledge/Share & File Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Feature Abuse — Jenkins"
+              "title": "Share & File Enumeration"
             }
           }
         ],
@@ -212,7 +212,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Feature Abuse — Jenkins.md",
+                "file": "Knowledge/Share & File Enumeration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -303,17 +303,20 @@
   },
   "active": "d4124e71a64e7606",
   "lastOpenFiles": [
+    "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "Attack/ESC3.md",
+    "Attack/AD CS Abuse.md",
+    "Attack/ESC1.md",
+    "Knowledge/Feature Abuse — Jenkins.md",
     "Execution Policy Bypass.md",
     "Knowledge/MSSQL Database Links.md",
-    "Knowledge/Domain Enumeration.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Knowledge/Local PrivEsc.md",
     "แก้ AppLocker.md",
-    "Attack/ESC1.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "powerup.md",
     "Session Hunting Checklist.md",
@@ -326,9 +329,6 @@
     "Attack/Unconstrained Delegation.md",
     "Credential Extraction.md",
     "ทำ Port Forward.md",
-    "Attack/Constrained Delegation.md",
-    "Attack/Kerberoasting.md",
-    "Attack/AS-REP Roasting.md",
     "Pasted image 20260919225026.png",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
