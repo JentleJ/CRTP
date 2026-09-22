@@ -19,3 +19,19 @@
 |**DC FQDN**|`tech-dc.tech.corp`|
 |**DC IP**|`172.16.4.5`|
 |**CA Name**|`tech-tech-dc-CA`|
+
+|         |             |                                  |
+| ------- | ----------- | -------------------------------- |
+| **RID** | **Account** | **NTLM Hash**                    |
+| 500     | techadmin   | 89b328bd1f40c088e1ba7646013a867a |
+| 502     | krbtgt      | faf74b7984135d3e4cc0e7d314b71d8b |
+| 1000    | tech-dc$    | 848cb5e7af7669d86d048d33fb5da035 |
+| 1103    | MGMTSRV$    | 85a272741de0b011cdb2636877f36e6e |
+| 1104    | TECHSRV30$  | 2d89c0b99def039da7f6e4ae4f3768d5 |
+| 1105    | ADMINSRV86$ | 17dc21187ae6222c7809aded41b64d02 |
+| 1106    | STUDVM$     | 0e65a4eff8a8baed729b06287619e45d |
+| 1107    | studentuser | 9bd77a6b8aad7453b51cd9b65345b8ba |
+| 1108    | techservice | c1c22b74ac5f2254b877937fe735fba1 |
+| 1109    | causer      | ac29f68d3ae33a95ed91219b220a520b |
+| 1110    | puretech    | 29ab86c5c4d2aab957763e5c1720486d |
+| 1112    | FINANCE$    | 837402eafa59aa1cc1155ed08f112df3 |
