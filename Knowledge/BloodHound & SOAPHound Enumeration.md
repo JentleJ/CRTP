@@ -6,7 +6,7 @@
 
 ```powershell
 # รัน SharpHound ผ่าน Loader.exe เพื่อรวบรวมข้อมูลทั้งหมดในโดเมน
-C:\AD\Tools\Loader.exe -Path C:\AD\Tools\SharpHound\SharpHound.exe -args --collectionmethods All
+C:\AD\Tools\Loader.exe winrm
 ```
 
 ```powershell
