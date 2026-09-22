@@ -240,7 +240,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "แก้ AppLocker.md",
+                "file": "Exam hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -330,7 +330,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 500.699951171875
+    "width": 1041.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -344,8 +344,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1b2c369087fb0321",
+  "active": "7ac16cc6fbb7837b",
   "lastOpenFiles": [
+    "แก้ AppLocker.md",
     "Exam hash.md",
     "Knowledge/ย้ายของ.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
@@ -366,7 +367,6 @@
     "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Local PrivEsc.md",
-    "แก้ AppLocker.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "powerup.md",
     "Session Hunting Checklist.md",
