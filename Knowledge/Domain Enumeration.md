@@ -1,4 +1,4 @@
-1 - [[Basic Enumeration]]
+Comtro1 - [[Basic Enumeration]]
 2 - [[Share & File Enumeration]]
 3 - [[BloodHound & SOAPHound Enumeration]]
 4 - [[ACLs Enumeration]]
