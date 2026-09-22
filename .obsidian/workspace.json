@@ -153,16 +153,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Silver Ticket.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Silver Ticket"
+              "title": "Resource-Based Constrained Delegation (RBCD)"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -241,7 +241,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Exam hash.md",
+                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 799.0999755859375
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -345,14 +345,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7ac16cc6fbb7837b",
+  "active": "266783fd43d055e2",
   "lastOpenFiles": [
-    "Attack/Pass the Hash N Over Pass the Hash.md",
+    "Attack/Silver Ticket.md",
     "Exam hash.md",
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "แก้ AppLocker.md",
     "Knowledge/ย้ายของ.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
-    "Attack/Silver Ticket.md",
     "Knowledge/Basic Enumeration.md",
     "ปิดไฟล์วอล.md",
     "Knowledge/Domain Enumeration.md",
