@@ -224,7 +224,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 278.3000183105469
+    "width": 278.3000183105469,
+    "collapsed": true
   },
   "right": {
     "id": "e004e1453f7a24b0",
@@ -240,7 +241,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Exam hash.md",
+                "file": "แก้ AppLocker.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -330,7 +331,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 1041.5
+    "width": 447.9000244140625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -344,10 +345,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7ac16cc6fbb7837b",
+  "active": "1b2c369087fb0321",
   "lastOpenFiles": [
-    "แก้ AppLocker.md",
     "Exam hash.md",
+    "แก้ AppLocker.md",
     "Knowledge/ย้ายของ.md",
     "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Attack/Silver Ticket.md",
