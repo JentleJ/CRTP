@@ -161,7 +161,8 @@
               "title": "LO7"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -240,7 +241,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Knowledge/Forest Trust Abuse.md",
+                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -344,7 +345,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6535519ebbdc21e8",
+  "active": "d0b9a1fc816be5f9",
   "lastOpenFiles": [
     "Exam hash.md",
     "Knowledge/Forest Trust Abuse.md",
