@@ -161,8 +161,7 @@
               "title": "LO7"
             }
           }
-        ],
-        "currentTab": 10
+        ]
       }
     ],
     "direction": "vertical"
@@ -241,7 +240,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TASK/LO7.md",
+                "file": "Checklist สอบ.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -345,8 +344,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "266783fd43d055e2",
+  "active": "6535519ebbdc21e8",
   "lastOpenFiles": [
+    "Attack/Constrained Delegation.md",
+    "Checklist สอบ.md",
+    "Attack/Unconstrained Delegation.md",
+    "TASK/LO7.md",
     "ทำ Port Forward.md",
     "Knowledge/ย้ายของ.md",
     "แก้ AppLocker.md",
@@ -369,10 +372,6 @@
     "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
     "Knowledge/Local PrivEsc.md",
-    "Knowledge/BloodHound & SOAPHound Enumeration.md",
-    "powerup.md",
-    "Session Hunting Checklist.md",
-    "Checklist สอบ.md",
     "Pasted image 20260919225026.png",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
