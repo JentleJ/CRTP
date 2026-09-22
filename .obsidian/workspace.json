@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "ปิดไฟล์วอล.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Resource-Based Constrained Delegation (RBCD)"
+              "title": "ปิดไฟล์วอล"
             }
           },
           {
@@ -226,7 +226,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Resource-Based Constrained Delegation (RBCD).md",
+                "file": "ปิดไฟล์วอล.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -317,6 +317,7 @@
   },
   "active": "466506f65d776057",
   "lastOpenFiles": [
+    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
@@ -330,7 +331,6 @@
     "Knowledge/MSSQL Database Links.md",
     "Knowledge/Trusts & Forest Enumeration.md",
     "Knowledge/User Hunting & Local Admin Enumeration.md",
-    "Attack/Resource-Based Constrained Delegation (RBCD).md",
     "Knowledge/Local PrivEsc.md",
     "แก้ AppLocker.md",
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
