@@ -161,8 +161,7 @@
               "title": "LO7"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -241,7 +240,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Attack/Pass the Hash N Over Pass the Hash.md",
+                "file": "Knowledge/Forest Trust Abuse.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -345,12 +344,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d0b9a1fc816be5f9",
+  "active": "6535519ebbdc21e8",
   "lastOpenFiles": [
+    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Exam hash.md",
     "Knowledge/Forest Trust Abuse.md",
     "00 MOC/⚔️ Attack Methodology.md",
-    "Attack/Pass the Hash N Over Pass the Hash.md",
     "Knowledge/Domain Enumeration.md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/MSSQL Database Links.md",
