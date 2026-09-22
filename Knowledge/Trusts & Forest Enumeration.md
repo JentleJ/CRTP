@@ -7,7 +7,7 @@
 Get-DomainTrust
 
 # ดึงรายการความเชื่อใจของโดเมนอื่นที่ระบุ
-Get-DomainTrust -Domain us.dollarcorp.moneycorp.local
+Get-DomainTrust -Domain tech.corp
 ```
 
 _อธิบาย:_ ใช้ระบุทิศทางความสัมพันธ์ (One-way / Two-way) และประเภทของ Trust ระหว่างโดเมนเป้าหมายกับโดเมนอื่น
