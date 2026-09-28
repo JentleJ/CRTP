@@ -1,42 +1,25 @@
-Clicked Start Exam: 9.50 AM
 
-Start Time: 10.00 AM
-
-Priv ESC: 1.53 PM pass in sharefile
-
-1st:: 2.40 PM mgmtsrv.tech.corp
-
-2nd: 4.32 PM srv80
-
-3rd: 4.55 AM adminsrv86hoam
-
-4th: 5.30 PM tech
-
-5th: 9.38 AM finance-dc and finalflag
-
-Finish: 9.38 PM
-# [[ย้ายของ]]
 ## 🔍 Phase 1 — Reconnaissance & Enumeration (สำรวจเป้าหมาย)
 
-- **[[Domain Enumeration]]**
-    - PowerView (`Get-DomainUser`, `Get-DomainComputer` ฯลฯ)
-    - ActiveDirectory Module (`Get-ADUser`, `Get-ADComputer` ฯลฯ)
-    - BloodHound + SharpHound
-    - SOAPHound
-- **ACL Enumeration**
-    - PowerView (`Find-InterestingDomainAcl`)
-    - BloodHound CE
-- **GPO & OU Enumeration**
-    - PowerView (`Get-DomainGPO`, `Get-DomainOU`)
-- **Share Enumeration**
-    - PowerView (`Invoke-ShareFinder`)
-    - PowerHuntShares
-- **User Hunting (หาว่า DA อยู่เครื่องไหน)**
-    - PowerView (`Find-DomainUserLocation`, `Find-LocalAdminAccess`)
-    - Invoke-SessionHunter
-- **Trust Mapping**
-    - PowerView (`Get-DomainTrust`, `Get-ForestTrust`)
-    - AD Module (`Get-ADTrust`, `Get-ADForest`)
+- ## [[Domain Enumeration]]
+	    - PowerView (`Get-DomainUser`, `Get-DomainComputer` ฯลฯ)
+	    - ActiveDirectory Module (`Get-ADUser`, `Get-ADComputer` ฯลฯ)
+	    - BloodHound + SharpHound
+	    - SOAPHound
+	- **ACL Enumeration**
+	    - PowerView (`Find-InterestingDomainAcl`)
+	    - BloodHound CE
+	- **GPO & OU Enumeration**
+	    - PowerView (`Get-DomainGPO`, `Get-DomainOU`)
+	- **Share Enumeration**
+	    - PowerView (`Invoke-ShareFinder`)
+	    - PowerHuntShares
+	- **User Hunting (หาว่า DA อยู่เครื่องไหน)**
+	    - PowerView (`Find-DomainUserLocation`, `Find-LocalAdminAccess`)
+	    - Invoke-SessionHunter
+	- **Trust Mapping**
+	    - PowerView (`Get-DomainTrust`, `Get-ForestTrust`)
+	    - AD Module (`Get-ADTrust`, `Get-ADForest`)
 
 ---
 
