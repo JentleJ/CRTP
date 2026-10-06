@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Knowledge/MSSQL Database Links.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "MSSQL Database Links"
             }
           },
           {
@@ -344,10 +344,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "31a3ac51706a9356",
+  "active": "46ec0207c0b76676",
   "lastOpenFiles": [
-    "ฝากแปป.md",
     "00 MOC/⚔️ Attack Methodology.md",
+    "ฝากแปป.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/MOC.md",
     "Knowledge/Share & File Enumeration.md",
