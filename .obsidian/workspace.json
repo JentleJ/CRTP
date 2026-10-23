@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Knowledge/ACLs Enumeration.md",
+                "file": "Attack/Constrained Delegation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACLs Enumeration"
+              "title": "Constrained Delegation"
             }
           },
           {
@@ -184,7 +184,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": ""
+                "searchQuery": "use"
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -196,7 +196,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "evasive",
+                "query": "consta",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -220,7 +220,8 @@
               "title": "บุ๊กมาร์ก"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -346,9 +347,10 @@
   },
   "active": "46ec0207c0b76676",
   "lastOpenFiles": [
+    "Knowledge/ย้ายของ.md",
+    "Knowledge/ACLs Enumeration.md",
     "Knowledge/Domain Enumeration.md",
     "00 MOC/⚔️ Attack Methodology.md",
-    "Knowledge/ย้ายของ.md",
     "GEN COM.md",
     "Mimikatz.md",
     "Execution Policy Bypass.md",
@@ -371,7 +373,6 @@
     "แก้ AppLocker.md",
     "Knowledge/Basic Enumeration.md",
     "Knowledge/Child → Parent Domain (sIDHistory).md",
-    "Attack/AD CS Abuse.md",
     "Pasted image 20260919225026.png",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
