@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 MOC/⚔️ Attack Methodology.md",
+                "file": "Credential Extraction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚔️ Attack Methodology"
+              "title": "Credential Extraction"
             }
           },
           {
@@ -184,7 +184,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": "use"
+                "searchQuery": "safe"
               },
               "icon": "lucide-folder-closed",
               "title": "File explorer"
@@ -196,7 +196,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "safe",
+                "query": "saf",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -347,17 +347,18 @@
   },
   "active": "46ec0207c0b76676",
   "lastOpenFiles": [
+    "Checklist สอบ.md",
+    "00 MOC/⚔️ Attack Methodology.md",
+    "Execution Policy Bypass.md",
+    "ปิดไฟล์วอล.md",
     "Attack/Pass the Hash N Over Pass the Hash.md",
     "Attack/Constrained Delegation.md",
     "Knowledge/ย้ายของ.md",
     "Knowledge/ACLs Enumeration.md",
     "Knowledge/Domain Enumeration.md",
-    "00 MOC/⚔️ Attack Methodology.md",
     "GEN COM.md",
     "Mimikatz.md",
-    "Execution Policy Bypass.md",
     "Exam hash.md",
-    "Checklist สอบ.md",
     "base64 encode command.md",
     "ฝากแปป.md",
     "ยังไม่ได้ตั้งชื่อ.md",
@@ -372,7 +373,6 @@
     "Knowledge/BloodHound & SOAPHound Enumeration.md",
     "Knowledge/Forest Trust Abuse.md",
     "แก้ AppLocker.md",
-    "Knowledge/Basic Enumeration.md",
     "Pasted image 20260919225026.png",
     "Tools",
     "Knowledge/Pasted image 20260824232131.png",
